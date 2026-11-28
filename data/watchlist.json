@@ -1,15 +1,87 @@
 {
  "folding_cutting_board": {
   "name": "접히는 도마",
-  "search_keyword": "접히는 도마 냄비",
+  "search_keyword": "접히는 도마",
   "en_keyword": "folding cutting board",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "냄비 및 살림 관련 쇼츠 영상에서 반복 등장",
+  "evidence": "냄비 관련 키워드 영상에서 '접히는 도마'로 등장",
   "category": "50000008",
-  "last_found": "2026-11-28",
+  "last_found": "2026-11-29",
   "first_seen": "2026-11-20"
+ },
+ "fruit_peeler": {
+  "name": "과일필러",
+  "search_keyword": "과일필러 과일껍질제거기",
+  "en_keyword": "fruit peeler",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 및 살림꿀템 키워드 영상 다수에서 #과일필러 #과일껍질제거기 등으로 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-11-29",
+  "first_seen": "2026-11-26"
+ },
+ "3dan_automatic_egg_storage": {
+  "name": "3단 자동 계란보관함",
+  "search_keyword": "3단 자동 계란보관함",
+  "en_keyword": "automatic egg dispenser",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "쿠팡추천템 키워드 영상 27개 / 채널 15개에서 '신박한 3단 자동 계란보관함'으로 등장",
+  "category": "50000008",
+  "last_found": "2026-11-29",
+  "first_seen": "2026-11-29"
+ },
+ "multi_blade_scissors": {
+  "name": "5중칼날가위",
+  "search_keyword": "5중칼날 만능가위",
+  "en_keyword": "multi blade kitchen shears",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "신박한 키워드 영상에서 #만능가위 #5중칼날가위로 등장",
+  "category": "50000008",
+  "last_found": "2026-11-29",
+  "first_seen": "2026-11-29"
+ },
+ "fruit_washer": {
+  "name": "과일세척기",
+  "search_keyword": "과일세척기",
+  "en_keyword": "fruit washing machine",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방템 키워드 영상에서 #과일세척기로 등장",
+  "category": "50000008",
+  "last_found": "2026-11-29",
+  "first_seen": "2026-11-29"
+ },
+ "sofa_bed": {
+  "name": "소파베드",
+  "search_keyword": "접이식 소파베드",
+  "en_keyword": "sofa bed",
+  "price_band": "고가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "원룸인테리어 키워드 영상에서 #소파베드 #접이식침대로 등장",
+  "category": "50000004",
+  "last_found": "2026-11-29",
+  "first_seen": "2026-11-29"
+ },
+ "folding_bin": {
+  "name": "접이식 분리수거함",
+  "search_keyword": "원룸 분리수거함",
+  "en_keyword": "recycling bin",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "원룸인테리어 및 자취필수템 키워드 영상에서 '원룸 분리수거함'으로 등장",
+  "category": "50000008",
+  "last_found": "2026-11-29",
+  "first_seen": "2026-11-29"
  },
  "3d_auto_egg_storage_box": {
   "name": "3단 자동 계란보관함",
@@ -82,18 +154,6 @@
   "category": "50000008",
   "last_found": "2026-11-27",
   "first_seen": "2026-11-24"
- },
- "fruit_peeler": {
-  "name": "과일 필러",
-  "search_keyword": "자동 과일 필러 전동 껍질제거기",
-  "en_keyword": "electric fruit peeler",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 영상 다수에서 과일 껍질 제거기로 언급됨",
-  "category": "50000008",
-  "last_found": "2026-11-27",
-  "first_seen": "2026-11-26"
  },
  "waterproof_carpet": {
   "name": "방수 카페트",
@@ -178,65 +238,5 @@
   "category": "50000008",
   "last_found": "2026-11-25",
   "first_seen": "2026-11-16"
- },
- "apple_core_remover": {
-  "name": "사과 씨 제거기",
-  "search_keyword": "사과 씨 제거 애플 코어러",
-  "en_keyword": "apple corer",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방용품 영상 7개 / 채널 7개 출연",
-  "category": "50000008",
-  "last_found": "2026-11-25",
-  "first_seen": "2026-11-25"
- },
- "folding_living_shelf": {
-  "name": "접이식 살림템",
-  "search_keyword": "좁은 집 접이식 살림템",
-  "en_keyword": "folding organizer",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "3가지 영상 4개 / 채널 4개 출연",
-  "category": "50000008",
-  "last_found": "2026-11-25",
-  "first_seen": "2026-11-25"
- },
- "window_condensation_remover": {
-  "name": "창문 결로 방지템",
-  "search_keyword": "겨울 결로 막는 자취템",
-  "en_keyword": "",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "겨울 영상 5개 / 채널 3개 출연",
-  "category": "50000008",
-  "last_found": "2026-11-25",
-  "first_seen": "2026-11-25"
- },
- "recycle_bin": {
-  "name": "원룸 분리수거함",
-  "search_keyword": "원룸 분리수거함 추천",
-  "en_keyword": "recycling bin",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "집꾸미기 영상 4개 / 채널 3개 출연",
-  "category": "50000008",
-  "last_found": "2026-11-25",
-  "first_seen": "2026-11-25"
- },
- "food_warmer": {
-  "name": "푸드워머",
-  "search_keyword": "음식 보온 매트 푸드워머",
-  "en_keyword": "food warmer mat",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 키워드 영상 15개, 채널 13개에서 언급",
-  "category": "50000008",
-  "last_found": "2026-11-24",
-  "first_seen": "2026-11-24"
  }
 }
