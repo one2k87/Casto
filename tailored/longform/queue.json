@@ -209,8 +209,9 @@
    "img": "c08.jpg",
    "action": "엄마가 머릿수를 세다가 한 자리 빈 걸 발견",
    "cast": [],
-   "status": "hold",
-   "note": "11/29 1단계(콘티) 검수 ⚠ 보류 — 사용자 결정 대기: 원본 c08은 다섯째 자리에 「점선 실루엣」인데, 바로 앞 w4(11/27)에서 다섯째 자리에 눈 녹은 회색 돌이 드러남 → 같은 자리에 돌이 있어야 이어짐. 고친 안: 그림 outpaint 때 점선 실루엣을 「작고 둥근 회색 돌(모찌 크기)」로 바꿈(0크레딧) 또는 그대로. 「고쳐/그대로」 답을 받으면 status를 todo로"
+   "status": "todo",
+   "note": "11/29 사용자 결정 「돌로 고쳐」: 그림 outpaint 때 다섯째 자리 점선 실루엣 → 모찌 크기 둥근 회색 돌(w4와 이어짐, img_prompt_extra). 11/29 1단계(콘티) 검수 ⚠ 보류 — 사용자 결정 대기: 원본 c08은 다섯째 자리에 「점선 실루엣」인데, 바로 앞 w4(11/27)에서 다섯째 자리에 눈 녹은 회색 돌이 드러남 → 같은 자리에 돌이 있어야 이어짐. 고친 안: 그림 outpaint 때 점선 실루엣을 「작고 둥근 회색 돌(모찌 크기)」로 바꿈(0크레딧) 또는 그대로. 「고쳐/그대로」 답을 받으면 status를 todo로",
+   "img_prompt_extra": "In the fifth spot of the line, replace the dotted outline with a small round gray rock the size of the baby penguin, partly dusted with snow (the same rock revealed in the previous shot). No dotted lines."
   },
   {
    "ep": "s1e01",
