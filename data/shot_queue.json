@@ -1,5 +1,5 @@
 {
- "next": 187,
+ "next": 189,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -1729,6 +1729,24 @@
    "done": false,
    "search": "접이식채반",
    "url": "https://www.coupang.com/np/search?q=%EC%A0%91%EC%9D%B4%EC%8B%9D%EC%B1%84%EB%B0%98"
+  },
+  "187": {
+   "name": "마늘다지기",
+   "slug": "",
+   "key": "마늘다지기",
+   "done": false,
+   "search": "마늘다지기",
+   "url": "https://www.coupang.com/np/search?q=%EB%A7%88%EB%8A%98%EB%8B%A4%EC%A7%80%EA%B8%B0"
+  },
+  "188": {
+   "name": "자동계란보관함",
+   "slug": "",
+   "key": "자동계란보관함",
+   "done": false,
+   "search": "자동계란보관함",
+   "url": "https://www.coupang.com/np/search?q=%EC%9E%90%EB%8F%99%EA%B3%84%EB%9E%80%EB%B3%B4%EA%B4%80%ED%95%A8",
+   "hold": true,
+   "note": "181번과 같은 물건으로 보임 — 181번으로 캡처"
   }
  }
 }

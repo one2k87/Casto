@@ -1,15 +1,63 @@
 {
  "fruit_peeler": {
   "name": "과일필러",
-  "search_keyword": "과일껍질제거기 과일씨제거기",
+  "search_keyword": "과일필러 과일껍질제거기",
   "en_keyword": "fruit peeler",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 관련 영상 19개, 채널 16개 반복 등장",
+  "evidence": "주방꿀템 채널 16개 및 살림꿀템 채널 5개 등 언급",
   "category": "50000008",
-  "last_found": "2026-11-30",
+  "last_found": "2026-12-01",
   "first_seen": "2026-11-26"
+ },
+ "folding_colander": {
+  "name": "접이식채반",
+  "search_keyword": "접이식 채반",
+  "en_keyword": "collapsible colander",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "신박한 주방템 채널 4개 등 언급",
+  "category": "50000008",
+  "last_found": "2026-12-01",
+  "first_seen": "2026-11-30"
+ },
+ "garlic_press": {
+  "name": "마늘다지기",
+  "search_keyword": "마늘다지기",
+  "en_keyword": "garlic press",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방템 채널 12개 등 다수 언급",
+  "category": "50000008",
+  "last_found": "2026-12-01",
+  "first_seen": "2026-12-01"
+ },
+ "oil_spray": {
+  "name": "오일스프레이병",
+  "search_keyword": "오일스프레이병",
+  "en_keyword": "oil sprayer",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 채널 16개 등 다수 언급",
+  "category": "50000008",
+  "last_found": "2026-12-01",
+  "first_seen": "2026-12-01"
+ },
+ "egg_storage_box": {
+  "name": "자동계란보관함",
+  "search_keyword": "3단 자동 계란보관함",
+  "en_keyword": "automatic egg dispenser",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀팁 채널 5개 등 언급",
+  "category": "50000008",
+  "last_found": "2026-12-01",
+  "first_seen": "2026-12-01"
  },
  "animal_fan": {
   "name": "동물선풍기",
@@ -31,18 +79,6 @@
   "brand": "",
   "product_id": "",
   "evidence": "주방꿀템 및 살림꿀템 관련 영상 19개, 채널 16개 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-11-30",
-  "first_seen": "2026-11-30"
- },
- "folding_colander": {
-  "name": "접이식채반",
-  "search_keyword": "접이식 채반 주방정리",
-  "en_keyword": "folding colander",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "신박한 주방템 관련 영상 10개, 채널 9개 반복 등장",
   "category": "50000008",
   "last_found": "2026-11-30",
   "first_seen": "2026-11-30"
@@ -202,41 +238,5 @@
   "category": "50000008",
   "last_found": "2026-11-27",
   "first_seen": "2026-11-24"
- },
- "waterproof_carpet": {
-  "name": "방수 카페트",
-  "search_keyword": "물세탁 가능한 방수 카페트",
-  "en_keyword": "waterproof washable rug",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "생활꿀팁 카테고리에서 물세탁 가능한 방오 방수 카페트로 등장",
-  "category": "50000004",
-  "last_found": "2026-11-27",
-  "first_seen": "2026-11-26"
- },
- "egg_cooker": {
-  "name": "신박한 계란용품",
-  "search_keyword": "전자레인지 계란 용품",
-  "en_keyword": "microwave egg cooker",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "계란 하나 관련 신박한 주방용품 랭킹 영상에 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-11-27",
-  "first_seen": "2026-11-27"
- },
- "rice_dispenser": {
-  "name": "잡곡통 자판기",
-  "search_keyword": "잡곡통 쌀통 자판기",
-  "en_keyword": "rice dispenser",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "이런 주방템 처음 봄이라는 수식어와 함께 주방템 영상에 등장",
-  "category": "50000008",
-  "last_found": "2026-11-27",
-  "first_seen": "2026-11-27"
  }
 }
