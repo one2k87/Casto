@@ -1,5 +1,5 @@
 {
- "next": 186,
+ "next": 187,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -1721,6 +1721,14 @@
    "url": "https://www.coupang.com/np/search?q=%EC%A0%91%EC%9D%B4%EC%8B%9D+%EB%B6%84%EB%A6%AC%EC%88%98%EA%B1%B0%ED%95%A8",
    "hold": true,
    "note": "11번과 같은 물건으로 보임 — 11번으로 캡처"
+  },
+  "186": {
+   "name": "접이식채반",
+   "slug": "",
+   "key": "접이식채반",
+   "done": false,
+   "search": "접이식채반",
+   "url": "https://www.coupang.com/np/search?q=%EC%A0%91%EC%9D%B4%EC%8B%9D%EC%B1%84%EB%B0%98"
   }
  }
 }

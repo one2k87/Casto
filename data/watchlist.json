@@ -1,4 +1,64 @@
 {
+ "fruit_peeler": {
+  "name": "과일필러",
+  "search_keyword": "과일껍질제거기 과일씨제거기",
+  "en_keyword": "fruit peeler",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 및 살림꿀템 관련 영상 19개, 채널 16개 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-11-30",
+  "first_seen": "2026-11-26"
+ },
+ "animal_fan": {
+  "name": "동물선풍기",
+  "search_keyword": "음식 식혀주는 동물선풍기",
+  "en_keyword": "food cooling fan",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "생활용품 관련 영상 4개, 채널 4개 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-11-30",
+  "first_seen": "2026-11-25"
+ },
+ "oil_mist_spray": {
+  "name": "오일미스트",
+  "search_keyword": "오일스프레이병",
+  "en_keyword": "oil sprayer for cooking",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 및 살림꿀템 관련 영상 19개, 채널 16개 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-11-30",
+  "first_seen": "2026-11-30"
+ },
+ "folding_colander": {
+  "name": "접이식채반",
+  "search_keyword": "접이식 채반 주방정리",
+  "en_keyword": "folding colander",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "신박한 주방템 관련 영상 10개, 채널 9개 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-11-30",
+  "first_seen": "2026-11-30"
+ },
+ "auto_egg_dispenser": {
+  "name": "3단자동계란보관함",
+  "search_keyword": "3단 자동 계란보관함",
+  "en_keyword": "automatic egg dispenser",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀팁 관련 영상 4개, 채널 4개 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-11-30",
+  "first_seen": "2026-11-30"
+ },
  "folding_cutting_board": {
   "name": "접히는 도마",
   "search_keyword": "접히는 도마",
@@ -10,18 +70,6 @@
   "category": "50000008",
   "last_found": "2026-11-29",
   "first_seen": "2026-11-20"
- },
- "fruit_peeler": {
-  "name": "과일필러",
-  "search_keyword": "과일필러 과일껍질제거기",
-  "en_keyword": "fruit peeler",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 키워드 영상 다수에서 #과일필러 #과일껍질제거기 등으로 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-11-29",
-  "first_seen": "2026-11-26"
  },
  "3dan_automatic_egg_storage": {
   "name": "3단 자동 계란보관함",
@@ -190,53 +238,5 @@
   "category": "50000008",
   "last_found": "2026-11-27",
   "first_seen": "2026-11-27"
- },
- "oil_bottle": {
-  "name": "오일병",
-  "search_keyword": "주방 오일병 양념병",
-  "en_keyword": "oil dispenser bottle",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "쿠팡템 및 살림템 추천 쇼츠 영상에서 하나로 끝내는 아이템으로 언급됨",
-  "category": "50000008",
-  "last_found": "2026-11-27",
-  "first_seen": "2026-11-27"
- },
- "animal_fan": {
-  "name": "동물 선풍기",
-  "search_keyword": "음식 식혀주는 동물 선풍기",
-  "en_keyword": "animal fan",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "생활꿀템 채널에서 음식 식혀주는 동물 선풍기 광고 상품으로 등장",
-  "category": "50000008",
-  "last_found": "2026-11-26",
-  "first_seen": "2026-11-25"
- },
- "multi_cooker": {
-  "name": "만능 멀티쿠커",
-  "search_keyword": "쿠팡 만능 멀티쿠커",
-  "en_keyword": "multi cooker",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "냄비 영상 5개 / 채널 4개 출연",
-  "category": "50000008",
-  "last_found": "2026-11-25",
-  "first_seen": "2026-11-19"
- },
- "auto_stirring_cup": {
-  "name": "젓지 않아도 섞이는 컵",
-  "search_keyword": "자동 젓는 컵",
-  "en_keyword": "self stirring mug",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "집꾸미기 영상 4개 / 채널 3개 출연",
-  "category": "50000008",
-  "last_found": "2026-11-25",
-  "first_seen": "2026-11-16"
  }
 }
