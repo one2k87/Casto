@@ -257,9 +257,11 @@
    "img": "a9.jpg",
    "action": "기린 크레인이 상자를 부두에 내려놓음",
    "cast": [],
-   "status": "hold",
-   "note": "11/30 1단계(콘티) 검수 ⚠ 보류 — 원본 a9 앞쪽에 모찌가 이미 열린 상자에 앉아 항구를 보고 있음(뒷모습) → 바로 뒤 c11(어두운 닫힌 상자 안에서 깨어남)·c12(뚜껑 빼꼼)와 순서가 안 맞음, 크레인이 내리는 상자는 따로 있음. 고친 안(0크레딧): 그림 outpaint 때 앞쪽 모찌·열린 상자를 지우고 빈 부두 판자로, 크레인에 매달린 닫힌 도장 상자 하나만 → img_prompt_extra 「Remove the baby penguin and the open crate in the foreground; show only empty wooden dock planks there. The only crate is the closed stamped crate hanging from the giraffe crane. No penguins anywhere.」 「고쳐/그대로」 답을 받으면 status를 todo로 (영상 꼬리말은 no_mochi)",
-   "img_prompt_extra_proposed": "Remove the baby penguin and the open crate in the foreground; show only empty wooden dock planks there. The only crate is the closed stamped crate hanging from the giraffe crane. No penguins anywhere."
+   "status": "todo",
+   "note": "12/1 사용자 결정(시즌 마무리 방침에 따라 캐스토 추천안 적용): 11/30 1단계(콘티) 검수 ⚠ 보류 — 원본 a9 앞쪽에 모찌가 이미 열린 상자에 앉아 항구를 보고 있음(뒷모습) → 바로 뒤 c11(어두운 닫힌 상자 안에서 깨어남)·c12(뚜껑 빼꼼)와 순서가 안 맞음, 크레인이 내리는 상자는 따로 있음. 고친 안(0크레딧): 그림 outpaint 때 앞쪽 모찌·열린 상자를 지우고 빈 부두 판자로, 크레인에 매달린 닫힌 도장 상자 하나만 → img_prompt_extra 「Remove the baby penguin and the open crate in the foreground; show only empty wooden dock planks there. The only crate is the closed stamped crate hanging from the giraffe crane. No penguins anywhere.」 「고쳐/그대로」 답을 받으면 status를 todo로 (영상 꼬리말은 no_mochi)",
+   "img_prompt_extra_proposed": "Remove the baby penguin and the open crate in the foreground; show only empty wooden dock planks there. The only crate is the closed stamped crate hanging from the giraffe crane. No penguins anywhere.",
+   "img_prompt_extra": "Remove the baby penguin and the open crate in the foreground; show only empty wooden dock planks there. The only crate is the closed stamped crate hanging from the giraffe crane. No penguins anywhere.",
+   "video_suffix": "no_mochi"
   },
   {
    "ep": "s1e01",
