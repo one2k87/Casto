@@ -209,8 +209,8 @@
    "img": "c08.jpg",
    "action": "엄마가 머릿수를 세다가 한 자리 빈 걸 발견",
    "cast": [],
-   "status": "todo",
-   "note": "11/29 사용자 결정 「돌로 고쳐」: 그림 outpaint 때 다섯째 자리 점선 실루엣 → 모찌 크기 둥근 회색 돌(w4와 이어짐, img_prompt_extra). 11/29 1단계(콘티) 검수 ⚠ 보류 — 사용자 결정 대기: 원본 c08은 다섯째 자리에 「점선 실루엣」인데, 바로 앞 w4(11/27)에서 다섯째 자리에 눈 녹은 회색 돌이 드러남 → 같은 자리에 돌이 있어야 이어짐. 고친 안: 그림 outpaint 때 점선 실루엣을 「작고 둥근 회색 돌(모찌 크기)」로 바꿈(0크레딧) 또는 그대로. 「고쳐/그대로」 답을 받으면 status를 todo로",
+   "status": "done",
+   "note": "11/30 클립(Veo Lite, 꼬리말 family). 그림: 다섯째 자리 점선 실루엣 → 눈 덮인 회색 돌(img_prompt_extra) ✅. QA 2단계 ✅: 엄마(로즈 목도리)가 아기 넷을 세다 4초쯤 돌에서 깜짝, 돌은 끝까지 돌, 아기 배낭 없음·새 펭귄 없음, 고래 배 원경 유지. 7.7초엔 엄마가 몸을 돌림(무방) / (이전) 11/29 사용자 결정 「돌로 고쳐」: 그림 outpaint 때 다섯째 자리 점선 실루엣 → 모찌 크기 둥근 회색 돌(w4와 이어짐, img_prompt_extra). 11/29 1단계(콘티) 검수 ⚠ 보류 — 사용자 결정 대기: 원본 c08은 다섯째 자리에 「점선 실루엣」인데, 바로 앞 w4(11/27)에서 다섯째 자리에 눈 녹은 회색 돌이 드러남 → 같은 자리에 돌이 있어야 이어짐. 고친 안: 그림 outpaint 때 점선 실루엣을 「작고 둥근 회색 돌(모찌 크기)」로 바꿈(0크레딧) 또는 그대로. 「고쳐/그대로」 답을 받으면 status를 todo로",
    "img_prompt_extra": "In the fifth spot of the line, replace the dotted outline with a small round gray rock the size of the baby penguin, partly dusted with snow (the same rock revealed in the previous shot). No dotted lines."
   },
   {
@@ -257,7 +257,9 @@
    "img": "a9.jpg",
    "action": "기린 크레인이 상자를 부두에 내려놓음",
    "cast": [],
-   "status": "todo"
+   "status": "hold",
+   "note": "11/30 1단계(콘티) 검수 ⚠ 보류 — 원본 a9 앞쪽에 모찌가 이미 열린 상자에 앉아 항구를 보고 있음(뒷모습) → 바로 뒤 c11(어두운 닫힌 상자 안에서 깨어남)·c12(뚜껑 빼꼼)와 순서가 안 맞음, 크레인이 내리는 상자는 따로 있음. 고친 안(0크레딧): 그림 outpaint 때 앞쪽 모찌·열린 상자를 지우고 빈 부두 판자로, 크레인에 매달린 닫힌 도장 상자 하나만 → img_prompt_extra 「Remove the baby penguin and the open crate in the foreground; show only empty wooden dock planks there. The only crate is the closed stamped crate hanging from the giraffe crane. No penguins anywhere.」 「고쳐/그대로」 답을 받으면 status를 todo로 (영상 꼬리말은 no_mochi)",
+   "img_prompt_extra_proposed": "Remove the baby penguin and the open crate in the foreground; show only empty wooden dock planks there. The only crate is the closed stamped crate hanging from the giraffe crane. No penguins anywhere."
   },
   {
    "ep": "s1e01",
@@ -265,7 +267,8 @@
    "img": "c11.jpg",
    "action": "조용해짐. 틈새로 알록달록한 빛",
    "cast": [],
-   "status": "todo"
+   "status": "done",
+   "note": "11/30 클립(Veo Lite). 그림 1차 outpaint가 상자 안을 창고 방(선반·상자)으로 넓혀 ❌ → '닫힌 상자 안 벽만, 방 아님' 추가해 다시(0크레딧) ✅. QA 2단계 ✅: 상자 안, 틈새 네온 빛, 눈 뜨고 깜빡·졸음, 빨간 배낭 끝까지, 모습 유지"
   },
   {
    "ep": "s1e01",
@@ -273,7 +276,8 @@
    "img": "c12.jpg",
    "action": "뚜껑을 빼꼼, 눈만 보임",
    "cast": [],
-   "status": "todo"
+   "status": "done",
+   "note": "11/30 클립(Veo Lite). 그림 1차 outpaint가 눈 내리는 겨울 거리(벤치·눈)로 넓혀 c13 「눈이 아니었다」와 모순 ❌ → '눈 전혀 없음, 젖은 부두·네온' 추가해 다시(0크레딧) ✅. QA 2단계 ✅: 0.3초 눈만 빼꼼 → 1.5초부터 얼굴 전체가 올라옴(콘티 「눈만」보다 많이 나오지만 모습·배경 유지, 새 캐릭터 없음 — 클립 살림)"
   },
   {
    "ep": "s1e01",
@@ -281,7 +285,9 @@
    "img": "c13.jpg",
    "action": "눈 대신 네온 도시 항구",
    "cast": [],
-   "status": "todo"
+   "status": "done",
+   "use_sec": 4.3,
+   "note": "11/30 클립(Veo Lite). QA 2단계 ⚠: 0~4.4초 뒷모습 모찌(회색·빨간 배낭)+기린 크레인·코끼리 버스·펠리컨 움직임 ✅ / 4.8초부터 모찌가 검은 실루엣으로 바뀌고 배낭 사라짐(❌ 유형②③) → 앞 4.3초만(use_sec, 콘티 3.28초)"
   },
   {
    "ep": "s1e01",
@@ -289,7 +295,9 @@
    "img": "a10.jpg",
    "action": "발끝으로 바닥을 콕. 눈이 아니다",
    "cast": [],
-   "status": "todo"
+   "status": "done",
+   "use_sec": 2.7,
+   "note": "11/30 클립(Veo Lite). 그림 1차 outpaint에 부두 눈 덩어리 ❌ → '눈 전혀 없음' 추가해 다시(0크레딧) ✅. QA 2단계 ⚠: 0~2.6초 발끝으로 젖은 바닥 콕·물결·눈송이 생각 풍선 ✅ / 3초부터 생각 풍선 사라짐, 6.6초 모찌·상자 반투명 → 7.1초 사라짐 ❌ → 앞 2.7초만(use_sec, 콘티 2.18초)"
   },
   {
    "ep": "s1e02",
