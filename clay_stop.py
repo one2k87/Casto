@@ -548,6 +548,12 @@ def render(shot_path: str, out: str) -> str:
 if __name__ == "__main__":
     if len(sys.argv) != 3:
         raise SystemExit("사용: python clay_stop.py <shot.json> <out.mp4>")
+    if os.path.isdir(sys.argv[1]) and os.path.exists(os.path.join(sys.argv[1], "voice_job.json")):
+        # 꼬리 마을 사무소 목소리 작업(캐스팅+대사 녹음) — 결과는 <ep>/voice/ 로 이 워크플로가 커밋한다(2026-12-01).
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tailored", "office"))
+        import voice_job
+        voice_job.main(sys.argv[1], sys.argv[2])
+        raise SystemExit(0)
     if os.path.isdir(sys.argv[1]) and os.path.exists(os.path.join(sys.argv[1], "conti.json")):
         # Tailored 에피소드 폴더면 만화 렌더러로 넘긴다(전용 워크플로를 붙이기 전까지 이 워크플로를 같이 쓴다).
         os.environ.setdefault("TAILORED_SFX_DIR", os.path.join(sys.argv[1], "voice"))   # 이 워크플로가 커밋하는 폴더에 효과음 캐시
