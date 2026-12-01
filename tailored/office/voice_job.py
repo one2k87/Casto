@@ -142,7 +142,7 @@ def library_candidates(spec, taken, n=3):
             if spec.get("gender") and (v.get("gender") or "").lower() != spec["gender"]:
                 why["gender/age"] += 1; continue
             ko = [x for x in (v.get("verified_languages") or []) if (x.get("language") or "").startswith("ko")]
-            if not (v.get("language") or "").startswith("ko") and not ko:
+            if not (v.get("language") or "").startswith("ko"):     # 모국어가 한국어인 화자만(12/1: 미국 화자가 '한국어 가능'으로 걸려 억양 위험)
                 why["lang"] += 1; continue
             text = " ".join(str(v.get(k) or "") for k in ("descriptive", "use_case", "description", "name")).lower()
             score = sum(2 for w in pref if w in text) + math.log10(1 + (v.get("cloned_by_count") or 0))
