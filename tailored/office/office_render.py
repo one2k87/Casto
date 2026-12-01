@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import os
 import random
 import subprocess
@@ -91,7 +92,7 @@ def sh(*a):
     subprocess.run(["ffmpeg", "-v", "error", "-y", *a], check=True)
 
 
-def text_png(text, path, size=64, lang="ko", box=False):
+def text_png(text, path, size=64, lang="ko", box=False, name=None, color=(255, 250, 238)):
     f = ImageFont.truetype(FONT, size, index=FONT_IDX.get(lang, 1))
     d0 = ImageDraw.Draw(Image.new("L", (1, 1)))
     lines, maxw = [], W * 0.84
@@ -109,18 +110,29 @@ def text_png(text, path, size=64, lang="ko", box=False):
     ws = [d0.textbbox((0, 0), l, font=f, stroke_width=6) for l in lines]
     tw = max(b[2] - b[0] for b in ws) + 40
     th = sum(b[3] - b[1] for b in ws) + 24 * len(lines) + 16
-    im = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    nh = 0
+    if name:                                            # 말하는 캐릭터 이름표(색 = 캐릭터 색)
+        fn = ImageFont.truetype(FONT, int(size * 0.72), index=FONT_IDX.get(lang, 1))
+        nb = d0.textbbox((0, 0), name, font=fn)
+        nw, nh = nb[2] - nb[0] + 36, nb[3] - nb[1] + 22
+        tw = max(tw, nw)
+    im = Image.new("RGBA", (tw, th + nh + (10 if nh else 0)), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     if box:
         d.rounded_rectangle((0, 0, tw - 1, th - 1), radius=22, fill=(30, 26, 22, 150))
     y = 12
+    if name:
+        x0 = (tw - nw) / 2
+        d.rounded_rectangle((x0, 0, x0 + nw, nh), radius=nh // 2, fill=color + (235,))
+        d.text((x0 + 18 - nb[0], (nh - (nb[3] - nb[1])) / 2 - nb[1]), name, font=fn, fill=(38, 30, 24))
+        y = nh + 10 + 12
     for l, b in zip(lines, ws):
         w = b[2] - b[0]
         d.text(((tw - w) / 2 - b[0], y - b[1]), l, font=f, fill=(255, 250, 238),
                stroke_width=0 if box else 6, stroke_fill=(40, 32, 26))
         y += b[3] - b[1] + 24
     im.save(path)
-    return tw, th
+    return im.size
 
 
 def stamp(t):
@@ -128,16 +140,64 @@ def stamp(t):
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
+def _hex(c):
+    c = c.lstrip("#"); return tuple(int(c[k:k + 2], 16) for k in (0, 2, 4))
+
+
+def load_voice(ep_dir):
+    """voice_job.json + voice/lines.json → {id: {who, name, color, fx, file, dur, text_ko, sub}} (없으면 None)."""
+    jp, lp = os.path.join(ep_dir, "voice_job.json"), os.path.join(ep_dir, "voice", "lines.json")
+    if not (os.path.exists(jp) and os.path.exists(lp)):
+        return None
+    job = json.load(open(jp, encoding="utf-8")); rec = {x["id"]: x for x in json.load(open(lp, encoding="utf-8"))["lines"]}
+    out = {}
+    for l in job["lines"]:
+        who = l["who"]; al = job.get("aliases", {}).get(who)
+        spec = al or job["roles"][who]
+        r = rec[l["id"]]
+        out[l["id"]] = {"who": who, "name": None if who == "narrator" else spec.get("name_ko"),
+                        "color": _hex(spec.get("color", "#FFF8EC")), "fx": (al or {}).get("fx"),
+                        "file": os.path.join(ep_dir, "voice", r["file"]), "dur": r["dur"],
+                        "ko": re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", "", l["text"])).strip(), "sub": l.get("sub", {})}
+    return out
+
+
+def voice_fx(src, dst, fx):
+    """whale: 낮고 크게(피치 -4반음 정도 + 넓은 울림)."""
+    if fx == "whale":
+        af = "asetrate=44100*0.86,aresample=44100,atempo=1.08,aecho=0.8:0.6:70|140:0.22|0.14,volume=1.3"
+    else:
+        af = "anull"
+    sh("-i", src, "-af", af, "-ar", "44100", "-ac", "1", dst)
+    return dst
+
+
 def render(ep_dir, out, music=None, burn=None):
     conti = json.load(open(os.path.join(ep_dir, "conti.json"), encoding="utf-8"))
     plan = json.load(open(os.path.join(ep_dir, "render.json"), encoding="utf-8"))
     narr = {c["id"]: c.get("narr") or {} for c in conti["cuts"]}
+    voice = load_voice(ep_dir) if plan.get("voice", True) else None
     work = out + "_work"; os.makedirs(work, exist_ok=True)
+    tempo = plan.get("voice_tempo", 1.0)                 # 대사 전체 빠르기(1.08 = 8% 빠르게, 음높이 유지)
+    if voice and tempo != 1.0:
+        for lid, ln in voice.items():
+            dst = os.path.join(work, f"t_{lid}.wav")
+            sh("-i", ln["file"], "-af", f"atempo={tempo}", dst)
+            ln["file"], ln["dur"] = dst, round(ln["dur"] / tempo, 3)
     rng = random.Random(7)
-    parts, starts, t = [], [], 0.0
+    gap, lead, tail = plan.get("gap", 0.1), plan.get("lead", 0.12), plan.get("tail", 0.25)
+    parts, starts, t, events = [], [], 0.0, []          # events: (start, end, line)
     for k, seg in enumerate(plan["segments"]):
         p = os.path.join(work, f"s{k:02d}.mp4")
+        # 이 세그먼트의 대사 배치(at = 세그먼트 안 시작 초, 없으면 앞 대사 뒤에 이어서)
+        placed, cur = [], lead
+        for item in (seg.get("lines") or []) if voice else []:
+            lid, at = (item, None) if isinstance(item, str) else (item["id"], item.get("at"))
+            a = max(cur, at if at is not None else cur)
+            placed.append((a, voice[lid])); cur = a + voice[lid]["dur"] + gap
+        need = (cur - gap + tail) if placed else 0
         if seg["type"] == "still":
+            seg = dict(seg, sec=max(seg["sec"], need))
             enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                                     "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
                                     "-pix_fmt", "yuv420p", p], stdin=subprocess.PIPE)
@@ -155,62 +215,101 @@ def render(ep_dir, out, music=None, burn=None):
                 subs.append(q)
             lst = os.path.join(work, f"s{k:02d}.txt")
             open(lst, "w").write("".join(f"file '{os.path.abspath(q)}'\n" for q in subs))
-            sh("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", p)
-            d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
-                                     capture_output=True, text=True).stdout)
+            sh("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", p + ".raw.mp4")
+            d0 = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p + ".raw.mp4"],
+                                      capture_output=True, text=True).stdout)
+            if need > d0 + 0.05:                        # 대사가 더 길면: 최대 2배 느리게(스톱모션이라 자연스러움) + 남으면 마지막 프레임 정지
+                k = min(need / d0, seg.get("max_slow", 2.0))
+                rest = max(need - d0 * k, 0)
+                vf = f"setpts=PTS*{k:.4f},fps={FPS}" + (f",tpad=stop_mode=clone:stop_duration={rest:.2f}" if rest > 0.02 else "")
+                sh("-i", p + ".raw.mp4", "-vf", vf, "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", p)
+                d = d0 * k + rest
+            else:
+                os.replace(p + ".raw.mp4", p); d = d0
+        for a, ln in placed:
+            events.append([t + a, t + a + ln["dur"], ln])
         starts.append(t); t += d; parts.append(p)
-        print(f"[office] seg{k} {seg.get('img') or seg.get('clip')} {d:.2f}s", flush=True)
+        print(f"[office] seg{k} {seg.get('img') or seg.get('clip')} {d:.2f}s 대사 {len(placed)}", flush=True)
     total = t
     lst = os.path.join(work, "all.txt")
     open(lst, "w").write("".join(f"file '{os.path.abspath(q)}'\n" for q in parts))
     raw = os.path.join(work, "raw.mp4")
     sh("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", raw)
 
-    # 내레이션 구간
+    # 자막 구간: 목소리가 있으면 대사 단위, 없으면 콘티 narr
     spans = []
-    for k, seg in enumerate(plan["segments"]):
-        cid = seg.get("narr")
-        if cid and any(narr.get(cid, {}).values()):
-            if spans:
-                spans[-1][1] = min(starts[k] - 0.1, spans[-1][0] + 6.5)
-            spans.append([starts[k] + 0.1, (starts[k + 1] if k + 1 < len(starts) else total) - 0.1, narr[cid]])
+    if voice:
+        for n, (a, b, ln) in enumerate(events):
+            nxt = events[n + 1][0] if n + 1 < len(events) else total
+            end = min(max(b + 0.5, a + 1.0), nxt - 0.05, total - 0.05)
+            spans.append([a, end, dict(ln["sub"], ko=ln["ko"]), ln])
+    else:
+        for k, seg in enumerate(plan["segments"]):
+            cid = seg.get("narr")
+            if cid and any(narr.get(cid, {}).values()):
+                if spans:
+                    spans[-1][1] = min(starts[k] - 0.1, spans[-1][0] + 6.5)
+                spans.append([starts[k] + 0.1, (starts[k + 1] if k + 1 < len(starts) else total) - 0.1, narr[cid], None])
     for lang in ("ko", "en", "ja", "es"):
         with open(f"{os.path.splitext(out)[0]}.{lang}.srt", "w", encoding="utf-8") as f:
             n = 0
-            for a, b, tx in spans:
+            for a, b, tx, ln in spans:
                 if tx.get(lang):
-                    n += 1; f.write(f"{n}\n{stamp(a)} --> {stamp(b)}\n{tx[lang]}\n\n")
+                    n += 1
+                    who = (ln or {}).get("name")
+                    body = tx[lang] if not who or lang != "ko" else f"{who}: {tx[lang]}"
+                    f.write(f"{n}\n{stamp(a)} --> {stamp(b)}\n{body}\n\n")
 
-    # 글자 오버레이(태그 줄 + 선택적 자막)
+    # 화면 글자(태그 줄 + 선택적 자막)
     ins, filt, last = [], [], "[0:v]"
     tag = conti.get("tag_line", {}).get(burn or "ko")
     ov = []
     if tag:
-        tp = os.path.join(work, "tag.png"); tw, th = text_png(tag, tp, 58, burn or "ko", box=True)
+        tp = os.path.join(work, "tag.png"); text_png(tag, tp, 58, burn or "ko", box=True)
         ov.append((tp, 60, 150, 0.15, plan.get("tag_sec", 2.0)))
     if burn:
-        for i, (a, b, tx) in enumerate(spans):
+        for i, (a, b, tx, ln) in enumerate(spans):
             if not tx.get(burn):
                 continue
-            cp = os.path.join(work, f"cap{i}.png"); cw, chh = text_png(tx[burn], cp, 62, burn)
-            ov.append((cp, (W - cw) // 2, int(H * 0.70), a, b))
+            cp = os.path.join(work, f"cap{i}.png")
+            cw, chh = text_png(tx[burn], cp, 62, burn, name=(ln or {}).get("name") if burn == "ko" else None,
+                               color=(ln or {}).get("color", (255, 250, 238)))
+            ov.append((cp, (W - cw) // 2, int(H * 0.69) - (chh - 100 if (ln or {}).get("name") else 0) // 2, a, b))
     for i, (p, x, y, a, b) in enumerate(ov):
         ins += ["-i", p]
-        nxt = f"[v{i}]"
-        filt.append(f"{last}[{i + 1}:v]overlay={x}:{y}:enable='between(t,{a:.2f},{b:.2f})'{nxt}")
-        last = nxt
-    mi = len(ov) + 1
+        filt.append(f"{last}[{i + 1}:v]overlay={x}:{y}:enable='between(t,{a:.2f},{b:.2f})'[v{i}]")
+        last = f"[v{i}]"
+    nxt_in = len(ov) + 1
+    alabels = []
+    if voice and events:                                 # 대사 트랙
+        vl = []
+        for n, (a, b, ln) in enumerate(events):
+            src = ln["file"]
+            if ln.get("fx"):
+                src = voice_fx(src, os.path.join(work, f"fx{n}.wav"), ln["fx"])
+            ins += ["-i", src]
+            ms = int(a * 1000)
+            filt.append(f"[{nxt_in}:a]adelay={ms}|{ms},apad[vl{n}]"); vl.append(f"[vl{n}]"); nxt_in += 1
+        filt.append("".join(vl) + f"amix=inputs={len(vl)}:normalize=0:duration=longest,atrim=0:{total:.2f},asplit=2[vox][vkey]")
     if music:
         ins += ["-i", music]
-        g = plan.get("music_gain", 0.5)
-        filt.append(f"[{mi}:a]atrim=0:{total:.2f},volume={g},afade=t=in:d=0.4,afade=t=out:st={total - 1.4:.2f}:d=1.4[a]")
-    fc = ";".join(filt)
+        g = plan.get("music_gain", 0.5) * (0.6 if voice else 1.0)
+        filt.append(f"[{nxt_in}:a]atrim=0:{total:.2f},volume={g},afade=t=in:d=0.4,afade=t=out:st={total - 1.4:.2f}:d=1.4[bgm0]")
+        if voice and events:                             # 대사 나올 때 음악을 살짝 낮춤
+            filt.append("[bgm0][vkey]sidechaincompress=threshold=0.03:ratio=5:attack=20:release=350[bgm]")
+        else:
+            filt.append("[bgm0]anull[bgm]")
+        alabels.append("[bgm]")
+    if voice and events:
+        alabels.append("[vox]")
+    if alabels:
+        filt.append("".join(alabels) + f"amix=inputs={len(alabels)}:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]")
     cmd = ["-i", raw, *ins]
-    if fc:
-        cmd += ["-filter_complex", fc]
+    if filt:
+        cmd += ["-filter_complex", ";".join(filt)]
     cmd += ["-map", last if ov else "0:v"]
-    if music:
-        cmd += ["-map", "[a]", "-c:a", "aac", "-b:a", "160k"]
+    if alabels:
+        cmd += ["-map", "[a]", "-c:a", "aac", "-b:a", "192k"]
     cmd += ["-c:v", "libx264", "-crf", "19", "-preset", "medium", "-pix_fmt", "yuv420p", "-t", f"{total:.2f}", out]
     sh(*cmd)
     print(f"[office] ✅ {out} ({total:.1f}s)")

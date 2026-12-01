@@ -133,8 +133,11 @@ def record(job, vdir, casting):
     out = []
     for i, l in enumerate(lines):
         a, b = segs.get(i, [0, 0])
+        e = b + 0.10
+        if i + 1 < len(lines) and (i + 1) in segs:          # 다음 줄 첫소리가 섞이지 않게(12/1 '잠'·'택' 섞임 실측)
+            e = min(e, segs[i + 1][0] - 0.03)
         p = os.path.join(vdir, "lines", f"{l['id']}.wav")
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(a - 0.03, 0):.3f}", "-to", f"{b + 0.10:.3f}", "-i", full,
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(a - 0.03, 0):.3f}", "-to", f"{e:.3f}", "-i", full,
                         "-af", "afade=t=in:d=0.02,areverse,afade=t=in:d=0.05,areverse", "-ar", "44100", "-ac", "1", p], check=True)
         out.append({"id": l["id"], "who": l["who"], "file": f"lines/{l['id']}.wav", "dur": round(dur(p), 3),
                     "start": round(a, 3), "end": round(b, 3)})

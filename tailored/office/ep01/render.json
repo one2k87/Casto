@@ -1,15 +1,141 @@
-{"note": "6시 정각 조립본. c03 영상은 1.4초 뒤 캐릭터 변형 오류 → 앞 1.4초 + 정지 2컷(c03b,c03c)으로 릴레이. c06 시험 클립은 3.2~5.0초에 사람 손이 비쳐 잘라냄.",
- "tag_sec": 2.1, "music_gain": 0.5,
+{
+ "note": "6시 정각 조립본. c03 영상은 1.4초 뒤 캐릭터 변형 오류 → 앞 1.4초 + 정지 2컷(c03b,c03c)으로 릴레이. c06 시험 클립은 3.2~5.0초에 사람 손이 비쳐 잘라냄. 12/1 목소리: 세그먼트 lines = voice_job.json 대사 id(at = 세그먼트 안 시작 초). 대사가 길면 컷이 늘어남(영상은 마지막 프레임 정지).",
+ "tag_sec": 2.1,
+ "music_gain": 0.55,
  "segments": [
-  {"type":"still","img":"cand/c01_0.png","sec":2.4,"cam":"push","narr":"c01"},
-  {"type":"still","img":"cand/c02_0.png","sec":2.4,"cam":"zoom_in","narr":"c02"},
-  {"type":"video","clip":"c03.mp4","parts":[[0,1.4]],"narr":"c03"},
-  {"type":"still","img":"cand/c03b_0.png","sec":1.3,"cam":"push"},
-  {"type":"still","img":"cand/c03c_0.png","sec":1.4,"cam":"push"},
-  {"type":"still","img":"cand/c04_0.png","sec":2.0,"cam":"shake","narr":"c04"},
-  {"type":"video","clip":"c05.mp4","parts":[[0,4.6]],"narr":"c05"},
-  {"type":"video","clip":"motion/bandi_6pm.mp4","parts":[[0,3.2],[5.0,7.9]],"narr":"c06"},
-  {"type":"still","img":"cand/c07_0.png","sec":3.0,"cam":"slow_push","narr":"c07"},
-  {"type":"still","img":"cand/c08_0.png","sec":2.8,"cam":"pan"},
-  {"type":"still","img":"cand/c09_1.png","sec":3.6,"cam":"push","narr":"c09"}
- ]}
+  {
+   "type": "still",
+   "img": "cand/c01_0.png",
+   "sec": 2.4,
+   "cam": "push",
+   "narr": "c01",
+   "lines": [
+    "L01"
+   ]
+  },
+  {
+   "type": "still",
+   "img": "cand/c02_0.png",
+   "sec": 2.4,
+   "cam": "zoom_in",
+   "narr": "c02",
+   "lines": [
+    "L02",
+    "L03"
+   ]
+  },
+  {
+   "type": "video",
+   "clip": "c03.mp4",
+   "parts": [
+    [
+     0,
+     1.4
+    ]
+   ],
+   "narr": "c03",
+   "lines": [
+    "L04"
+   ]
+  },
+  {
+   "type": "still",
+   "img": "cand/c03b_0.png",
+   "sec": 1.3,
+   "cam": "push",
+   "lines": [
+    "L05"
+   ]
+  },
+  {
+   "type": "still",
+   "img": "cand/c03c_0.png",
+   "sec": 1.4,
+   "cam": "push",
+   "lines": [
+    "L06"
+   ]
+  },
+  {
+   "type": "still",
+   "img": "cand/c04_0.png",
+   "sec": 2.0,
+   "cam": "shake",
+   "narr": "c04",
+   "lines": [
+    "L07",
+    "L08"
+   ]
+  },
+  {
+   "type": "video",
+   "clip": "c05.mp4",
+   "parts": [
+    [
+     0,
+     4.6
+    ]
+   ],
+   "narr": "c05",
+   "lines": [
+    "L09"
+   ]
+  },
+  {
+   "type": "video",
+   "clip": "motion/bandi_6pm.mp4",
+   "parts": [
+    [
+     0,
+     3.2
+    ],
+    [
+     5.0,
+     7.9
+    ]
+   ],
+   "narr": "c06",
+   "lines": [
+    "L10",
+    {
+     "id": "L11",
+     "at": 3.4
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "img": "cand/c07_0.png",
+   "sec": 3.0,
+   "cam": "slow_push",
+   "narr": "c07",
+   "lines": [
+    "L12",
+    "L13"
+   ]
+  },
+  {
+   "type": "still",
+   "img": "cand/c08_0.png",
+   "sec": 2.8,
+   "cam": "pan",
+   "lines": [
+    "L14"
+   ]
+  },
+  {
+   "type": "still",
+   "img": "cand/c09_1.png",
+   "sec": 3.6,
+   "cam": "push",
+   "narr": "c09",
+   "lines": [
+    "L15"
+   ]
+  }
+ ],
+ "voice_tempo": 1.08,
+ "gap": 0.08,
+ "lead": 0.1,
+ "tail": 0.22
+}

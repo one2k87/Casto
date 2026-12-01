@@ -6,7 +6,7 @@
    "id": "L01",
    "who": "narrator",
    "file": "lines/L01.wav",
-   "dur": 3.22,
+   "dur": 3.09,
    "start": 0.0,
    "end": 3.12
   },
@@ -14,7 +14,7 @@
    "id": "L02",
    "who": "narrator",
    "file": "lines/L02.wav",
-   "dur": 4.85,
+   "dur": 4.72,
    "start": 3.12,
    "end": 7.84
   },
@@ -22,7 +22,7 @@
    "id": "L03",
    "who": "whale",
    "file": "lines/L03.wav",
-   "dur": 1.41,
+   "dur": 1.28,
    "start": 7.84,
    "end": 9.12
   },
@@ -30,7 +30,7 @@
    "id": "L04",
    "who": "bok",
    "file": "lines/L04.wav",
-   "dur": 3.105,
+   "dur": 2.975,
    "start": 9.12,
    "end": 12.095
   },
@@ -38,7 +38,7 @@
    "id": "L05",
    "who": "kamel",
    "file": "lines/L05.wav",
-   "dur": 2.075,
+   "dur": 1.945,
    "start": 12.095,
    "end": 14.04
   },
@@ -46,7 +46,7 @@
    "id": "L06",
    "who": "kong",
    "file": "lines/L06.wav",
-   "dur": 2.45,
+   "dur": 2.32,
    "start": 14.04,
    "end": 16.36
   },
@@ -54,7 +54,7 @@
    "id": "L07",
    "who": "bandi",
    "file": "lines/L07.wav",
-   "dur": 1.69,
+   "dur": 1.56,
    "start": 16.36,
    "end": 17.92
   },
@@ -62,7 +62,7 @@
    "id": "L08",
    "who": "narrator",
    "file": "lines/L08.wav",
-   "dur": 3.81,
+   "dur": 3.68,
    "start": 17.92,
    "end": 21.6
   },
@@ -70,7 +70,7 @@
    "id": "L09",
    "who": "narrator",
    "file": "lines/L09.wav",
-   "dur": 4.61,
+   "dur": 4.48,
    "start": 21.6,
    "end": 26.08
   },
@@ -78,7 +78,7 @@
    "id": "L10",
    "who": "narrator",
    "file": "lines/L10.wav",
-   "dur": 1.57,
+   "dur": 1.44,
    "start": 26.08,
    "end": 27.52
   },
@@ -86,7 +86,7 @@
    "id": "L11",
    "who": "bandi",
    "file": "lines/L11.wav",
-   "dur": 1.662,
+   "dur": 1.532,
    "start": 27.52,
    "end": 29.052
   },
@@ -94,7 +94,7 @@
    "id": "L12",
    "who": "bok",
    "file": "lines/L12.wav",
-   "dur": 2.118,
+   "dur": 1.988,
    "start": 29.052,
    "end": 31.04
   },
@@ -102,7 +102,7 @@
    "id": "L13",
    "who": "narrator",
    "file": "lines/L13.wav",
-   "dur": 3.437,
+   "dur": 3.307,
    "start": 31.04,
    "end": 34.347
   },
@@ -110,7 +110,7 @@
    "id": "L14",
    "who": "whale",
    "file": "lines/L14.wav",
-   "dur": 0.823,
+   "dur": 0.693,
    "start": 34.347,
    "end": 35.04
   },
