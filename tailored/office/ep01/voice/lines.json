@@ -1,5 +1,5 @@
 {
- "sig": "e67e57d80546",
+ "sig": "3a97ac01389b",
  "model": "eleven_v4",
  "lines": [
   {
@@ -7,18 +7,18 @@
    "who": "narrator",
    "say": "꼬리공사의 퇴근 시간은 여섯 시입니다.",
    "file": "lines/L01.wav",
-   "dur": 2.85,
+   "dur": 2.77,
    "start": 0.0,
-   "end": 2.88
+   "end": 2.8
   },
   {
    "id": "L02",
    "who": "narrator",
    "say": "그런데 다섯 시 오십오 분만 되면, 꼭 그분이 오십니다.",
    "file": "lines/L02.wav",
-   "dur": 4.48,
-   "start": 2.88,
-   "end": 7.36
+   "dur": 4.32,
+   "start": 2.8,
+   "end": 7.12
   },
   {
    "id": "L03",
@@ -26,8 +26,8 @@
    "say": "잠깐.",
    "file": "lines/L03.wav",
    "dur": 0.4,
-   "start": 7.36,
-   "end": 7.76
+   "start": 7.12,
+   "end": 7.52
   },
   {
    "id": "L04",
@@ -35,8 +35,8 @@
    "say": "카멜 대리, 이것 좀.",
    "file": "lines/L04.wav",
    "dur": 1.68,
-   "start": 7.76,
-   "end": 9.44
+   "start": 7.52,
+   "end": 9.2
   },
   {
    "id": "L05",
@@ -44,16 +44,16 @@
    "say": "넵! 콩아, 이거.",
    "file": "lines/L05.wav",
    "dur": 1.6,
-   "start": 9.44,
-   "end": 11.04
+   "start": 9.2,
+   "end": 10.8
   },
   {
    "id": "L06",
    "who": "kong",
    "say": "네? …반디 씨.",
    "file": "lines/L06.wav",
-   "dur": 1.76,
-   "start": 11.04,
+   "dur": 2.0,
+   "start": 10.8,
    "end": 12.8
   },
   {
@@ -61,45 +61,45 @@
    "who": "bandi",
    "say": "…네.",
    "file": "lines/L07.wav",
-   "dur": 0.88,
+   "dur": 1.04,
    "start": 12.8,
-   "end": 13.68
+   "end": 13.84
   },
   {
    "id": "L08",
    "who": "narrator",
    "say": "일은 아래로 흐릅니다. 맨 아래까지.",
    "file": "lines/L08.wav",
-   "dur": 3.68,
-   "start": 13.68,
-   "end": 17.36
+   "dur": 3.36,
+   "start": 13.84,
+   "end": 17.2
   },
   {
    "id": "L09",
    "who": "narrator",
    "say": "반디의 꼬리는 여섯 시가 가까울수록 밝아집니다.",
    "file": "lines/L09.wav",
-   "dur": 4.0,
-   "start": 17.36,
-   "end": 21.36
+   "dur": 3.68,
+   "start": 17.2,
+   "end": 20.88
   },
   {
    "id": "L10",
    "who": "narrator",
    "say": "여섯 시 정각.",
    "file": "lines/L10.wav",
-   "dur": 1.28,
-   "start": 21.36,
-   "end": 22.64
+   "dur": 1.36,
+   "start": 20.88,
+   "end": 22.24
   },
   {
    "id": "L11",
    "who": "bandi",
    "say": "퇴근하겠습니다!",
    "file": "lines/L11.wav",
-   "dur": 1.36,
-   "start": 22.64,
-   "end": 24.0
+   "dur": 1.28,
+   "start": 22.24,
+   "end": 23.52
   },
   {
    "id": "L12",
@@ -107,35 +107,35 @@
    "say": "…누가 불 좀 켜 봐.",
    "file": "lines/L12.wav",
    "dur": 1.68,
-   "start": 24.0,
-   "end": 25.68
+   "start": 23.52,
+   "end": 25.2
   },
   {
    "id": "L13",
    "who": "narrator",
    "say": "사무실의 유일한 조명이 퇴근했습니다.",
    "file": "lines/L13.wav",
-   "dur": 3.12,
-   "start": 25.68,
-   "end": 28.8
+   "dur": 2.96,
+   "start": 25.2,
+   "end": 28.16
   },
   {
    "id": "L14",
    "who": "whale",
    "say": "흠.",
    "file": "lines/L14.wav",
-   "dur": 0.88,
-   "start": 28.8,
-   "end": 29.68
+   "dur": 0.72,
+   "start": 28.16,
+   "end": 28.88
   },
   {
    "id": "L15",
    "who": "mu",
    "say": "수고했어. …어? 하나 비네.",
    "file": "lines/L15.wav",
-   "dur": 3.07,
-   "start": 29.68,
-   "end": 32.8
+   "dur": 2.75,
+   "start": 28.88,
+   "end": 31.68
   }
  ]
 }
