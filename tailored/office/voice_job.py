@@ -26,6 +26,8 @@ import os
 import subprocess
 import sys
 
+import shutil
+
 import requests
 
 API = "https://api.elevenlabs.io"
@@ -250,6 +252,61 @@ def record(job, vdir, casting):
     return meta_p
 
 
+def sts_pass(job, vdir, casting):
+    """사용자가 직접 연기한 녹음(voice/rec/<id>.wav)이 있는 줄은 Voice Changer로 캐릭터 목소리로 바꿔 덮어쓴다(12/1 사용자 결정).
+    POST /v1/voice-changer/{voice_id} (multipart: audio, model_id=eleven_multilingual_sts_v2, remove_background_noise)
+    비용: 오디오 1분당 1,000자. 결과 voice/sts/<id>.wav(캐시: 녹음 파일 해시+목소리+설정이 같으면 다시 안 부름) → lines/<id>.wav."""
+    rec_dir = os.path.join(vdir, "rec")
+    if not os.path.isdir(rec_dir):
+        return 0
+    alias = job.get("aliases", {})
+    cfg = job.get("sts", {})
+    model = cfg.get("model", "eleven_multilingual_sts_v2")
+    os.makedirs(os.path.join(vdir, "sts"), exist_ok=True)
+    cache_p = os.path.join(vdir, "sts", "cache.json")
+    cache = json.load(open(cache_p, encoding="utf-8")) if os.path.exists(cache_p) else {}
+    meta_p = os.path.join(vdir, "lines.json")
+    meta = json.load(open(meta_p, encoding="utf-8"))
+    by_id = {x["id"]: x for x in meta["lines"]}
+    n = 0
+    for l in job["lines"]:
+        src = os.path.join(rec_dir, f"{l['id']}.wav")
+        if not os.path.exists(src):
+            continue
+        who = l["who"]; role = alias[who]["voice"] if who in alias else who
+        v = casting[role]["voice_id"]
+        pre = (job["roles"].get(role, {}).get("pre_pitch") or 0) if who not in alias else 0
+        key = hashlib.sha1(open(src, "rb").read() + json.dumps([v, model, pre, cfg.get("voice_settings")]).encode()).hexdigest()[:16]
+        out = os.path.join(vdir, "sts", f"{l['id']}.wav")
+        if cache.get(l["id"]) != key or not os.path.exists(out):
+            up = src
+            if pre:                                           # 음높이를 미리 조금 옮겨 두면 남↔여 변환이 덜 어색하다(배역 설정)
+                up = os.path.join(vdir, "sts", f"_{l['id']}_pre.wav")
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af",
+                                f"asetrate=44100*{2 ** (pre / 12):.5f},aresample=44100,atempo={1 / 2 ** (pre / 12):.5f}", up], check=True)
+            data = {"model_id": model, "remove_background_noise": str(cfg.get("remove_background_noise", True)).lower()}
+            if cfg.get("voice_settings"):
+                data["voice_settings"] = json.dumps(cfg["voice_settings"])
+            hdr = {"xi-api-key": os.environ["ELEVEN_API_KEY"].strip()}
+            r = requests.post(f"{API}/v1/voice-changer/{v}", params={"output_format": "mp3_44100_128"}, headers=hdr,
+                              data=data, files={"audio": (os.path.basename(up), open(up, "rb"), "audio/wav")}, timeout=300)
+            if r.status_code != 200:
+                raise SystemExit(f"[voice] {l['id']} 목소리 바꾸기 실패 {r.status_code}: {r.text[:300]}")
+            mp3 = out[:-4] + ".mp3"
+            open(mp3, "wb").write(r.content)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ar", "44100", "-ac", "1", out], check=True)
+            os.remove(mp3)
+            cache[l["id"]] = key; n += 1
+            print(f"[voice] ✅ 연기 → {role} 목소리: {l['id']}", flush=True)
+        dst = os.path.join(vdir, "lines", f"{l['id']}.wav")
+        shutil.copyfile(out, dst)
+        by_id[l["id"]].update({"dur": round(dur(dst), 3), "source": "연기+목소리 바꾸기"})
+    json.dump(cache, open(cache_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(meta, open(meta_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"[voice] 목소리 바꾸기 새로 {n}줄", flush=True)
+    return n
+
+
 def main(ep_dir, preview):
     job = json.load(open(os.path.join(ep_dir, "voice_job.json"), encoding="utf-8"))
     vdir = os.path.join(ep_dir, "voice"); os.makedirs(vdir, exist_ok=True)
@@ -258,6 +315,7 @@ def main(ep_dir, preview):
     if any(r.get("library") for r in job["roles"].values()):
         casting = cast_library(job, vdir, casting)
     record(job, vdir, casting)
+    sts_pass(job, vdir, casting)
     sub_info("끝")
     full = os.path.join(vdir, "dialogue_full.mp3")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=0x1e1a16:s=360x640:r=10", "-i", full,

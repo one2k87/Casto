@@ -1,0 +1,139 @@
+<title>꼬리공사 녹음 대본</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Gowun+Batang:wght@700&display=swap">
+<style>
+/* 레이아웃: 위 = 녹음 규칙 한 줄 요약, 가운데 = 지금 읽을 한 줄(크게), 아래 = 전체 대본 목록. 펠트 사무실 톤의 따뜻한 회갈색 + 반딧불 연두 하나 */
+:root{
+  --bg:#f3efe8; --panel:#fbf9f5; --fg:#2b2622; --muted:#6f665d; --line:#ddd4c8;
+  --accent:#5f8a1f; --accent-soft:#e6efd2; --warn:#a4561b;
+  --ff-text:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --ff-display:"Gowun Batang","Nanum Myeongjo",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1c1916; --panel:#26221e; --fg:#f1ebe2; --muted:#a99f93; --line:#3b352f;
+  --accent:#b6e05a; --accent-soft:#2f3a1c; --warn:#e8a06a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1c1916; --panel:#26221e; --fg:#f1ebe2; --muted:#a99f93; --line:#3b352f;
+  --accent:#b6e05a; --accent-soft:#2f3a1c; --warn:#e8a06a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--ff-text);font-size:15px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:20px}
+header{display:grid;gap:4px}
+.eyebrow{font-size:12px;letter-spacing:.08em;color:var(--muted)}
+h1{font-family:var(--ff-display);font-size:26px;line-height:1.25;margin:0;text-wrap:balance}
+.rules{display:grid;gap:6px;margin:0;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;list-style:none}
+.rules li{display:flex;gap:8px}
+.rules b{color:var(--accent);min-width:1.2em}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:14px;min-height:300px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--fg);font-weight:500}
+.dot{width:9px;height:9px;border-radius:50%}
+.count{margin-left:auto;font-variant-numeric:tabular-nums}
+.say{font-size:clamp(28px,7vw,44px);font-weight:700;line-height:1.35;margin:0;text-wrap:balance;word-break:keep-all}
+.dir{margin:0;color:var(--muted);font-size:16px}
+.dir strong{color:var(--warn);font-weight:500}
+.nav{display:flex;gap:10px;flex-wrap:wrap}
+button{font:inherit;font-size:15px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:700}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.list{display:grid;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
+.row{display:grid;grid-template-columns:3.2em 6.5em 1fr;gap:10px;padding:10px 14px;border-top:1px solid var(--line);cursor:pointer;align-items:baseline}
+.row:first-child{border-top:0}
+.row[aria-current="true"]{background:var(--accent-soft)}
+.row .id{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
+.row .who{font-size:13px;color:var(--muted)}
+.row .txt{min-width:0}
+.row .txt small{display:block;color:var(--muted);font-size:13px}
+.send{padding:14px 16px;border:1px dashed var(--line);border-radius:12px;display:grid;gap:6px}
+.send code{font-size:13px;word-break:break-all}
+@media (max-width:480px){.row{grid-template-columns:2.6em 1fr}.row .who{grid-column:2}.row .txt{grid-column:1/-1}}
+@media (prefers-reduced-motion:no-preference){.say{transition:opacity .15s}}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">꼬리 마을 사무소 · 1화 「6시 정각」 · 15줄 · 약 1분</span>
+    <h1>녹음 대본</h1>
+  </header>
+
+  <ul class="rules" aria-label="녹음 규칙">
+    <li><b>1</b><span>휴대폰 음성 메모로 <strong>한 파일</strong>에 처음부터 끝까지 이어서 녹음해요. 조용한 방, 입에서 한 뼘.</span></li>
+    <li><b>2</b><span>한 줄 읽고 <strong>2초 쉬기</strong>. 번호나 배역 이름은 읽지 않아요.</span></li>
+    <li><b>3</b><span>틀리면 <strong>“다시”</strong>라고 말하고 그 줄을 처음부터. 마지막 시도만 씁니다.</span></li>
+    <li><b>4</b><span>여자 배역도 평소 목소리로, 말투와 감정만 살려 주세요. 목소리는 자동으로 캐릭터로 바뀝니다. 가성은 오히려 어색해져요.</span></li>
+  </ul>
+
+  <section class="stage" aria-live="polite">
+    <div class="meta">
+      <span class="chip"><span class="dot" id="dot"></span><span id="who"></span></span>
+      <span id="len"></span>
+      <span class="count" id="count"></span>
+    </div>
+    <p class="say" id="say"></p>
+    <p class="dir" id="dir"></p>
+    <div class="nav">
+      <button id="prev" type="button">이전 줄</button>
+      <button id="next" class="primary" type="button">다음 줄</button>
+      <button id="wake" type="button">화면 계속 켜두기</button>
+    </div>
+  </section>
+
+  <section class="list" id="list" aria-label="전체 대본"></section>
+
+  <section class="send">
+    <strong>녹음 끝나면</strong>
+    <span>파일을 Claude 채팅에 첨부하거나, 컴퓨터의 아래 폴더에 넣고 “녹음 넣었어”라고 말해 주세요. 줄 나누기, 캐릭터 목소리로 바꾸기, 영상 다시 만들기까지 자동으로 합니다.</span>
+    <code>Desktop/SolvUp_Workspace/Casto/tailored/office/ep01/voice/rec_in/</code>
+  </section>
+</div>
+
+<script>
+const CAST={narrator:["내레이터","#8a7d6d"],whale:["본부장(고래)","#6f8aa6"],bok:["복 팀장(복어)","#d9a441"],kamel:["카멜 대리(카멜레온)","#6fb27a"],kong:["콩(햄스터)","#e8955a"],bandi:["반디(반딧불이)","#a9cf3c"],mu:["무 셰프(고양이)","#7fbcb6"]};
+const LINES=[
+ ["L01","narrator","꼬리공사의 퇴근 시간은 여섯 시입니다.","다큐 해설처럼 담담하게. 살짝 남 일 보듯이.",2.8],
+ ["L02","narrator","그런데 다섯 시 오십오 분만 되면, 꼭 그분이 오십니다.","무서운 이야기 하듯 조금 낮게. <strong>“꼭”</strong>에 힘.",4.3],
+ ["L03","whale","잠깐.","아주 낮고 느리게 한 단어. 나중에 더 낮고 크게 가공돼요.",0.8],
+ ["L04","bok","카멜 대리, 이것 좀.","화를 꾹 참는 중. 숨을 참고 눌러서 말하듯.",1.7],
+ ["L05","kamel","넵! 콩아, 이거.","팀장한테는 과하게 싹싹하게, 콩한테는 바로 떠넘기듯 빠르게.",1.6],
+ ["L06","kong","네? …반디 씨.","입에 간식을 문 채 웅얼. 당황해서 바로 넘기기.",2.0],
+ ["L07","bandi","…네.","영혼 없이 짧게. 한숨 섞어도 좋아요.",1.0],
+ ["L08","narrator","일은 아래로 흐릅니다. 맨 아래까지.","담담하게. <strong>“맨 아래까지”</strong> 앞에서 한 박자 쉬기.",3.4],
+ ["L09","narrator","반디의 꼬리는 여섯 시가 가까울수록 밝아집니다.","자연 다큐 설명하듯. 살짝 감탄.",3.7],
+ ["L10","narrator","여섯 시 정각.","짧게 끊어서. 시계 종 치듯.",1.4],
+ ["L11","bandi","퇴근하겠습니다!","오늘 하루 중 가장 밝게. 신나서 튀어나오듯.",1.3],
+ ["L12","bok","…누가 불 좀 켜 봐.","깜깜한 데서 작게, 체념한 목소리.",1.7],
+ ["L13","narrator","사무실의 유일한 조명이 퇴근했습니다.","담담하게. 마지막을 살짝 내려서 펀치라인처럼.",3.0],
+ ["L14","whale","흠.","낮은 콧소리 한 번.",0.7],
+ ["L15","mu","수고했어. …어? 하나 비네.","무표정하게 툭. <strong>“어?”</strong>에서만 살짝 의아하게.",2.8]
+];
+let i=0;try{i=Math.min(+localStorage.getItem("rec_i")||0,LINES.length-1)}catch(e){}
+const $=id=>document.getElementById(id);
+function render(){
+  const [id,who,say,dir,sec]=LINES[i];
+  $("who").textContent=CAST[who][0];$("dot").style.background=CAST[who][1];
+  $("say").textContent=say;$("dir").innerHTML=dir;
+  $("len").textContent=`참고 길이 약 ${sec}초`;
+  $("count").textContent=`${id} · ${i+1} / ${LINES.length}`;
+  $("prev").disabled=i===0;$("next").textContent=i===LINES.length-1?"처음으로":"다음 줄";
+  document.querySelectorAll(".row").forEach((r,k)=>r.setAttribute("aria-current",k===i?"true":"false"));
+  try{localStorage.setItem("rec_i",i)}catch(e){}
+}
+const list=$("list");
+LINES.forEach(([id,who,say,dir],k)=>{
+  const r=document.createElement("div");r.className="row";r.tabIndex=0;r.setAttribute("role","button");
+  const a=document.createElement("span");a.className="id";a.textContent=id;
+  const b=document.createElement("span");b.className="who";b.textContent=CAST[who][0];
+  const c=document.createElement("span");c.className="txt";c.textContent=say;
+  const s=document.createElement("small");s.innerHTML=dir;c.appendChild(s);
+  r.append(a,b,c);r.onclick=()=>{i=k;render();window.scrollTo({top:0,behavior:"smooth"})};
+  r.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();r.onclick()}};
+  list.appendChild(r);
+});
+$("next").onclick=()=>{i=(i+1)%LINES.length;render()};
+$("prev").onclick=()=>{if(i>0){i--;render()}};
+document.addEventListener("keydown",e=>{if(e.target.closest&&e.target.closest(".row"))return;if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();$("next").click()}if(e.key==="ArrowLeft"){$("prev").click()}});
+let lock=null;
+$("wake").onclick=async()=>{try{lock=await navigator.wakeLock.request("screen");$("wake").textContent="화면 켜둠 ✓";lock.addEventListener("release",()=>{$("wake").textContent="화면 계속 켜두기"})}catch(e){$("wake").textContent="이 기기에선 안 돼요";$("wake").disabled=true}};
+render();
+</script>

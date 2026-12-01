@@ -288,5 +288,10 @@
  "text_normalization": "off",
  "settings": {
   "stability": 0.5
+ },
+ "sts": {
+  "model": "eleven_multilingual_sts_v2",
+  "remove_background_noise": true,
+  "note": "사용자 직접 연기(voice/rec/<id>.wav) → 배역 목소리로 변환. 남↔여 변환이 어색하면 roles.<배역>.pre_pitch(반음)로 미리 음높이를 옮긴다."
  }
 }
