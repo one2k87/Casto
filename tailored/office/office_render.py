@@ -172,6 +172,36 @@ def voice_fx(src, dst, fx):
     return dst
 
 
+
+def make_sfx(kind, path, sr=44100):
+    """효과음을 숫자로 만든다(외부 음원·키 없음). bell=퇴근 종, click=스위치, thud=서류 '착', tick=시계."""
+    rng = np.random.default_rng(3)
+    if kind == "bell":
+        t = np.arange(int(sr * 2.6)) / sr
+        x = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, a, d in
+                ((880, 1.0, 1.6), (880 * 2.76, 0.35, 3.0), (880 * 5.4, 0.12, 5.0), (1318.5, 0.5, 1.9)))
+        x[: int(sr * 0.004)] *= np.linspace(0, 1, int(sr * 0.004))
+        x *= 0.32
+    elif kind == "click":
+        n = int(sr * 0.06); t = np.arange(n) / sr
+        x = rng.normal(0, 1, n) * np.exp(-t * 120) * 0.5 + np.sin(2 * np.pi * 2200 * t) * np.exp(-t * 200) * 0.3
+    elif kind == "thud":
+        n = int(sr * 0.35); t = np.arange(n) / sr
+        noise = np.convolve(rng.normal(0, 1, n), np.ones(40) / 40, "same")
+        x = (np.sin(2 * np.pi * 95 * t) * np.exp(-t * 18) * 0.7 + noise * np.exp(-t * 35) * 2.2) * 0.6
+    elif kind == "tick":
+        n = int(sr * 0.03); t = np.arange(n) / sr
+        x = np.sin(2 * np.pi * 3200 * t) * np.exp(-t * 300) * 0.12
+    else:
+        raise ValueError(kind)
+    x = np.clip(x, -1, 1)
+    import wave
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((x * 32767).astype(np.int16).tobytes())
+    return path
+
+
 def render(ep_dir, out, music=None, burn=None):
     conti = json.load(open(os.path.join(ep_dir, "conti.json"), encoding="utf-8"))
     plan = json.load(open(os.path.join(ep_dir, "render.json"), encoding="utf-8"))
@@ -186,7 +216,7 @@ def render(ep_dir, out, music=None, burn=None):
             ln["file"], ln["dur"] = dst, round(ln["dur"] / tempo, 3)
     rng = random.Random(7)
     gap, lead, tail = plan.get("gap", 0.1), plan.get("lead", 0.12), plan.get("tail", 0.25)
-    parts, starts, t, events = [], [], 0.0, []          # events: (start, end, line)
+    parts, starts, t, events, sfx_events = [], [], 0.0, [], []          # events: (start, end, line)
     for k, seg in enumerate(plan["segments"]):
         p = os.path.join(work, f"s{k:02d}.mp4")
         # 이 세그먼트의 대사 배치(at = 세그먼트 안 시작 초, 없으면 앞 대사 뒤에 이어서)
@@ -228,6 +258,8 @@ def render(ep_dir, out, music=None, burn=None):
                 os.replace(p + ".raw.mp4", p); d = d0
         for a, ln in placed:
             events.append([t + a, t + a + ln["dur"], ln])
+        for fx in seg.get("sfx", []):
+            sfx_events.append((t + fx["at"], fx["kind"], fx.get("gain", 1.0)))
         starts.append(t); t += d; parts.append(p)
         print(f"[office] seg{k} {seg.get('img') or seg.get('clip')} {d:.2f}s 대사 {len(placed)}", flush=True)
     total = t
@@ -287,10 +319,25 @@ def render(ep_dir, out, music=None, burn=None):
             src = ln["file"]
             if ln.get("fx"):
                 src = voice_fx(src, os.path.join(work, f"fx{n}.wav"), ln["fx"])
+            if plan.get("room"):                          # 같은 방에서 말하는 느낌(짧은 울림 + 너무 깨끗한 고음 살짝 깎기)
+                rp = os.path.join(work, f"room{n}.wav")
+                sh("-i", src, "-af", "highpass=f=90,lowpass=f=12500,aecho=0.85:0.5:22|41:0.12|0.07,apad=pad_dur=0.25", rp)
+                src = rp
             ins += ["-i", src]
             ms = int(a * 1000)
             filt.append(f"[{nxt_in}:a]adelay={ms}|{ms},apad[vl{n}]"); vl.append(f"[vl{n}]"); nxt_in += 1
         filt.append("".join(vl) + f"amix=inputs={len(vl)}:normalize=0:duration=longest,atrim=0:{total:.2f},asplit=2[vox][vkey]")
+    if sfx_events:
+        sl = []
+        for n, (a, kind, g) in enumerate(sfx_events):
+            ins += ["-i", make_sfx(kind, os.path.join(work, f"sfx_{kind}.wav"))]
+            ms = int(max(a, 0) * 1000)
+            filt.append(f"[{nxt_in}:a]adelay={ms}|{ms},volume={g},apad[sx{n}]"); sl.append(f"[sx{n}]"); nxt_in += 1
+        filt.append("".join(sl) + f"amix=inputs={len(sl)}:normalize=0:duration=longest,atrim=0:{total:.2f}[sfx]")
+        alabels.append("[sfx]")
+    if plan.get("room_tone"):                             # 사무실 공기 소리(아주 작게) — 대사 사이 '디지털 무음' 없애기
+        filt.append(f"anoisesrc=d={total:.2f}:c=brown:r=44100:a=0.02,lowpass=f=900,volume={plan['room_tone']}[tone]")
+        alabels.append("[tone]")
     if music:
         ins += ["-i", music]
         g = plan.get("music_gain", 0.5) * (0.6 if voice else 1.0)

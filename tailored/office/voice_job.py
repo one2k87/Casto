@@ -21,6 +21,7 @@ from __future__ import annotations
 import base64
 import hashlib
 import json
+import math
 import os
 import subprocess
 import sys
@@ -101,6 +102,90 @@ def cast(job, vdir):
     return casting
 
 
+NATIVE = {1: "한", 2: "두", 3: "세", 4: "네", 5: "다섯", 6: "여섯", 7: "일곱", 8: "여덟", 9: "아홉", 10: "열", 11: "열한", 12: "열두"}
+SINO = ["", "일", "이", "삼", "사", "오", "육", "칠", "팔", "구"]
+
+
+def sino(n):
+    if n == 0:
+        return "영"
+    t, o = divmod(n, 10)
+    return ((SINO[t] if t > 1 else "") + ("십" if t else "") + SINO[o]) or "영"
+
+
+def speak_ko(text):
+    """화면 글자(숫자) → 소리 나는 대로(12/1 사용자: '6시'를 엉터리로 읽음). 시=고유어(여섯 시), 분=한자어(오십오 분)."""
+    import re as _re
+    t = _re.sub(r"(\d{1,2})\s*시\s*(\d{1,2})\s*분", lambda m: f"{NATIVE.get(int(m[1]), m[1])} 시 {sino(int(m[2]))} 분", text)
+    t = _re.sub(r"(\d{1,2})\s*시", lambda m: f"{NATIVE.get(int(m[1]), m[1])} 시", t)
+    t = _re.sub(r"(\d{1,2})\s*분", lambda m: f"{sino(int(m[1]))} 분", t)
+    return t
+
+
+def library_candidates(spec, taken, n=3):
+    """보이스 라이브러리(실제 한국어 성우·화자 목소리)에서 배역 조건에 맞는 후보 n개. 추가 요금(rate) 있는 목소리는 뺀다."""
+    q = {"language": "ko", "gender": spec["gender"], "age": spec["age"], "page_size": 100, "sort": "cloned_by_count"}
+    r = requests.get(f"{API}/v1/shared-voices", headers=H(), params=q, timeout=60)
+    r.raise_for_status()
+    pref = [x.lower() for x in spec.get("prefer", [])]
+    out = []
+    for v in r.json().get("voices", []):
+        if v["voice_id"] in taken or v.get("rate") or v.get("fiat_rate"):
+            continue
+        ko = [x for x in (v.get("verified_languages") or []) if (x.get("language") or "").startswith("ko")]
+        if (v.get("language") or "") != "ko" and not ko:
+            continue
+        text = " ".join(str(v.get(k) or "") for k in ("descriptive", "use_case", "description", "name")).lower()
+        score = sum(2 for w in pref if w in text) + math.log10(1 + (v.get("cloned_by_count") or 0))
+        prev = (ko[0].get("preview_url") if ko and ko[0].get("preview_url") else v.get("preview_url"))
+        out.append((score, v, prev))
+    out.sort(key=lambda x: -x[0])
+    return out[:n]
+
+
+def cast_library(job, vdir, casting):
+    prefix = job.get("voice_prefix", "Tailored Office - ")
+    have = my_voices()
+    taken = {c.get("voice_id") for c in casting.values()} | {c.get("library_id") for c in casting.values()}
+    os.makedirs(os.path.join(vdir, "audition_lib"), exist_ok=True)
+    meta = {}
+    for r, spec in job["roles"].items():
+        lib = spec.get("library")
+        if not lib:
+            continue
+        name = prefix + r + " (lib)"
+        cands = library_candidates(lib, taken)
+        meta[r] = []
+        for i, (sc, v, prev) in enumerate(cands):
+            if prev:
+                try:
+                    open(os.path.join(vdir, "audition_lib", f"{r}_{i}.mp3"), "wb").write(requests.get(prev, timeout=60).content)
+                except Exception as e:
+                    print(f"[voice] 미리듣기 받기 실패 {r}_{i}: {e}")
+            meta[r].append({k: v.get(k) for k in ("name", "voice_id", "public_owner_id", "gender", "age", "accent", "descriptive",
+                                                   "use_case", "category", "cloned_by_count", "description")})
+        k = min(lib.get("pick", 0), len(cands) - 1)
+        if k < 0:
+            raise SystemExit(f"[voice] {r}: 라이브러리 후보 없음")
+        v = cands[k][1]
+        if name in have and casting.get(r, {}).get("library_id") == v["voice_id"]:
+            vid = have[name]
+        else:
+            a = requests.post(f"{API}/v1/voices/add/{v['public_owner_id']}/{v['voice_id']}", headers=H(), timeout=60,
+                              json={"new_name": name})
+            if a.status_code != 200:
+                raise SystemExit(f"[voice] {r} 라이브러리 추가 실패 {a.status_code}: {a.text[:300]}")
+            vid = a.json()["voice_id"]
+        old = casting.get(r, {})
+        casting[r] = {"voice_id": vid, "library_id": v["voice_id"], "source": f"라이브러리 후보 {k}번 · {v.get('name')}",
+                      "design_voice_id": old.get("design_voice_id") or (old.get("voice_id") if "디자인" in str(old.get("source")) else None)}
+        taken.add(v["voice_id"])
+        print(f"[voice] ✅ 라이브러리 캐스팅 {r} → {k}번 {v.get('name')}", flush=True)
+    json.dump(meta, open(os.path.join(vdir, "audition_lib", "candidates.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(casting, open(os.path.join(vdir, "casting.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return casting
+
+
 def dur(p):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
                          capture_output=True, text=True).stdout.strip()
@@ -112,14 +197,18 @@ def record(job, vdir, casting):
     def vid(who):
         return casting[alias[who]["voice"] if who in alias else who]["voice_id"]
     lines = job["lines"]
-    sig = hashlib.sha1(json.dumps([[l["who"], l["text"], vid(l["who"])] for l in lines], ensure_ascii=False).encode()).hexdigest()[:12]
+    say = [l.get("say") or speak_ko(l["text"]) for l in lines]      # 소리용 글(숫자는 한글로)
+    settings = job.get("settings")
+    sig = hashlib.sha1(json.dumps([[l["who"], t, vid(l["who"])] for l, t in zip(lines, say)] + [settings], ensure_ascii=False).encode()).hexdigest()[:12]
     meta_p = os.path.join(vdir, "lines.json")
     if os.path.exists(meta_p) and json.load(open(meta_p, encoding="utf-8")).get("sig") == sig:
         print("[voice] 같은 대본·배역 — 녹음 건너뜀"); return meta_p
     r = requests.post(f"{API}/v1/text-to-dialogue/with-timestamps", params={"output_format": "mp3_44100_128"},
                       headers=H(), timeout=600,
-                      json={"inputs": [{"text": l["text"], "voice_id": vid(l["who"])} for l in lines],
-                            "model_id": job.get("model", "eleven_v4"), "language_code": "ko"})
+                      json=dict({"inputs": [{"text": t, "voice_id": vid(l["who"])} for l, t in zip(lines, say)],
+                                 "model_id": job.get("model", "eleven_v4"), "language_code": "ko",
+                                 "apply_text_normalization": job.get("text_normalization", "off")},
+                                **({"settings": settings} if settings else {})))
     if r.status_code != 200:
         raise SystemExit(f"[voice] 녹음 실패 {r.status_code}: {r.text[:300]}")
     j = r.json()
@@ -139,7 +228,7 @@ def record(job, vdir, casting):
         p = os.path.join(vdir, "lines", f"{l['id']}.wav")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(a - 0.03, 0):.3f}", "-to", f"{e:.3f}", "-i", full,
                         "-af", "afade=t=in:d=0.02,areverse,afade=t=in:d=0.05,areverse", "-ar", "44100", "-ac", "1", p], check=True)
-        out.append({"id": l["id"], "who": l["who"], "file": f"lines/{l['id']}.wav", "dur": round(dur(p), 3),
+        out.append({"id": l["id"], "who": l["who"], "say": say[i], "file": f"lines/{l['id']}.wav", "dur": round(dur(p), 3),
                     "start": round(a, 3), "end": round(b, 3)})
     json.dump({"sig": sig, "model": job.get("model", "eleven_v4"), "lines": out}, open(meta_p, "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
@@ -150,7 +239,10 @@ def record(job, vdir, casting):
 def main(ep_dir, preview):
     job = json.load(open(os.path.join(ep_dir, "voice_job.json"), encoding="utf-8"))
     vdir = os.path.join(ep_dir, "voice"); os.makedirs(vdir, exist_ok=True)
-    casting = cast(job, vdir)
+    casting = cast(job, vdir) if job.get("casting", "design") == "design" else \
+        (json.load(open(os.path.join(vdir, "casting.json"), encoding="utf-8")) if os.path.exists(os.path.join(vdir, "casting.json")) else {})
+    if any(r.get("library") for r in job["roles"].values()):
+        casting = cast_library(job, vdir, casting)
     record(job, vdir, casting)
     sub_info("끝")
     full = os.path.join(vdir, "dialogue_full.mp3")
