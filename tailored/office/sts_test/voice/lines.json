@@ -1,0 +1,16 @@
+{
+ "sig": "7fa072f42c37",
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "id": "L11",
+   "who": "bandi",
+   "say": "퇴근하겠습니다!",
+   "file": "lines/L11.wav",
+   "dur": 2.229,
+   "start": 0.0,
+   "end": 1.12,
+   "source": "연기+목소리 바꾸기"
+  }
+ ]
+}
