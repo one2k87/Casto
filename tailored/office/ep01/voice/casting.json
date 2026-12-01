@@ -1,38 +1,38 @@
 {
  "narrator": {
-  "voice_id": "x5P0vycAq9wkOzWcHpF5",
-  "source": "기존 내 목소리",
-  "previews": 3,
-  "design": "A Korean male narrator in his 40s with a calm, low, dry deadpan voice, like a nature documentary narrator gently observing tired office workers; measured pacing, subtle wry amusement, warm and clear studio quality. Native Korean speaker."
+  "voice_id": "v1is6KLMuZWgumQgKSOi",
+  "library_id": "v1is6KLMuZWgumQgKSOi",
+  "source": "라이브러리 후보 0번 · Min - Professional K-Actor ",
+  "design_voice_id": null
  },
  "bandi": {
-  "voice_id": "MuTySiZICmASZnUJkXE3",
-  "source": "기존 내 목소리",
-  "previews": 3,
-  "design": "A Korean woman in her late 20s, a worn-out office worker whose voice is flat, sleepy and monotone all day but turns bright and cheerful the moment it is time to clock out; soft, slightly husky, natural and relatable. Native Korean speaker."
+  "voice_id": "0IhKyLYnD1w7n6ZVziN1",
+  "library_id": "0IhKyLYnD1w7n6ZVziN1",
+  "source": "라이브러리 후보 0번 · Ohana - Calm Narrator",
+  "design_voice_id": null
  },
  "bok": {
-  "voice_id": "dwi22ched6a3asgzOEUb",
-  "source": "기존 내 목소리",
-  "previews": 3,
-  "design": "A Korean man in his 50s, a stressed middle manager who is always holding back anger; slightly nasal, puffy, strained voice as if holding his breath, comedic but kind underneath. Native Korean speaker."
+  "voice_id": "pb3lVZVjdFWbkhPKlelB",
+  "library_id": "pb3lVZVjdFWbkhPKlelB",
+  "source": "라이브러리 후보 0번 · Harry Kim - Conversational",
+  "design_voice_id": null
  },
  "kamel": {
-  "voice_id": "kgZLB5zlSapoRkfdFmbI",
-  "source": "기존 내 목소리",
-  "previews": 3,
-  "design": "A Korean man in his early 30s, an overly agreeable assistant manager; smooth, quick, ingratiating and flattering voice with a light salesman-like charm, comedic. Native Korean speaker."
+  "voice_id": "70DeQK5Ztp7WmEGGysLT",
+  "library_id": "70DeQK5Ztp7WmEGGysLT",
+  "source": "라이브러리 후보 0번 · Hyun - Friendly and Natural",
+  "design_voice_id": null
  },
  "kong": {
-  "voice_id": "TI1EyOdZhqY24CLhaV7u",
-  "source": "기존 내 목소리",
-  "previews": 3,
-  "design": "A young Korean intern in their early 20s with a small, high-pitched, squeaky and cute voice, a little out of breath, often sounding like talking with cheeks full of snacks; earnest and eager. Native Korean speaker."
+  "voice_id": "O2KReOFLpoR65nz6C9Se",
+  "library_id": "O2KReOFLpoR65nz6C9Se",
+  "source": "라이브러리 후보 0번 · Aria - Bright & Youthful Korean",
+  "design_voice_id": null
  },
  "mu": {
-  "voice_id": "zp8FwNroRqRT5tcVtf1K",
-  "source": "기존 내 목소리",
-  "previews": 3,
-  "design": "A Korean woman in her 40s, a cool cafeteria chef with a low, husky, completely deadpan voice; minimal effort, dry and unbothered, with a little warmth hidden underneath. Native Korean speaker."
+  "voice_id": "KoVIHoyLDrQyd4pGalbs",
+  "library_id": "KoVIHoyLDrQyd4pGalbs",
+  "source": "라이브러리 후보 0번 · Autumn Veil - Warm and Reflective",
+  "design_voice_id": null
  }
 }

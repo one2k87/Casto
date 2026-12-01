@@ -1,0 +1,248 @@
+{
+ "narrator": [
+  {
+   "name": "Min - Professional K-Actor ",
+   "voice_id": "v1is6KLMuZWgumQgKSOi",
+   "public_owner_id": "d0c61068f42a33059cb1530436f2a4c440187e64b557866862f727f06410628c",
+   "gender": "male",
+   "age": "middle_aged",
+   "accent": "standard",
+   "descriptive": "calm",
+   "use_case": "narrative_story",
+   "category": "professional",
+   "cloned_by_count": 1088,
+   "description": "Professional actor with a smooth, trustworthy, and sophisticated Korean voice. Perfect for high-end commercials, deep documentaries, and captivating narrations. Min blends gentle warmth with gripping mystery, providing the emotional depth and precise diction your premium project deserves."
+  },
+  {
+   "name": "Min - Reliable, Clear and Professional",
+   "voice_id": "hNDdvT1UIcWoQqSBqf4f",
+   "public_owner_id": "64841dbd688b8587d7ec6271195f8fa65ec12987b52753ce09806f33d98dcd17",
+   "gender": "male",
+   "age": "middle_aged",
+   "accent": "standard",
+   "descriptive": "crisp",
+   "use_case": "narrative_story",
+   "category": "professional",
+   "cloned_by_count": 1005,
+   "description": "A warm and velvety Korean voice with a naturally calm and peaceful tone. This voice is ideal for healing content, meditation guides, and long-form storytelling. It provides a comfortable listening experience that reduces fatigue, making it perfect for audiobooks and documentary narrations. Supports high-quality multilingual output."
+  },
+  {
+   "name": "Joon - Korean, Calm, Male, Narrator",
+   "voice_id": "LgEiwXjrlyxEtmgoBrzy",
+   "public_owner_id": "bdf8e1efc5eee623ba9494b7b22d3c0aff7f9e5d53cca0523e64009f630db0eb",
+   "gender": "male",
+   "age": "middle_aged",
+   "accent": "seoul",
+   "descriptive": "calm",
+   "use_case": "informative_educational",
+   "category": "professional",
+   "cloned_by_count": 765,
+   "description": "A deep, warm Korean male voice with a mature and naturally resonant tone. Calm, confident, and articulate, with clear Korean pronunciation and a smooth speaking pace. Ideal for documentaries, audiobooks, and storytelling. Narration, educational content, and professional voiceovers."
+  }
+ ],
+ "bandi": [
+  {
+   "name": "Ohana - Calm Narrator",
+   "voice_id": "0IhKyLYnD1w7n6ZVziN1",
+   "public_owner_id": "f6ef6d80d9b16e1581511deed9319392b71d895888f535f148584d39d141c2b7",
+   "gender": "female",
+   "age": "young",
+   "accent": "seoul",
+   "descriptive": "calm",
+   "use_case": "informative_educational",
+   "category": "professional",
+   "cloned_by_count": 8054,
+   "description": "A calm and clear female voice in her early 30s, with a gentle, trustworthy tone. Ideal for educational content, guided narration, and conversational dialogue. The voice is soft but articulate, with a natural warmth that makes the listener feel comfortable and engaged."
+  },
+  {
+   "name": "Kelee K - Seoul Narrator",
+   "voice_id": "5DWGv3VDkihNUcbvaonB",
+   "public_owner_id": "821fe3f52e5489be97eaaeadbc0555be0468cc7965533d8304f43918347bc4d3",
+   "gender": "female",
+   "age": "young",
+   "accent": "seoul",
+   "descriptive": "casual",
+   "use_case": "conversational",
+   "category": "professional",
+   "cloned_by_count": 3007,
+   "description": "A Korean female voice in her 20s to 30s with a clear Seoul standard accent. Ideal for product introductions, lifestyle content, tutorials, and review videos. The voice can naturally express both calm, sincere narration and bright, cheerful presentation styles. It sounds warm, trustworthy, clear, and emotionally expressive."
+  },
+  {
+   "name": "Busan SS - Calm Korean Female",
+   "voice_id": "j3SYRikKBpDmPJsvd1rf",
+   "public_owner_id": "fe0d67a6a87010d1b0e3c7bbe1273c7dffd4e6dc86e0a3dec812b5ce47a48b81",
+   "gender": "female",
+   "age": "young",
+   "accent": "gyeongsang",
+   "descriptive": "calm",
+   "use_case": "narrative_story",
+   "category": "professional",
+   "cloned_by_count": 1029,
+   "description": "A natural Korean female voice with a subtle Busan dialect and authentic regional intonation. Calm, warm, and conversational, with a relaxed speaking style and clear pronunciation. Expressive yet understated, suitable for everyday conversations, storytelling, personal finance content, narration, and casual commentary. Features a natural regional accent without exaggerated dialect expressions."
+  }
+ ],
+ "bok": [
+  {
+   "name": "Harry Kim - Conversational",
+   "voice_id": "pb3lVZVjdFWbkhPKlelB",
+   "public_owner_id": "0183dfc45a8c273b5ffa12e900b87c14bcb2bce6b9d0328fe2b49f9ef58742b0",
+   "gender": "male",
+   "age": "middle_aged",
+   "accent": "standard",
+   "descriptive": "casual",
+   "use_case": "conversational",
+   "category": "high_quality",
+   "cloned_by_count": 24503,
+   "description": "Steady, soft, and natural - ideal for podcasts, dialogue-heavy narration, or unscripted monologues."
+  },
+  {
+   "name": "Theo - Warm, Smooth and Soft",
+   "voice_id": "CxErO97xpQgQXYmapDKX",
+   "public_owner_id": "510f6eef31e0ed41ce0fd0e2f3576971e5dce088c791f5a465dc073ae13001e1",
+   "gender": "male",
+   "age": "middle_aged",
+   "accent": "seoul",
+   "descriptive": "casual",
+   "use_case": "conversational",
+   "category": "professional",
+   "cloned_by_count": 24008,
+   "description": "Conversational male voice."
+  },
+  {
+   "name": "Yu Bi - Deep",
+   "voice_id": "w5lItzLdYvX99qFNZg2J",
+   "public_owner_id": "219e2c24fb2ce1f2a9727325609ced8e5548e2320fdd30d5f0e774c19e0604f8",
+   "gender": "male",
+   "age": "middle_aged",
+   "accent": "standard",
+   "descriptive": "wise",
+   "use_case": "conversational",
+   "category": "high_quality",
+   "cloned_by_count": 1162,
+   "description": "A deep, powerful, and commanding Korean male voice with a rich, authoritative tone. Ideal for kings, emperors, mafia bosses, generals, military commanders, powerful leaders, fantasy rulers, and dramatic game characters."
+  }
+ ],
+ "kamel": [
+  {
+   "name": "Hyun - Friendly and Natural",
+   "voice_id": "70DeQK5Ztp7WmEGGysLT",
+   "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+   "gender": "male",
+   "age": "young",
+   "accent": "seoul",
+   "descriptive": "casual",
+   "use_case": "conversational",
+   "category": "high_quality",
+   "cloned_by_count": 3021,
+   "description": "A warm, approachable Korean male voice with a balanced, mid-range tone that feels easy and conversational, perfect for everyday narration and casual content."
+  },
+  {
+   "name": "Klamon - Bright, Warm, Clear & Friendly",
+   "voice_id": "dnZGOA54w68T7vLLPFTp",
+   "public_owner_id": "0db7a9e847a9040fdfc2f06869751c548670cd0c5a701f4aa3e996c6918c2322",
+   "gender": "male",
+   "age": "young",
+   "accent": "standard",
+   "descriptive": "casual",
+   "use_case": "conversational",
+   "category": "high_quality",
+   "cloned_by_count": 2402,
+   "description": "A bright, warm, and clear Korean voice with a friendly, inviting tone. Highly versatile with natural pacing and crisp pronunciation, making it ideal for narrations, e-learning, commercials, podcasts, and casual storytelling.\n"
+  },
+  {
+   "name": "Saja - Warm & Friendly Best Friend",
+   "voice_id": "73ENO2aN4xtELrDLhdTV",
+   "public_owner_id": "011996595b6b48a2931186380bdaf3e727559b0a1e3ef66318783705cf6fc888",
+   "gender": "male",
+   "age": "young",
+   "accent": "standard",
+   "descriptive": "casual",
+   "use_case": "conversational",
+   "category": "professional",
+   "cloned_by_count": 2048,
+   "description": "A warm, friendly, and approachable voice. It feels exactly like having a comfortable conversation with your close friend."
+  }
+ ],
+ "kong": [
+  {
+   "name": "Aria - Bright & Youthful Korean",
+   "voice_id": "O2KReOFLpoR65nz6C9Se",
+   "public_owner_id": "65840620a5034dadd45758765d9ca7aff3a8501956d5305cc081096fc0120eb7",
+   "gender": "female",
+   "age": "young",
+   "accent": "standard",
+   "descriptive": "cute",
+   "use_case": "conversational",
+   "category": "professional",
+   "cloned_by_count": 2441,
+   "description": "A bright, cute, and clear Korean female voice with a youthful, friendly tone. Ideal for videos, short-form content, advertisements, educational content, storytelling, and character narration. Natural Korean pronunciation with an expressive and engaging delivery."
+  },
+  {
+   "name": "Sena - Friendly Cheerful",
+   "voice_id": "vJ170fCwESgE1tjW39So",
+   "public_owner_id": "b35f5838ee063b7e3cddb0dc34994bac7cffd3c9eac05088eebaaf3e289f3720",
+   "gender": "female",
+   "age": "young",
+   "accent": "standard",
+   "descriptive": "cute",
+   "use_case": "narrative_story",
+   "category": "professional",
+   "cloned_by_count": 1679,
+   "description": "A bright and cute voice suitable for narration, dialogue, animation, readings, games, and short video clips. Bright Narrator."
+  },
+  {
+   "name": "Sujin - Bright & friendly woman",
+   "voice_id": "9cino9hfS3ougiPeFvp1",
+   "public_owner_id": "fa3c2654224a4b492634dbfd1fa0ac1310f2a343d42e0382d47cca7cfc382c81",
+   "gender": "female",
+   "age": "young",
+   "accent": "seoul",
+   "descriptive": "casual",
+   "use_case": "characters_animation",
+   "category": "professional",
+   "cloned_by_count": 1280,
+   "description": "A cheerful woman in her late 30s.\n"
+  }
+ ],
+ "mu": [
+  {
+   "name": "Autumn Veil - Warm and Reflective",
+   "voice_id": "KoVIHoyLDrQyd4pGalbs",
+   "public_owner_id": "af99f629a6270f5ed74dc551450609e073d9a980a64fc8bd0453f6a999361b2b",
+   "gender": "female",
+   "age": "middle_aged",
+   "accent": "american",
+   "descriptive": "calm",
+   "use_case": "narrative_story",
+   "category": "high_quality",
+   "cloned_by_count": 356529,
+   "description": "Think vulnerability meets grounded confidence, and emotion becomes atmosphere. Her tone is rich, velvety, and deeply human, like a whispered truth wrapped in warmth. With conversational pacing and cinematic depth, she doesn’t just tell a story, she lives it. Perfect for connection and storytelling. \r\n\r\nIdeal For: Audiobooks & fiction narration , Fantasy/Sci-Fi games & lore,  Immersive podcast intros, AI companions with soul,  Mindfulness & reflective content, Memoir-style storytelling.\r\n"
+  },
+  {
+   "name": "Scheila - Serious and Direct",
+   "voice_id": "cyD08lEy76q03ER1jZ7y",
+   "public_owner_id": "1202a8d7d6d6dbee4425ff3daf90a728ea70ebc1597bf799cc724cae835a00e0",
+   "gender": "female",
+   "age": "middle_aged",
+   "accent": "brazilian",
+   "descriptive": "calm",
+   "use_case": "conversational",
+   "category": "high_quality",
+   "cloned_by_count": 123944,
+   "description": "Middle aged Brazilian female. Crisp, carefully articulated, flowing with a smooth, engaging cadence that envelops listeners in its enchanting melody."
+  },
+  {
+   "name": "Janvi - Customer Onboarding Voice",
+   "voice_id": "JNaMjd7t4u3EhgkVknn3",
+   "public_owner_id": "f87f057c2250691953ac2e6227859706764bd08c88a055a18c74261957885a51",
+   "gender": "female",
+   "age": "middle_aged",
+   "accent": "standard",
+   "descriptive": "modulated",
+   "use_case": "conversational",
+   "category": "high_quality",
+   "cloned_by_count": 79576,
+   "description": "Janvi makes every new customer feel like they know exactly what to do next. Clear, patient, and naturally guiding — her voice walks users through every step with the kind of calm confidence that turns confusion into comfort. Built for customer onboarding, app walkthroughs, service activation calls, and post-signup guidance flows where clarity drives completion. Ideal for SaaS platforms, fintech apps, telecom services, healthtech products, and any subscription or service business that needs customers successfully set up from day one."
+  }
+ ]
+}
