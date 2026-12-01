@@ -1,0 +1,38 @@
+{
+ "narrator": {
+  "voice_id": "hNDdvT1UIcWoQqSBqf4f",
+  "library_id": "hNDdvT1UIcWoQqSBqf4f",
+  "source": "라이브러리 후보 0번 · Min - Reliable, Clear and Professional",
+  "design_voice_id": null
+ },
+ "bandi": {
+  "voice_id": "5DWGv3VDkihNUcbvaonB",
+  "library_id": "5DWGv3VDkihNUcbvaonB",
+  "source": "라이브러리 후보 0번 · Kelee K - Seoul Narrator",
+  "design_voice_id": null
+ },
+ "bok": {
+  "voice_id": "CxErO97xpQgQXYmapDKX",
+  "library_id": "CxErO97xpQgQXYmapDKX",
+  "source": "라이브러리 후보 0번 · Theo - Warm, Smooth and Soft",
+  "design_voice_id": null
+ },
+ "kamel": {
+  "voice_id": "dnZGOA54w68T7vLLPFTp",
+  "library_id": "dnZGOA54w68T7vLLPFTp",
+  "source": "라이브러리 후보 0번 · Klamon - Bright, Warm, Clear & Friendly",
+  "design_voice_id": null
+ },
+ "kong": {
+  "voice_id": "vJ170fCwESgE1tjW39So",
+  "library_id": "vJ170fCwESgE1tjW39So",
+  "source": "라이브러리 후보 0번 · Sena - Friendly Cheerful",
+  "design_voice_id": null
+ },
+ "mu": {
+  "voice_id": "ah4r1hZOydd3XWlHOm3Y",
+  "library_id": "ah4r1hZOydd3XWlHOm3Y",
+  "source": "라이브러리 후보 0번 · Jian.K – Calm mid-low, trustworthy voice",
+  "design_voice_id": null
+ }
+}
