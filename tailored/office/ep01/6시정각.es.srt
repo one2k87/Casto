@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:02,300
+En Servicios Cola, la jornada termina a las seis.
+
+2
+00:00:02,500 --> 00:00:04,700
+Y a las 5:55, él siempre aparece.
+
+3
+00:00:04,900 --> 00:00:08,833
+El trabajo siempre cae hacia abajo.
+
+4
+00:00:09,033 --> 00:00:10,833
+Hasta el fondo.
+
+5
+00:00:11,033 --> 00:00:15,467
+La cola de Bandi brilla más cuanto más cerca están las seis.
+
+6
+00:00:15,667 --> 00:00:21,600
+Las seis en punto.
+
+7
+00:00:21,800 --> 00:00:27,400
+La única luz de la oficina acaba de irse a casa.
+
+8
+00:00:27,600 --> 00:00:31,000
+6:01. Al chef Mu le falta un snack.
+

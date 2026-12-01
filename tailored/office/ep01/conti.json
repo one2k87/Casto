@@ -1,0 +1,26 @@
+{
+ "ep": "office_s1e01", "title": "6시 정각", "title_en": "Six O'Clock Sharp", "sec": 35, "aspect": "9:16",
+ "tag_line": {"ko": "월요일 17:55", "en": "Monday 5:55 PM", "ja": "月曜 17:55", "es": "Lunes 17:55"},
+ "cuts": [
+  {"id":"c01","sec":2.5,"type":"still","cam":"push","img":"c01.png","beat":"5시 55분, 가방까지 멘 반디, 꼬리 불빛 90%",
+   "narr":{"ko":"꼬리공사의 퇴근 시간은 6시입니다.","en":"At Tail Town Services, work ends at six.","ja":"しっぽ公社の終業は6時です。","es":"En Servicios Cola, la jornada termina a las seis."}},
+  {"id":"c02","sec":2.5,"type":"still","cam":"zoom_in","img":"c02.png","beat":"창문 가득 고래 본부장의 눈이 '잠깐'",
+   "narr":{"ko":"그리고 5시 55분이면, 꼭 그분이 오십니다.","en":"And at 5:55, he always shows up.","ja":"そして5時55分、必ずあの方が来ます。","es":"Y a las 5:55, él siempre aparece."}},
+  {"id":"c03","sec":6.0,"type":"video","clip":"c03.mp4","use_sec":6.0,"img":"c03.png","beat":"업무 떠넘기기 릴레이: 팀장 부풂→카멜(팀장 색)→콩 볼→반디 책상",
+   "narr":{"ko":"일은 아래로 흐릅니다.","en":"Work flows downhill.","ja":"仕事は下へ流れます。","es":"El trabajo siempre cae hacia abajo."}},
+  {"id":"c04","sec":2.5,"type":"still","cam":"shake","img":"c04.png","beat":"반디 책상에 서류 '착', 반디 무표정",
+   "narr":{"ko":"끝까지.","en":"All the way down.","ja":"一番下まで。","es":"Hasta el fondo."}},
+  {"id":"c05","sec":5.0,"type":"video","clip":"c05.mp4","use_sec":5.0,"img":"c05.png","beat":"5시 59분 미친 듯이 처리, 꼬리가 사무실 전체를 비춤",
+   "narr":{"ko":"반디의 꼬리는 퇴근이 가까울수록 밝아집니다.","en":"Bandi's tail gets brighter the closer it is to six.","ja":"バンディのしっぽは、終業が近いほど明るくなります。","es":"La cola de Bandi brilla más cuanto más cerca están las seis."}},
+  {"id":"c06","sec":5.5,"type":"video","clip":"../motion_test/bandi_6pm.mp4","use_sec":5.5,"beat":"6시 종, '딸깍', 미소",
+   "narr":{"ko":"6시 정각.","en":"Six o'clock sharp.","ja":"6時ちょうど。","es":"Las seis en punto."}},
+  {"id":"c07","sec":3.0,"type":"still","cam":"slow_push","img":"c07.png","beat":"깜깜한 사무실, 빛나는 건 반디 꼬리뿐, 모두가 반디를 봄",
+   "narr":{"ko":"사무실의 유일한 조명이 퇴근했습니다.","en":"The office's only light just clocked out.","ja":"オフィス唯一の照明が退勤しました。","es":"La única luz de la oficina acaba de irse a casa."}},
+  {"id":"c08","sec":3.0,"type":"still","cam":"pan","img":"c08.png","beat":"반디 으쓱하고 퇴근, 어둠 속 창문에 본부장 눈 깜빡",
+   "narr":{"ko":"","en":"","ja":"","es":""}},
+  {"id":"c09","sec":3.5,"type":"still","cam":"push","img":"c09.png","beat":"태그: 6시 1분 무가 간식을 건넴, 간식 상자엔 빈 포장지",
+   "narr":{"ko":"6시 1분. 무 셰프의 간식이 하나 모자랍니다.","en":"6:01. Chef Mu is one snack short.","ja":"6時1分。ム―シェフのおやつが一つ足りません。","es":"6:01. Al chef Mu le falta un snack."}}
+ ],
+ "music": "임시: 모찌 편 로파이 재사용(작업용), 정식은 사무소 전용 로파이 생성 예정",
+ "credits": "영상 c03·c05 = 20 (c06은 시험 클립 재사용)"
+}
