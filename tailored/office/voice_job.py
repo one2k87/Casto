@@ -123,24 +123,38 @@ def speak_ko(text):
 
 
 def library_candidates(spec, taken, n=3):
-    """보이스 라이브러리(실제 한국어 성우·화자 목소리)에서 배역 조건에 맞는 후보 n개. 추가 요금(rate) 있는 목소리는 뺀다."""
-    q = {"language": "ko", "gender": spec["gender"], "age": spec["age"], "page_size": 100, "sort": "cloned_by_count"}
-    r = requests.get(f"{API}/v1/shared-voices", headers=H(), params=q, timeout=60)
-    r.raise_for_status()
+    """보이스 라이브러리(실제 한국어 화자 목소리)에서 배역 조건에 맞는 후보 n개. 추가 요금 배수(rate>1)·유료(fiat_rate) 목소리는 뺀다.
+    조건이 너무 좁으면 나이 → 성별 순으로 풀어서 다시 찾는다. 걸러진 이유를 로그로 남긴다."""
     pref = [x.lower() for x in spec.get("prefer", [])]
-    out = []
-    for v in r.json().get("voices", []):
-        if v["voice_id"] in taken or v.get("rate") or v.get("fiat_rate"):
-            continue
-        ko = [x for x in (v.get("verified_languages") or []) if (x.get("language") or "").startswith("ko")]
-        if (v.get("language") or "") != "ko" and not ko:
-            continue
-        text = " ".join(str(v.get(k) or "") for k in ("descriptive", "use_case", "description", "name")).lower()
-        score = sum(2 for w in pref if w in text) + math.log10(1 + (v.get("cloned_by_count") or 0))
-        prev = (ko[0].get("preview_url") if ko and ko[0].get("preview_url") else v.get("preview_url"))
-        out.append((score, v, prev))
-    out.sort(key=lambda x: -x[0])
-    return out[:n]
+    tries = [{"gender": spec["gender"], "age": spec["age"]}, {"gender": spec["gender"]}, {}]
+    for f in tries:
+        q = dict({"language": "ko", "page_size": 100, "sort": "cloned_by_count"}, **f)
+        r = requests.get(f"{API}/v1/shared-voices", headers=H(), params=q, timeout=60)
+        r.raise_for_status()
+        vs = r.json().get("voices", [])
+        why = {"taken": 0, "rate": 0, "lang": 0, "gender/age": 0}
+        out = []
+        for v in vs:
+            if v["voice_id"] in taken:
+                why["taken"] += 1; continue
+            if (v.get("rate") or 1.0) > 1.0 or v.get("fiat_rate"):
+                why["rate"] += 1; continue
+            if spec.get("gender") and (v.get("gender") or "").lower() != spec["gender"]:
+                why["gender/age"] += 1; continue
+            ko = [x for x in (v.get("verified_languages") or []) if (x.get("language") or "").startswith("ko")]
+            if not (v.get("language") or "").startswith("ko") and not ko:
+                why["lang"] += 1; continue
+            text = " ".join(str(v.get(k) or "") for k in ("descriptive", "use_case", "description", "name")).lower()
+            score = sum(2 for w in pref if w in text) + math.log10(1 + (v.get("cloned_by_count") or 0))
+            if f.get("age") is None and (v.get("age") or "") == spec.get("age"):
+                score += 3
+            prev = (ko[0].get("preview_url") if ko and ko[0].get("preview_url") else v.get("preview_url"))
+            out.append((score, v, prev))
+        print(f"[voice] 라이브러리 검색 {f or '조건 없음'}: {len(vs)}개 중 후보 {len(out)}, 제외 {why}", flush=True)
+        if len(out) >= 1:
+            out.sort(key=lambda x: -x[0])
+            return out[:n]
+    return []
 
 
 def cast_library(job, vdir, casting):
