@@ -319,6 +319,13 @@ def render(ep_dir, out, music=None, burn=None):
             src = ln["file"]
             if ln.get("fx"):
                 src = voice_fx(src, os.path.join(work, f"fx{n}.wav"), ln["fx"])
+            if plan.get("line_level"):                    # 배역마다 다른 목소리 크기를 맞춤(평균 음량 기준)
+                vd = subprocess.run(["ffmpeg", "-hide_banner", "-i", src, "-af", "volumedetect", "-f", "null", "-"],
+                                    capture_output=True, text=True).stderr
+                mv = float(re.search(r"mean_volume: (-?[\d.]+) dB", vd).group(1))
+                gp = os.path.join(work, f"lvl{n}.wav")
+                sh("-i", src, "-af", f"volume={plan['line_level'] - mv:.2f}dB,alimiter=limit=0.95", gp)
+                src = gp
             if plan.get("room"):                          # 같은 방에서 말하는 느낌(짧은 울림 + 너무 깨끗한 고음 살짝 깎기)
                 rp = os.path.join(work, f"room{n}.wav")
                 sh("-i", src, "-af", "highpass=f=90,lowpass=f=12500,aecho=0.85:0.5:22|41:0.12|0.07,apad=pad_dur=0.25", rp)

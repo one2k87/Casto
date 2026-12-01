@@ -1,7 +1,7 @@
 {
  "note": "6시 정각 조립본. c03 영상은 1.4초 뒤 캐릭터 변형 오류 → 앞 1.4초 + 정지 2컷(c03b,c03c)으로 릴레이. c06 시험 클립은 3.2~5.0초에 사람 손이 비쳐 잘라냄. 12/1 목소리: 세그먼트 lines = voice_job.json 대사 id(at = 세그먼트 안 시작 초). 대사가 길면 컷이 늘어남(영상은 마지막 프레임 정지).",
  "tag_sec": 2.1,
- "music_gain": 0.55,
+ "music_gain": 0.45,
  "segments": [
   {
    "type": "still",
@@ -177,5 +177,6 @@
  "lead": 0.15,
  "tail": 0.3,
  "room": true,
- "room_tone": 1.0
+ "room_tone": 1.0,
+ "line_level": -20
 }

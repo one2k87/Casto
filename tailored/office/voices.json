@@ -1,5 +1,5 @@
 {
- "note": "꼬리 마을 사무소 목소리 배역(ElevenLabs 내 목소리, Voice Design eleven_ttv_v3로 2026-12-01 생성). 2화부터 voice_job.json roles에 voice_id를 넣거나 같은 이름이면 자동 재사용. 본부장(고래)=내레이터 목소리+whale 효과.",
+ "note": "꼬리 마을 사무소 목소리 배역(ElevenLabs 내 목소리, Voice Design eleven_ttv_v3로 2026-12-01 생성). 2화부터 voice_job.json roles에 voice_id를 넣거나 같은 이름이면 자동 재사용. 본부장(고래)=내레이터 목소리+whale 효과. | 12/1 v2: 사용자 'AI티' 지적 → 보이스 라이브러리 모국어 한국어 화자로 교체(슬롯 안 씀). 디자인 목소리는 design_voice_id로 보관.",
  "audio_roles": {
   "bgm": "Google Flow Music(flowmusic.app, Google AI Pro 포함 Plus) — 무료 범위, 가사 없는 배경음",
   "special": "Suno(유료 Pro 이상에서 만든 곡만 상업 이용) — 주제가·시그니처 사운드·노래",
@@ -7,46 +7,58 @@
  },
  "roles": {
   "narrator": {
-   "voice_id": "x5P0vycAq9wkOzWcHpF5",
+   "voice_id": "hNDdvT1UIcWoQqSBqf4f",
    "name_ko": "내레이터",
    "color": "#FFF8EC",
-   "pick": "디자인 미리듣기 0번",
-   "design": "A Korean male narrator in his 40s with a calm, low, dry deadpan voice, like a nature documentary narrator gently observing tired office workers; measured pacing, subtle wry amusement, warm and clear studio quality. Native Korean speaker."
+   "pick": "라이브러리 후보 0번 · Min - Reliable, Clear and Professional",
+   "design": "A Korean male narrator in his 40s with a calm, low, dry deadpan voice, like a nature documentary narrator gently observing tired office workers; measured pacing, subtle wry amusement, warm and clear studio quality. Native Korean speaker.",
+   "library_id": "hNDdvT1UIcWoQqSBqf4f"
   },
   "bandi": {
-   "voice_id": "MuTySiZICmASZnUJkXE3",
+   "voice_id": "5DWGv3VDkihNUcbvaonB",
    "name_ko": "반디",
    "color": "#D8F56A",
-   "pick": "디자인 미리듣기 0번",
-   "design": "A Korean woman in her late 20s, a worn-out office worker whose voice is flat, sleepy and monotone all day but turns bright and cheerful the moment it is time to clock out; soft, slightly husky, natural and relatable. Native Korean speaker."
+   "pick": "라이브러리 후보 0번 · Kelee K - Seoul Narrator",
+   "design": "A Korean woman in her late 20s, a worn-out office worker whose voice is flat, sleepy and monotone all day but turns bright and cheerful the moment it is time to clock out; soft, slightly husky, natural and relatable. Native Korean speaker.",
+   "library_id": "5DWGv3VDkihNUcbvaonB"
   },
   "bok": {
-   "voice_id": "dwi22ched6a3asgzOEUb",
+   "voice_id": "CxErO97xpQgQXYmapDKX",
    "name_ko": "복 팀장",
    "color": "#F2C46B",
-   "pick": "디자인 미리듣기 0번",
-   "design": "A Korean man in his 50s, a stressed middle manager who is always holding back anger; slightly nasal, puffy, strained voice as if holding his breath, comedic but kind underneath. Native Korean speaker."
+   "pick": "라이브러리 후보 0번 · Theo - Warm, Smooth and Soft",
+   "design": "A Korean man in his 50s, a stressed middle manager who is always holding back anger; slightly nasal, puffy, strained voice as if holding his breath, comedic but kind underneath. Native Korean speaker.",
+   "library_id": "CxErO97xpQgQXYmapDKX"
   },
   "kamel": {
-   "voice_id": "kgZLB5zlSapoRkfdFmbI",
+   "voice_id": "dnZGOA54w68T7vLLPFTp",
    "name_ko": "카멜 대리",
    "color": "#9FD9A4",
-   "pick": "디자인 미리듣기 0번",
-   "design": "A Korean man in his early 30s, an overly agreeable assistant manager; smooth, quick, ingratiating and flattering voice with a light salesman-like charm, comedic. Native Korean speaker."
+   "pick": "라이브러리 후보 0번 · Klamon - Bright, Warm, Clear & Friendly",
+   "design": "A Korean man in his early 30s, an overly agreeable assistant manager; smooth, quick, ingratiating and flattering voice with a light salesman-like charm, comedic. Native Korean speaker.",
+   "library_id": "dnZGOA54w68T7vLLPFTp"
   },
   "kong": {
-   "voice_id": "TI1EyOdZhqY24CLhaV7u",
+   "voice_id": "vJ170fCwESgE1tjW39So",
    "name_ko": "콩",
    "color": "#FFC48A",
-   "pick": "디자인 미리듣기 0번",
-   "design": "A young Korean intern in their early 20s with a small, high-pitched, squeaky and cute voice, a little out of breath, often sounding like talking with cheeks full of snacks; earnest and eager. Native Korean speaker."
+   "pick": "라이브러리 후보 0번 · Sena - Friendly Cheerful",
+   "design": "A young Korean intern in their early 20s with a small, high-pitched, squeaky and cute voice, a little out of breath, often sounding like talking with cheeks full of snacks; earnest and eager. Native Korean speaker.",
+   "library_id": "vJ170fCwESgE1tjW39So"
   },
   "mu": {
-   "voice_id": "zp8FwNroRqRT5tcVtf1K",
+   "voice_id": "ah4r1hZOydd3XWlHOm3Y",
    "name_ko": "무 셰프",
    "color": "#BFE3E0",
-   "pick": "디자인 미리듣기 0번",
-   "design": "A Korean woman in her 40s, a cool cafeteria chef with a low, husky, completely deadpan voice; minimal effort, dry and unbothered, with a little warmth hidden underneath. Native Korean speaker."
+   "pick": "라이브러리 후보 0번 · Jian.K – Calm mid-low, trustworthy voice",
+   "design": "A Korean woman in her 40s, a cool cafeteria chef with a low, husky, completely deadpan voice; minimal effort, dry and unbothered, with a little warmth hidden underneath. Native Korean speaker.",
+   "library_id": "ah4r1hZOydd3XWlHOm3Y"
   }
- }
+ },
+ "rules": [
+  "숫자는 소리 나는 대로(시=고유어 '여섯 시', 분=한자어 '오십오 분') — voice_job.speak_ko 자동",
+  "과한 감정 태그·말줄임 연기 금지, 구어체 짧은 문장",
+  "목소리는 모국어 한국어 화자(라이브러리)만",
+  "렌더: 방 울림·공기 소리·효과음(종·스위치·서류)·배역별 음량 맞춤, 대사 빠르기 변경 금지"
+ ]
 }

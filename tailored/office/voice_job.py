@@ -160,7 +160,7 @@ def library_candidates(spec, taken, n=3):
 def cast_library(job, vdir, casting):
     prefix = job.get("voice_prefix", "Tailored Office - ")
     have = my_voices()
-    taken = {c.get("voice_id") for c in casting.values()} | {c.get("library_id") for c in casting.values()}
+    taken = set()                                        # 이번 실행에서 다른 배역이 고른 목소리만 제외(재실행해도 같은 배정 유지)
     os.makedirs(os.path.join(vdir, "audition_lib"), exist_ok=True)
     meta = {}
     for r, spec in job["roles"].items():
