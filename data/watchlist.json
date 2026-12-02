@@ -1,51 +1,75 @@
 {
  "fruit_peeler": {
   "name": "과일필러",
-  "search_keyword": "과일필러 과일껍질제거기",
+  "search_keyword": "과일 껍질 제거기 과일필러",
   "en_keyword": "fruit peeler",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "주방꿀템 채널 16개 및 살림꿀템 채널 5개 등 언급",
+  "evidence": "주방꿀템 및 살림꿀템 표현에서 여러 채널에 걸쳐 반복 등장",
   "category": "50000008",
-  "last_found": "2026-12-01",
+  "last_found": "2026-12-02",
   "first_seen": "2026-11-26"
  },
  "folding_colander": {
   "name": "접이식채반",
-  "search_keyword": "접이식 채반",
+  "search_keyword": "접이식 실리콘 채반",
   "en_keyword": "collapsible colander",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "신박한 주방템 채널 4개 등 언급",
+  "evidence": "신박한 주방템 관련 채널 및 영상에서 등장",
   "category": "50000008",
-  "last_found": "2026-12-01",
+  "last_found": "2026-12-02",
   "first_seen": "2026-11-30"
  },
  "garlic_press": {
   "name": "마늘다지기",
-  "search_keyword": "마늘다지기",
+  "search_keyword": "다용도 마늘다지기",
   "en_keyword": "garlic press",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "주방템 채널 12개 등 다수 언급",
+  "evidence": "주방템 및 살림템 관련 쇼츠 영상에서 언급됨",
   "category": "50000008",
-  "last_found": "2026-12-01",
+  "last_found": "2026-12-02",
   "first_seen": "2026-12-01"
  },
  "oil_spray": {
-  "name": "오일스프레이병",
-  "search_keyword": "오일스프레이병",
+  "name": "오일스프레이",
+  "search_keyword": "오일미스트 오일스프레이병",
   "en_keyword": "oil sprayer",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "주방꿀템 채널 16개 등 다수 언급",
+  "evidence": "주방꿀템 키워드 관련 영상 및 채널에서 반복 노출",
   "category": "50000008",
-  "last_found": "2026-12-01",
+  "last_found": "2026-12-02",
   "first_seen": "2026-12-01"
+ },
+ "egg_dispenser": {
+  "name": "자동계란보관함",
+  "search_keyword": "3단 자동 계란보관함",
+  "en_keyword": "automatic egg dispenser",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀팁 및 신박한 주방템 관련 영상에서 반복 언급",
+  "category": "50000008",
+  "last_found": "2026-12-02",
+  "first_seen": "2026-12-02"
+ },
+ "tea_infuser": {
+  "name": "티인퓨저",
+  "search_keyword": "실리콘 티인퓨저",
+  "en_keyword": "tea infuser",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "신박한아이템 관련 쇼츠 영상에서 언급됨",
+  "category": "50000008",
+  "last_found": "2026-12-02",
+  "first_seen": "2026-12-02"
  },
  "egg_storage_box": {
   "name": "자동계란보관함",
@@ -214,29 +238,5 @@
   "category": "50000008",
   "last_found": "2026-11-28",
   "first_seen": "2026-11-28"
- },
- "rice_dispenser_container": {
-  "name": "잡곡통 자판기",
-  "search_keyword": "잡곡통 자동 디스펜서",
-  "en_keyword": "rice dispenser",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방템 TOP3 키워드 영상에서 신박한 아이템으로 소개",
-  "category": "50000008",
-  "last_found": "2026-11-28",
-  "first_seen": "2026-11-28"
- },
- "apple_corer": {
-  "name": "사과 씨 제거기",
-  "search_keyword": "사과 씨 제거 애플 코어러",
-  "en_keyword": "apple corer",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방용품 카테고리 제목에 반복 등장하며 사과 씨 빼는 아이템으로 소개됨",
-  "category": "50000008",
-  "last_found": "2026-11-27",
-  "first_seen": "2026-11-24"
  }
 }

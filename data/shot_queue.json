@@ -1,5 +1,5 @@
 {
- "next": 189,
+ "next": 190,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -1747,6 +1747,14 @@
    "url": "https://www.coupang.com/np/search?q=%EC%9E%90%EB%8F%99%EA%B3%84%EB%9E%80%EB%B3%B4%EA%B4%80%ED%95%A8",
    "hold": true,
    "note": "181번과 같은 물건으로 보임 — 181번으로 캡처"
+  },
+  "189": {
+   "name": "티인퓨저",
+   "slug": "",
+   "key": "티인퓨저",
+   "done": false,
+   "search": "티인퓨저",
+   "url": "https://www.coupang.com/np/search?q=%ED%8B%B0%EC%9D%B8%ED%93%A8%EC%A0%80"
   }
  }
 }
