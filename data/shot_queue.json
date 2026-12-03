@@ -1,5 +1,5 @@
 {
- "next": 190,
+ "next": 194,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -1755,6 +1755,38 @@
    "done": false,
    "search": "티인퓨저",
    "url": "https://www.coupang.com/np/search?q=%ED%8B%B0%EC%9D%B8%ED%93%A8%EC%A0%80"
+  },
+  "190": {
+   "name": "후라이팬손잡이커버",
+   "slug": "",
+   "key": "후라이팬손잡이커버",
+   "done": false,
+   "search": "후라이팬손잡이커버",
+   "url": "https://www.coupang.com/np/search?q=%ED%9B%84%EB%9D%BC%EC%9D%B4%ED%8C%AC%EC%86%90%EC%9E%A1%EC%9D%B4%EC%BB%A4%EB%B2%84"
+  },
+  "191": {
+   "name": "대파칼",
+   "slug": "",
+   "key": "대파칼",
+   "done": false,
+   "search": "대파칼",
+   "url": "https://www.coupang.com/np/search?q=%EB%8C%80%ED%8C%8C%EC%B9%BC"
+  },
+  "192": {
+   "name": "전자레인지트레이",
+   "slug": "",
+   "key": "전자레인지트레이",
+   "done": false,
+   "search": "전자레인지트레이",
+   "url": "https://www.coupang.com/np/search?q=%EC%A0%84%EC%9E%90%EB%A0%88%EC%9D%B8%EC%A7%80%ED%8A%B8%EB%A0%88%EC%9D%B4"
+  },
+  "193": {
+   "name": "접이식주방선반",
+   "slug": "",
+   "key": "접이식주방선반",
+   "done": false,
+   "search": "접이식주방선반",
+   "url": "https://www.coupang.com/np/search?q=%EC%A0%91%EC%9D%B4%EC%8B%9D%EC%A3%BC%EB%B0%A9%EC%84%A0%EB%B0%98"
   }
  }
 }

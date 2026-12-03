@@ -1,15 +1,99 @@
 {
  "fruit_peeler": {
   "name": "과일필러",
-  "search_keyword": "과일 껍질 제거기 과일필러",
+  "search_keyword": "과일필러 과일껍질제거기",
   "en_keyword": "fruit peeler",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 표현에서 여러 채널에 걸쳐 반복 등장",
+  "evidence": "주방꿀템 및 살림꿀템 표현에서 채널 15개 이상이 반복 언급함",
   "category": "50000008",
-  "last_found": "2026-12-02",
+  "last_found": "2026-12-03",
   "first_seen": "2026-11-26"
+ },
+ "oil_spray": {
+  "name": "오일스프레이",
+  "search_keyword": "오일미스트 오일스프레이병",
+  "en_keyword": "oil sprayer",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 키워드 내 오일미스트/오일스프레이로 다수 채널에서 언급됨",
+  "category": "50000008",
+  "last_found": "2026-12-03",
+  "first_seen": "2026-12-01"
+ },
+ "egg_dispenser": {
+  "name": "자동계란보관함",
+  "search_keyword": "3단 자동 계란보관함",
+  "en_keyword": "auto egg dispenser",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀팁 및 신박한아이템 표현과 함께 3단 자동 계란보관함으로 채널 언급",
+  "category": "50000008",
+  "last_found": "2026-12-03",
+  "first_seen": "2026-12-02"
+ },
+ "pan_handle": {
+  "name": "후라이팬손잡이커버",
+  "search_keyword": "후라이팬 손잡이 커버 실리콘",
+  "en_keyword": "pan handle cover",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "쿠팡추천템 키워드 영상에서 후라이팬 손잡이 뜨거울 때 끼우는 용품으로 등장",
+  "category": "50000008",
+  "last_found": "2026-12-03",
+  "first_seen": "2026-12-03"
+ },
+ "green_onion_cutter": {
+  "name": "대파칼",
+  "search_keyword": "대파 채칼 슬라이서",
+  "en_keyword": "green onion cutter",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "쿠팡추천템 및 주방꿀템 표현에서 대파를 칼로 써는지 묻는 영상군에 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-03",
+  "first_seen": "2026-12-03"
+ },
+ "microwave_tray": {
+  "name": "전자레인지트레이",
+  "search_keyword": "전자레인지 트레이 받침대",
+  "en_keyword": "microwave tray",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "전자레인지 키워드 영상에서 뜨거운 그릇을 편하게 옮기는 용도로 등장",
+  "category": "50000008",
+  "last_found": "2026-12-03",
+  "first_seen": "2026-12-03"
+ },
+ "folding_shelf": {
+  "name": "접이식주방선반",
+  "search_keyword": "접이식 주방 선반",
+  "en_keyword": "folding kitchen shelf",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "요리 및 주방용품 키워드 하위의 접이식 주방선반으로 확인됨",
+  "category": "50000008",
+  "last_found": "2026-12-03",
+  "first_seen": "2026-12-03"
+ },
+ "mini_dryer": {
+  "name": "미니건조기",
+  "search_keyword": "자취생 미니건조기 소형건조기",
+  "en_keyword": "mini dryer",
+  "price_band": "고가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "원룸 및 자취템 키워드에서 좁은 원룸 빨래 해결 용도로 등장",
+  "category": "50000003",
+  "last_found": "2026-12-03",
+  "first_seen": "2026-12-03"
  },
  "folding_colander": {
   "name": "접이식채반",
@@ -34,30 +118,6 @@
   "category": "50000008",
   "last_found": "2026-12-02",
   "first_seen": "2026-12-01"
- },
- "oil_spray": {
-  "name": "오일스프레이",
-  "search_keyword": "오일미스트 오일스프레이병",
-  "en_keyword": "oil sprayer",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 키워드 관련 영상 및 채널에서 반복 노출",
-  "category": "50000008",
-  "last_found": "2026-12-02",
-  "first_seen": "2026-12-01"
- },
- "egg_dispenser": {
-  "name": "자동계란보관함",
-  "search_keyword": "3단 자동 계란보관함",
-  "en_keyword": "automatic egg dispenser",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "살림꿀팁 및 신박한 주방템 관련 영상에서 반복 언급",
-  "category": "50000008",
-  "last_found": "2026-12-02",
-  "first_seen": "2026-12-02"
  },
  "tea_infuser": {
   "name": "티인퓨저",
@@ -178,65 +238,5 @@
   "category": "50000004",
   "last_found": "2026-11-29",
   "first_seen": "2026-11-29"
- },
- "folding_bin": {
-  "name": "접이식 분리수거함",
-  "search_keyword": "원룸 분리수거함",
-  "en_keyword": "recycling bin",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "원룸인테리어 및 자취필수템 키워드 영상에서 '원룸 분리수거함'으로 등장",
-  "category": "50000008",
-  "last_found": "2026-11-29",
-  "first_seen": "2026-11-29"
- },
- "3d_auto_egg_storage_box": {
-  "name": "3단 자동 계란보관함",
-  "search_keyword": "3단 자동 계란보관함",
-  "en_keyword": "automatic egg dispenser",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "쿠팡추천템 키워드 영상 27개, 채널 14개에 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-11-28",
-  "first_seen": "2026-11-28"
- },
- "muji_recommendation_item": {
-  "name": "무인양품 추천템",
-  "search_keyword": "무인양품 주방용품",
-  "en_keyword": "muji haul",
-  "price_band": "중가",
-  "brand": "무인양품",
-  "product_id": "",
-  "evidence": "무인양품 키워드 영상 8개, 채널 8개에서 반복 노출",
-  "category": "50000008",
-  "last_found": "2026-11-28",
-  "first_seen": "2026-11-28"
- },
- "minjung_recommendation_pot": {
-  "name": "만능 냄비",
-  "search_keyword": "이민정 만능 냄비",
-  "en_keyword": "",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "냄비 키워드 영상 4개, 채널 4개에서 자취템으로 언급",
-  "category": "50000008",
-  "last_found": "2026-11-28",
-  "first_seen": "2026-11-28"
- },
- "animal_food_fan": {
-  "name": "동물 선풍기",
-  "search_keyword": "음식 식혀주는 동물 선풍기",
-  "en_keyword": "mini food cooler fan",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "생활꿀템 광고 상품 키워드로 직접 노출됨",
-  "category": "50000008",
-  "last_found": "2026-11-28",
-  "first_seen": "2026-11-28"
  }
 }
