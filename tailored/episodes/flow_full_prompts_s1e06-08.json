@@ -1,0 +1,597 @@
+{
+ "s1e06_c01": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "raccoon"
+  ],
+  "prompt": "At a tiny station in the snowy mountains, the raccoon conductor punches one more hole in the parcel and points to the train on the opposite platform; the baby penguin and the hamster courier nod. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c02": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "By the window of the train going the other way, the sea comes into view; the migratory bird navigator hanging from the ceiling points forward, looking pleased. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c03": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "At a seaside station at sunset the baby penguin and the hamster step off the train; orange sky, seagulls, fishing boats and a lighthouse on the hill. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c04": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "On the pier, a picture-only sign (simple drawings, no words or letters) shows a boat under the moon and stars following the lighthouse beam; the hamster traces the drawing with his finger. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c05": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "firefly"
+  ],
+  "prompt": "In the top room of the lighthouse on the hill, a tiny firefly keeper lights the sea with the glow of his tail while on duty, the lens turning the glow into a beam. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c06": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "The baby penguin and the hamster sit side by side at the end of the pier waiting, sharing the last fish skewer half each. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c07": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "The baby penguin turns his head; on a rock in the distance a small crab claw is waving. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c08": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "crab"
+  ],
+  "prompt": "A baby crab with its claw stuck in a crack in the rocks, eyes full of tears, the rising tide already up to its ankles. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c09": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "crab"
+  ],
+  "prompt": "Running over, the baby penguin slips on the wet rock and the hamster grabs his backpack just in time. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c10": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "crab"
+  ],
+  "prompt": "The baby penguin pulls on the stuck claw but it won't come out; the crab only wriggles sideways. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c11": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "crab"
+  ],
+  "prompt": "The water rises up to their bellies and dark storm clouds roll in from the horizon. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c12": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "crab"
+  ],
+  "prompt": "As the two push against the rock, a big wave crashes over them; all three are swept along and the claw pops free. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c13": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "crab"
+  ],
+  "prompt": "The grateful crab tries to come closer for a hug but keeps sliding sideways past the baby penguin. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c14": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "crab"
+  ],
+  "prompt": "The baby penguin gives the crab a ride on his head; the crab points the way with its claw. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c15": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "crab"
+  ],
+  "prompt": "The three cross a rocky path between storm clouds and waves; the glowing pebble in the backpack lights their steps. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c16": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "crab"
+  ],
+  "prompt": "In front of a rock cave, the crab family greets them; the mother crab and siblings clap their claws. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c17": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "crab"
+  ],
+  "prompt": "The mother crab hugs the baby crab tightly; watching them, the pebble in the baby penguin's backpack glows warmly. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c18": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "crab"
+  ],
+  "prompt": "The crab family offers a conch shell as a gift; the hamster receives it with both hands. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c19": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "Back at the pier under a pitch-dark sky, a single boat light appears on the horizon; the two jump with joy. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c20": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "firefly"
+  ],
+  "prompt": "At the top of the lighthouse, the hand of the firefly's pocket watch reaches the moon symbol; the firefly yawns. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c21": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "firefly"
+  ],
+  "prompt": "The firefly keeper closes his logbook and packs his lunchbox into his bag. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c22": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "firefly"
+  ],
+  "prompt": "Click: the firefly's tail light switches off and the lighthouse goes dark. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c23": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "On the pier, the light on their faces disappears and the two look up at the dark lighthouse. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c24": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "firefly"
+  ],
+  "prompt": "The firefly hums as he walks past the two on his way home; they reach out their arms but can't reach him. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e06_c25": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "The baby penguin lifts his glowing pebble high above his head while the hamster waves his cap toward the sea. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c01": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "A night pier: the baby penguin sits slumped under the dark lighthouse, the pebble in his hand glowing faintly; the horizon is empty. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c02": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "The hamster courier straightens his cap and pulls three postcards out of his cheek pouch. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c03": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "A pelican mailbox perched on a pier post: the hamster drops in the postcards and the beak pouch catches them, fish visible inside. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c04": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "The pelican flies up into the night sky while the two watch it go. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c05": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "As the moon crosses the sky, the two sit back to back waiting; the baby penguin nods off. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c06": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [],
+  "prompt": "Two headlights on a hill road: a turtle delivery truck comes very slowly, and a seagull on foot walks past and overtakes it. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c07": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "mu",
+   "raccoon"
+  ],
+  "prompt": "The truck's back door opens and the cat chef with a fish lunchbox and the raccoon conductor with his ticket punch step out; the baby penguin's eyes go wide. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c08": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "crab"
+  ],
+  "prompt": "From the rocks, the crab family walks over sideways in a line, the baby crab in front waving its claw. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c09": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "mu"
+  ],
+  "prompt": "The baby penguin runs into the cat chef's arms; the pebble in his backpack glows bright again. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c10": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "mu",
+   "raccoon",
+   "crab"
+  ],
+  "prompt": "The hamster lays out a battle plan on the ground with shells and stones while everyone sits around it watching. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c11": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "firefly"
+  ],
+  "prompt": "In a reed field on the sand dunes, glass-jar houses hang from branches, all dark; the firefly keeper sleeps inside wearing a sleep mask. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c12": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "kong",
+   "raccoon",
+   "firefly"
+  ],
+  "prompt": "The hamster taps on the jar and the raccoon conductor clicks his punch, but the firefly does not wake up. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c13": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "mu",
+   "firefly"
+  ],
+  "prompt": "The cat chef opens the lunchbox of grilled fish right next to the jar; inside, the sleeping firefly's nose twitches and he sniffs toward the lunchbox. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c14": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "firefly",
+   "mochi",
+   "kong"
+  ],
+  "prompt": "The awakened firefly points at the moon on his pocket watch and shakes his head: it is off-duty time. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c15": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "raccoon",
+   "firefly"
+  ],
+  "prompt": "The raccoon conductor punches a hole in an overtime permit card drawn with a moon and a sun and holds it out. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c16": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "firefly"
+  ],
+  "prompt": "The firefly examines the card, then pulls down his cap; his tail light switches on. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c17": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "firefly"
+  ],
+  "prompt": "The glass-jar houses light up one after another and a crew of fireflies pours out into the night sky. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c18": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "Fireflies line up in a single row over the sea, forming a road of light from the pier to the horizon. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c19": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "crab"
+  ],
+  "prompt": "At the end of the pier the crab family clicks their claws while the baby penguin holds up a conch shell, and ripples of sound spread over the sea. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c20": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "A giant whale wearing a red firefighter helmet rises from the sea and answers with a tall water spout from its blowhole. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c21": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong",
+   "raccoon"
+  ],
+  "prompt": "The whale rests its tail against the pier; the raccoon conductor punches a third hole in the parcel, turning it into a boarding pass. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c22": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "mu",
+   "crab"
+  ],
+  "prompt": "The cat chef tucks a fish lunchbox into the baby penguin's backpack while the baby crab cries. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c23": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "On the whale's back, the two set off along the road of light over the sea. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c24": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "mu",
+   "raccoon",
+   "crab"
+  ],
+  "prompt": "Friends on the pier wave a ladle, a ticket punch and claws goodbye as the sky brightens behind the village hill. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e07_c25": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "At the end of the road of light, the last boat's lamp appears far away; the two jump with joy, but a wall of storm clouds looms ahead. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c01": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "A stormy sea: the whale fireboat splits a huge wave in two with its water spout while the two on its back cling tightly to a ladder. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c02": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "firefly"
+  ],
+  "prompt": "On the dark sea after the wave, fireflies are scattered everywhere; the firefly keeper holds onto his cap and looks around. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c03": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "The baby penguin hugs his backpack tightly; light leaking from its opening grows brighter and brighter. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c04": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi"
+  ],
+  "prompt": "The baby penguin lifts the pebble high above his head; a bright golden light like a lighthouse shines across the sea. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c05": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "firefly"
+  ],
+  "prompt": "The scattered fireflies fly toward the pebble's light and line up again; the road of light reconnects. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c06": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [],
+  "prompt": "A small fishing boat between the waves: seagull sailors see the road of light and turn the wheel to follow. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c07": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi",
+   "kong"
+  ],
+  "prompt": "The storm clouds part to reveal a green aurora, ice hills and an igloo village; the two jump with joy. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c08": {
+  "suf": "flow_video_suffix_family",
+  "cast": [
+   "mom"
+  ],
+  "prompt": "The whale reaches the ice pier; at the end of the pier stands the mother penguin in a rose-colored scarf, clutching a map. Only the characters already in the image; do not add any new characters or animals. The mother penguin keeps her pink scarf and the small gray chicks keep exactly the same designs; none of the chicks wear a backpack, and no other penguins appear. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c09": {
+  "suf": "flow_video_suffix_family",
+  "cast": [
+   "mom"
+  ],
+  "prompt": "Beside the mother penguin stand three small snowmen in a row as the third sun rises. Only the characters already in the image; do not add any new characters or animals. The mother penguin keeps her pink scarf and the small gray chicks keep exactly the same designs; none of the chicks wear a backpack, and no other penguins appear. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c10": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi"
+  ],
+  "prompt": "The baby penguin slides down the whale's tail like a slide and runs toward her. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c11": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mom",
+   "mochi"
+  ],
+  "prompt": "The mother penguin counts her five children one by one with her wing: four sibling chicks without backpacks, and in the fifth spot, where a gray rock once stood, the baby penguin with the small red backpack pops in. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c12": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mom",
+   "mochi"
+  ],
+  "prompt": "The mother's wing stops on the fifth one, the baby penguin with the red backpack; tears well up in her eyes. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c13": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mom",
+   "mochi"
+  ],
+  "prompt": "The mother penguin and the baby penguin hug tightly, the rose-colored scarf wrapping around them both. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c14": {
+  "suf": "flow_video_suffix_family",
+  "cast": [
+   "kong",
+   "mom"
+  ],
+  "prompt": "The hamster courier pulls a parcel with three punched holes out of his cheek and holds it out; a rose scarf is drawn on the parcel. Only the characters already in the image; do not add any new characters or animals. The mother penguin keeps her pink scarf and the small gray chicks keep exactly the same designs; none of the chicks wear a backpack, and no other penguins appear. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c15": {
+  "suf": "flow_video_suffix_family",
+  "cast": [
+   "mom"
+  ],
+  "prompt": "The mother penguin opens the parcel; a small silver bell with a rose ribbon sparkles inside. Only the characters already in the image; do not add any new characters or animals. The mother penguin keeps her pink scarf and the small gray chicks keep exactly the same designs; none of the chicks wear a backpack, and no other penguins appear. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c16": {
+  "suf": "flow_video_suffix_family",
+  "cast": [
+   "mom",
+   "kong"
+  ],
+  "prompt": "The mother looks back and forth between the bell and the hamster; dust puffs from the parcel and the hamster sweats nervously. Only the characters already in the image; do not add any new characters or animals. The mother penguin keeps her pink scarf and the small gray chicks keep exactly the same designs; none of the chicks wear a backpack, and no other penguins appear. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c17": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mom",
+   "mochi"
+  ],
+  "prompt": "The mother penguin ties the bell onto the baby penguin's backpack and it jingles. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c18": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mom",
+   "kong",
+   "mochi"
+  ],
+  "prompt": "The mother penguin hugs the hamster with her wing too; the hamster's cheeks turn red. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c19": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi"
+  ],
+  "prompt": "That night inside the igloo, the baby penguin draws picture postcards with crayons. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c20": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "mochi"
+  ],
+  "prompt": "At the pelican mailbox on the ice pier, the baby penguin drops in his postcards; the beak pouch is full of fish. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c21": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "raccoon"
+  ],
+  "prompt": "At the tiny snowy mountain station, the raccoon conductor receives a postcard and a fish drops out with it. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c22": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "firefly"
+  ],
+  "prompt": "At the top of the lighthouse, the firefly receives a postcard; the fish that came with it is bigger than he is. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c23": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "crab"
+  ],
+  "prompt": "In front of the rock cave, the crab family holds up the postcard and claps their claws while the siblings drag away the fish. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c24": {
+  "suf": "flow_video_suffix_no_mochi",
+  "cast": [
+   "mu"
+  ],
+  "prompt": "In the cat chef's restaurant kitchen, he pins the postcard on the wall and grills the fish; his face stays the same but his tail wags. Only the characters already in the image; do not add any new characters or animals. There are no penguins anywhere in this scene — never add a penguin. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ },
+ "s1e08_c25": {
+  "suf": "flow_video_suffix",
+  "cast": [
+   "kong",
+   "mochi",
+   "mom"
+  ],
+  "prompt": "On the ice pier, the hamster waves from the whale's back while the baby penguin, his mother and siblings wave back, the bell jingling. Only the characters already in the image; do not add any new characters or animals. The baby penguin keeps exactly the same design for the whole clip: round fluffy gray chick, white belly, big glossy eyes, small red backpack — never a realistic penguin, never black-headed. Signs and screens stay blank, no text or letters anywhere. No fire, no flames. Keep the camera framing close to the image. The main action happens in the first 4 seconds, then the pose holds gently."
+ }
+}
