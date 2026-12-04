@@ -1,5 +1,5 @@
 {
- "next": 194,
+ "next": 199,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -1787,6 +1787,50 @@
    "done": false,
    "search": "접이식주방선반",
    "url": "https://www.coupang.com/np/search?q=%EC%A0%91%EC%9D%B4%EC%8B%9D%EC%A3%BC%EB%B0%A9%EC%84%A0%EB%B0%98"
+  },
+  "194": {
+   "name": "빙글빙글 과일세척기",
+   "slug": "",
+   "key": "빙글빙글과일세척기",
+   "done": false,
+   "search": "빙글빙글 과일세척기",
+   "url": "https://www.coupang.com/np/search?q=%EB%B9%99%EA%B8%80%EB%B9%99%EA%B8%80+%EA%B3%BC%EC%9D%BC%EC%84%B8%EC%B2%99%EA%B8%B0",
+   "hold": true,
+   "note": "102번과 같은 물건으로 보임 — 102번으로 캡처"
+  },
+  "195": {
+   "name": "자동반죽기",
+   "slug": "",
+   "key": "자동반죽기",
+   "done": false,
+   "search": "자동반죽기",
+   "url": "https://www.coupang.com/np/search?q=%EC%9E%90%EB%8F%99%EB%B0%98%EC%A3%BD%EA%B8%B0"
+  },
+  "196": {
+   "name": "전자레인지 청소템",
+   "slug": "",
+   "key": "전자레인지청소템",
+   "done": false,
+   "search": "전자레인지 청소템",
+   "url": "https://www.coupang.com/np/search?q=%EC%A0%84%EC%9E%90%EB%A0%88%EC%9D%B8%EC%A7%80+%EC%B2%AD%EC%86%8C%ED%85%9C"
+  },
+  "197": {
+   "name": "침대 보온텐트",
+   "slug": "",
+   "key": "침대보온텐트",
+   "done": false,
+   "search": "침대 보온텐트",
+   "url": "https://www.coupang.com/np/search?q=%EC%B9%A8%EB%8C%80+%EB%B3%B4%EC%98%A8%ED%85%90%ED%8A%B8"
+  },
+  "198": {
+   "name": "과일필러 과일껍질제거기",
+   "slug": "",
+   "key": "과일필러과일껍질제거기",
+   "done": false,
+   "search": "과일필러 과일껍질제거기",
+   "url": "https://www.coupang.com/np/search?q=%EA%B3%BC%EC%9D%BC%ED%95%84%EB%9F%AC+%EA%B3%BC%EC%9D%BC%EA%BB%8D%EC%A7%88%EC%A0%9C%EA%B1%B0%EA%B8%B0",
+   "hold": true,
+   "note": "31번과 같은 물건으로 보임 — 31번으로 캡처"
   }
  }
 }
