@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-05",
+ "subscribers": 2,
+ "total_views": 6,
+ "video_count": 3,
+ "hidden_subscriber_count": false,
+ "videos": [
+  {
+   "id": "2ESpk4nxSG0",
+   "title": "택배 왔습니다 📦 | Special Delivery · Tailored EP3",
+   "published": "2026-12-04",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "3BkEvTetrjg",
+   "title": "출근길은 처음이라 🐘 | First Rush Hour · Tailored EP2",
+   "published": "2026-11-27",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "QpG3rS_M8p8",
+   "title": "상자 밖은 눈이 아니었다 🐧 | Not Snow Outside the Box · Tailored EP1",
+   "published": "2026-11-19",
+   "views": 5,
+   "likes": 0,
+   "comments": 0
+  }
+ ]
+}
