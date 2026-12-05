@@ -1,15 +1,23 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "subscribers": 2,
- "total_views": 6,
- "video_count": 3,
+ "total_views": 7,
+ "video_count": 4,
  "hidden_subscriber_count": false,
  "videos": [
+  {
+   "id": "YxCG79Dsq20",
+   "title": "손님이 없는 식당 🐟 | The Empty Diner · Tailored EP4",
+   "published": "2026-12-05",
+   "views": 2,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "2ESpk4nxSG0",
    "title": "택배 왔습니다 📦 | Special Delivery · Tailored EP3",
    "published": "2026-12-04",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
