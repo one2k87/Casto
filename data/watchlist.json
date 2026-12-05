@@ -1,27 +1,63 @@
 {
  "microwave_tray": {
   "name": "전자레인지 트레이",
-  "search_keyword": "전자레인지 트레이",
+  "search_keyword": "전자레인지 선반 트레이",
   "en_keyword": "microwave tray",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "전자레인지 영상 4개, 채널 4개 등장",
+  "evidence": "전자레인지 트레이 키워드로 채널 4곳 이상에서 유행템으로 소개됨",
   "category": "50000008",
-  "last_found": "2026-12-05",
+  "last_found": "2026-12-06",
   "first_seen": "2026-12-03"
  },
  "mini_dryer": {
   "name": "미니건조기",
-  "search_keyword": "미니건조기 소형건조기",
+  "search_keyword": "자취방 소형 미니 건조기",
   "en_keyword": "mini dryer",
   "price_band": "고가",
   "brand": "",
   "product_id": "",
-  "evidence": "원룸 영상 4개, 채널 4개 등장",
-  "category": "50000008",
-  "last_found": "2026-12-05",
+  "evidence": "원룸 및 자취템 카테고리에서 미니건조기·소형건조기로 4개 채널에서 언급됨",
+  "category": "50000003",
+  "last_found": "2026-12-06",
   "first_seen": "2026-12-03"
+ },
+ "fruit_peeler": {
+  "name": "과일필러",
+  "search_keyword": "자동 과일 필러 껍질 제거기",
+  "en_keyword": "fruit peeler",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀템 및 주방꿀템 채널 다수에서 과일필러·과일껍질제거기 해시태그와 함께 언급됨",
+  "category": "50000008",
+  "last_found": "2026-12-06",
+  "first_seen": "2026-11-26"
+ },
+ "egg_storage_box": {
+  "name": "계란보관함",
+  "search_keyword": "3단 자동 계란보관함",
+  "en_keyword": "automatic egg dispenser",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀팁 및 신박한 3단 자동 계란보관함 관련 영상으로 다수 채널에서 언급됨",
+  "category": "50000008",
+  "last_found": "2026-12-06",
+  "first_seen": "2026-12-01"
+ },
+ "dough_mixer": {
+  "name": "자동반죽기",
+  "search_keyword": "전동 믹싱컵 자동 반죽기",
+  "en_keyword": "automatic dough mixer",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "생활용품 및 살림꿀팁 관련 영상에서 자동반죽기, 전동믹싱컵으로 등장",
+  "category": "50000008",
+  "last_found": "2026-12-06",
+  "first_seen": "2026-12-06"
  },
  "rotating_fruit_washer": {
   "name": "빙글빙글 과일세척기",
@@ -94,18 +130,6 @@
   "category": "50000008",
   "last_found": "2026-12-05",
   "first_seen": "2026-12-05"
- },
- "fruit_peeler": {
-  "name": "과일필러",
-  "search_keyword": "과일필러 과일껍질제거기",
-  "en_keyword": "fruit peeler",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 표현에서 채널 15개 이상이 반복 언급함",
-  "category": "50000008",
-  "last_found": "2026-12-03",
-  "first_seen": "2026-11-26"
  },
  "oil_spray": {
   "name": "오일스프레이",
@@ -203,18 +227,6 @@
   "last_found": "2026-12-02",
   "first_seen": "2026-12-02"
  },
- "egg_storage_box": {
-  "name": "자동계란보관함",
-  "search_keyword": "3단 자동 계란보관함",
-  "en_keyword": "automatic egg dispenser",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "살림꿀팁 채널 5개 등 언급",
-  "category": "50000008",
-  "last_found": "2026-12-01",
-  "first_seen": "2026-12-01"
- },
  "animal_fan": {
   "name": "동물선풍기",
   "search_keyword": "음식 식혀주는 동물선풍기",
@@ -226,17 +238,5 @@
   "category": "50000008",
   "last_found": "2026-11-30",
   "first_seen": "2026-11-25"
- },
- "oil_mist_spray": {
-  "name": "오일미스트",
-  "search_keyword": "오일스프레이병",
-  "en_keyword": "oil sprayer for cooking",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 관련 영상 19개, 채널 16개 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-11-30",
-  "first_seen": "2026-11-30"
  }
 }
