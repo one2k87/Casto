@@ -1,10 +1,18 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "subscribers": 2,
- "total_views": 7,
- "video_count": 4,
+ "total_views": 9,
+ "video_count": 5,
  "hidden_subscriber_count": false,
  "videos": [
+  {
+   "id": "4Tinru6xrGQ",
+   "title": "표 없는 손님 🎫 | No Ticket, No Problem · Tailored EP5",
+   "published": "2026-12-06",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "YxCG79Dsq20",
    "title": "손님이 없는 식당 🐟 | The Empty Diner · Tailored EP4",
