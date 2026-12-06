@@ -1,5 +1,5 @@
 {
- "next": 200,
+ "next": 202,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -1841,6 +1841,24 @@
    "url": "https://www.coupang.com/np/search?q=%EA%B3%84%EB%9E%80%EB%B3%B4%EA%B4%80%ED%95%A8",
    "hold": true,
    "note": "181번과 같은 물건으로 보임 — 181번으로 캡처"
+  },
+  "200": {
+   "name": "좁은주방 선반",
+   "slug": "",
+   "key": "좁은주방선반",
+   "done": false,
+   "search": "좁은주방 선반",
+   "url": "https://www.coupang.com/np/search?q=%EC%A2%81%EC%9D%80%EC%A3%BC%EB%B0%A9+%EC%84%A0%EB%B0%98",
+   "hold": true,
+   "note": "35번과 같은 물건으로 보임 — 35번으로 캡처"
+  },
+  "201": {
+   "name": "전동믹싱컵",
+   "slug": "",
+   "key": "전동믹싱컵",
+   "done": false,
+   "search": "전동믹싱컵",
+   "url": "https://www.coupang.com/np/search?q=%EC%A0%84%EB%8F%99%EB%AF%B9%EC%8B%B1%EC%BB%B5"
   }
  }
 }

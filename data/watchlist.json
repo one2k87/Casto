@@ -1,4 +1,88 @@
 {
+ "mini_dryer": {
+  "name": "미니건조기",
+  "search_keyword": "원룸 미니건조기 소형건조기",
+  "en_keyword": "mini clothes dryer",
+  "price_band": "고가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "자취 및 원룸 수납·가전 관련 쇼츠 채널에서 반복 등장",
+  "category": "50000003",
+  "last_found": "2026-12-07",
+  "first_seen": "2026-12-03"
+ },
+ "fruit_peeler": {
+  "name": "과일필러",
+  "search_keyword": "과일필러 과일껍질제거기 과일씨제거기",
+  "en_keyword": "fruit peeler",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 및 살림꿀템 관련 쇼츠 다수 채널(17개 이상) 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-07",
+  "first_seen": "2026-11-26"
+ },
+ "egg_storage_box": {
+  "name": "3단 자동 계란보관함",
+  "search_keyword": "3단 자동 계란보관함",
+  "en_keyword": "automatic egg dispenser",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀팁 및 신박한 주방용품 쇼츠 채널에서 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-07",
+  "first_seen": "2026-12-01"
+ },
+ "folding_cutting_board": {
+  "name": "접이식 도마",
+  "search_keyword": "접시로 변신하는 도마",
+  "en_keyword": "folding cutting board",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀템, 주방용품, 쿠팡추천템 관련 쇼츠 채널에서 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-07",
+  "first_seen": "2026-12-07"
+ },
+ "narrow_shelf": {
+  "name": "좁은주방 선반",
+  "search_keyword": "좁은 주방 선반",
+  "en_keyword": "narrow kitchen shelf",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "신박한 키워드 쇼츠 채널(17개 채널)에서 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-07",
+  "first_seen": "2026-12-07"
+ },
+ "oil_sprayer": {
+  "name": "오일스프레이",
+  "search_keyword": "아래로 분사되는 오일스프레이",
+  "en_keyword": "oil sprayer dispenser",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 키워드 관련 쇼츠 채널에서 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-07",
+  "first_seen": "2026-12-07"
+ },
+ "electric_mixer_cup": {
+  "name": "전동믹싱컵",
+  "search_keyword": "자동반죽기 전동믹싱컵 반죽믹서",
+  "en_keyword": "automatic mixing cup",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "생활용품 및 살림꿀팁 쇼츠 채널에서 반복 등장",
+  "category": "50000003",
+  "last_found": "2026-12-07",
+  "first_seen": "2026-12-07"
+ },
  "microwave_tray": {
   "name": "전자레인지 트레이",
   "search_keyword": "전자레인지 선반 트레이",
@@ -10,42 +94,6 @@
   "category": "50000008",
   "last_found": "2026-12-06",
   "first_seen": "2026-12-03"
- },
- "mini_dryer": {
-  "name": "미니건조기",
-  "search_keyword": "자취방 소형 미니 건조기",
-  "en_keyword": "mini dryer",
-  "price_band": "고가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "원룸 및 자취템 카테고리에서 미니건조기·소형건조기로 4개 채널에서 언급됨",
-  "category": "50000003",
-  "last_found": "2026-12-06",
-  "first_seen": "2026-12-03"
- },
- "fruit_peeler": {
-  "name": "과일필러",
-  "search_keyword": "자동 과일 필러 껍질 제거기",
-  "en_keyword": "fruit peeler",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "살림꿀템 및 주방꿀템 채널 다수에서 과일필러·과일껍질제거기 해시태그와 함께 언급됨",
-  "category": "50000008",
-  "last_found": "2026-12-06",
-  "first_seen": "2026-11-26"
- },
- "egg_storage_box": {
-  "name": "계란보관함",
-  "search_keyword": "3단 자동 계란보관함",
-  "en_keyword": "automatic egg dispenser",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "살림꿀팁 및 신박한 3단 자동 계란보관함 관련 영상으로 다수 채널에서 언급됨",
-  "category": "50000008",
-  "last_found": "2026-12-06",
-  "first_seen": "2026-12-01"
  },
  "dough_mixer": {
   "name": "자동반죽기",
@@ -190,53 +238,5 @@
   "category": "50000008",
   "last_found": "2026-12-03",
   "first_seen": "2026-12-03"
- },
- "folding_colander": {
-  "name": "접이식채반",
-  "search_keyword": "접이식 실리콘 채반",
-  "en_keyword": "collapsible colander",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "신박한 주방템 관련 채널 및 영상에서 등장",
-  "category": "50000008",
-  "last_found": "2026-12-02",
-  "first_seen": "2026-11-30"
- },
- "garlic_press": {
-  "name": "마늘다지기",
-  "search_keyword": "다용도 마늘다지기",
-  "en_keyword": "garlic press",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방템 및 살림템 관련 쇼츠 영상에서 언급됨",
-  "category": "50000008",
-  "last_found": "2026-12-02",
-  "first_seen": "2026-12-01"
- },
- "tea_infuser": {
-  "name": "티인퓨저",
-  "search_keyword": "실리콘 티인퓨저",
-  "en_keyword": "tea infuser",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "신박한아이템 관련 쇼츠 영상에서 언급됨",
-  "category": "50000008",
-  "last_found": "2026-12-02",
-  "first_seen": "2026-12-02"
- },
- "animal_fan": {
-  "name": "동물선풍기",
-  "search_keyword": "음식 식혀주는 동물선풍기",
-  "en_keyword": "food cooling fan",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "생활용품 관련 영상 4개, 채널 4개 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-11-30",
-  "first_seen": "2026-11-25"
  }
 }
