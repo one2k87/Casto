@@ -800,6 +800,9 @@ def main():
                f"(2판은 {roundup.N_ITEMS}개 묶음). 앱 📷로 캡처를 채워주세요.")
         print("[casto] " + msg)
         telegram_msg("⏸ " + msg)
+        # 코드리뷰 12/4 P1 #8 — 워크플로가 게시·마커 커밋을 건너뛰도록 보류 표시를 남긴다
+        with open("out/hold.txt", "w", encoding="utf-8") as f:
+            f.write(msg)
         return
     print("[casto] 이번 편:", " / ".join(items))
 

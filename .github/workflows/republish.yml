@@ -25,9 +25,12 @@ jobs:
       - name: 아티팩트 받기
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_ID: ${{ github.event.inputs.run_id }}   # 코드리뷰 12/4 P0 #2 — 숫자만 받는다
+          REPO: ${{ github.repository }}
         run: |
           mkdir -p out
-          gh run download "${{ github.event.inputs.run_id }}" --dir _art --repo "${{ github.repository }}"
+          case "$RUN_ID" in ''|*[!0-9]*) echo "run_id는 숫자만: $RUN_ID"; exit 1;; esac
+          gh run download "$RUN_ID" --dir _art --repo "$REPO"
           MP4=$(find _art -name short.mp4 | head -1)
           [ -n "$MP4" ] || { echo "short.mp4 없음 — 아티팩트가 만료(7일)됐거나 실행 번호가 틀림"; exit 1; }
           cp "$MP4" out/short.mp4
@@ -57,7 +60,9 @@ jobs:
           python publish.py --whoami || { echo "토큰 채널이 콕픽이 아니다 — 브랜드 계정으로 다시 발급할 것"; exit 1; }
           python publish.py public out/short.mp4 out/caption.txt
       - name: 기록 커밋
+        env:
+          RUN_ID: ${{ github.event.inputs.run_id }}
         run: |
           git config user.name casto-bot && git config user.email casto@solvup.local
-          git add -A data && git commit -m "republish: run ${{ github.event.inputs.run_id }} 게시" || true
+          git add -A data && git commit -m "republish: run ${RUN_ID} 게시" || true
           git pull --rebase --autostash origin main && git push origin main || true

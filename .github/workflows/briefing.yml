@@ -47,7 +47,8 @@ jobs:
           LLM_MODEL: gemini-3.5-flash-lite   # 내부 작업은 Lite(무료 키 우선)
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python make_briefing.py ${{ inputs.variant || 'both' }}
+          VARIANT: ${{ inputs.variant || 'both' }}   # 코드리뷰 12/4 P0 #2
+        run: python make_briefing.py "$VARIANT"
 
       - name: 아티팩트 업로드
         if: always()

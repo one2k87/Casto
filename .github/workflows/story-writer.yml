@@ -36,11 +36,14 @@ jobs:
           ELEVEN_VOICE_HUSBAND: ${{ vars.ELEVEN_VOICE_HUSBAND }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ARGS_IN: ${{ inputs.args }}          # 코드리뷰 12/4 P0 #2
+          EVENT: ${{ github.event_name }}
         run: |
-          LINE="${{ inputs.args }}"
-          if [ "${{ github.event_name }}" = "push" ]; then LINE="$(head -1 pilot/story/request.txt)"; fi
+          LINE="$ARGS_IN"
+          if [ "$EVENT" = "push" ]; then LINE="$(head -1 pilot/story/request.txt)"; fi
           python story_plots.py refresh || true
-          python story_writer.py $LINE
+          read -r -a ARGV <<< "$LINE"
+          python story_writer.py "${ARGV[@]}"
       - name: 결과 커밋
         if: ${{ always() }}
         run: |

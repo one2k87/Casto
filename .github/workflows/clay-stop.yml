@@ -28,27 +28,35 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
           pip install -q requests pillow "rembg[cpu]"
       - name: 렌더 + 텔레그램
+        id: render
         env:
           ELEVEN_API_KEY: ${{ secrets.ELEVEN_API_KEY }}
           ELEVEN_VOICE_WIFE: ${{ vars.ELEVEN_VOICE_WIFE }}
           ELEVEN_VOICE_HUSBAND: ${{ vars.ELEVEN_VOICE_HUSBAND }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ARGS_IN: ${{ inputs.args }}          # 코드리뷰 12/4 P0 #2
+          EVENT: ${{ github.event_name }}
         run: |
-          LINE="${{ inputs.args }}"
-          if [ "${{ github.event_name }}" = "push" ]; then LINE="$(head -1 pilot/stop/request.txt)"; fi
+          LINE="$ARGS_IN"
+          if [ "$EVENT" = "push" ]; then LINE="$(head -1 pilot/stop/request.txt)"; fi
           SHOT=$(echo "$LINE" | awk '{print $1}'); OUT=$(echo "$LINE" | awk '{print $2}')
           NOTE=$(echo "$LINE" | cut -d' ' -f3-)
           echo "shot=$SHOT out=$OUT"
+          # 코드리뷰 12/4 P1 #12 — 커밋 스텝이 request.txt가 아니라 이번 실행의 실제 출력 폴더를 커밋하게 넘긴다
+          echo "outdir=$(dirname "$OUT")" >> "$GITHUB_OUTPUT"
+          echo "line=$(echo "$LINE" | tr -d '\r')" >> "$GITHUB_OUTPUT"
           python clay_stop.py "$SHOT" "$OUT"
           python -c "import sys; from common import telegram_video; telegram_video(sys.argv[1], sys.argv[2])" "$OUT" "[원템포 시험 컷 · Actions 렌더] $NOTE"
       - name: 결과 커밋 (중간 프레임 제외)
         if: ${{ success() }}
+        env:
+          OUTDIR: ${{ steps.render.outputs.outdir }}
+          LINE: ${{ steps.render.outputs.line }}
         run: |
           git config user.name casto-bot && git config user.email casto@solvup.local
-          OUTDIR=$(dirname "$(head -1 pilot/stop/request.txt | awk '{print $2}')")
           for p in pilot/stop/*/*.mp4 pilot/stop/*/*_cut.png assets/bgm "$OUTDIR"/*.mp4 "$OUTDIR"/*_cut.png "$OUTDIR"/voice "$OUTDIR"/subs; do
             [ -e "$p" ] && git add -f "$p"; done; true
           if git diff --cached --quiet; then echo "변경 없음"; else
-            git commit -m "clay stop: $(head -1 pilot/stop/request.txt 2>/dev/null || echo manual) [skip ci]" && git pull --rebase --autostash origin main && git push origin main
+            git commit -m "clay stop: ${LINE:-manual} [skip ci]" && git pull --rebase --autostash origin main && git push origin main
           fi

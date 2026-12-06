@@ -269,14 +269,19 @@ def record_video(video_id: str, date: str) -> None:
 
 # ------------------------------------------------------------------ 진입점
 def on_hold() -> str | None:
-    """보류 중이면 사유 문자열, 아니면 None. 소유자 토큰(좀비 수리)이 있으면 보류를 자동 해제한다."""
-    if os.getenv("YT_REFRESH_TOKEN"):
-        return None
+    """보류 중이면 사유 문자열, 아니면 None.
+    소유자 토큰(좀비 수리)이 있으면 보류를 자동 해제하되, **토큰이 실제로 유효하고 콕픽 채널 것일 때만** 푼다
+    (코드리뷰 12/4 P0 #4 — 만료·다른 채널 토큰으로 보류가 풀려 Make 403 좀비가 공개되는 것을 막는다)."""
     try:
         with open(HOLD_FILE, encoding="utf-8") as f:
-            return f.read().strip() or "사유 없음"
+            reason = f.read().strip() or "사유 없음"
     except OSError:
         return None
+    if os.getenv("YT_REFRESH_TOKEN"):
+        if token_ok():
+            return None
+        return f"{reason} (소유자 토큰 검증 실패 — 보류 유지)"
+    return reason
 
 
 def publish(video_path: str = "out/short.mp4", caption_path: str = "out/caption.txt",
@@ -286,6 +291,10 @@ def publish(video_path: str = "out/short.mp4", caption_path: str = "out/caption.
         print("[publish] MAKE_UPLOAD_HOOK 없음 — 자동 게시 생략(텔레그램 수동 폴백)")
         return False
     hold = on_hold()
+    # 코드리뷰 12/4 P0 #4 — 보류 파일이 없어도, 소유자 토큰이 등록돼 있는데 검증에 실패하면(만료·다른 채널)
+    # 좀비가 생겨도 고칠 수 없으므로 Make 웹훅을 부르지 않고 수동 폴백으로 간다.
+    if not hold and os.getenv("YT_REFRESH_TOKEN") and not os.path.exists(HOLD_FILE) and not token_ok():
+        hold = "소유자 토큰 검증 실패(만료 또는 다른 채널) — yt_auth.py로 다시 발급"
     if hold:
         print("[publish] ⏸ 자동 게시 보류:", hold)
         if os.path.exists(video_path):
@@ -344,6 +353,11 @@ def publish(video_path: str = "out/short.mp4", caption_path: str = "out/caption.
         return False
 
     record_video(vid, today)
+    try:                                   # 코드리뷰 12/4 P1 #10 — 게시 성공한 상품을 8주 중복 차단 목록에 기록
+        import trend_products
+        trend_products.mark_covered_names(last.get("items") or [last.get("winner", "")])
+    except Exception as e:                 # noqa: BLE001 — 기록 실패로 게시 성공을 실패로 만들지 않는다
+        print("[publish] covered 기록 실패(무시):", e)
     link = f"https://youtube.com/shorts/{vid}"
     print("[publish] ✅ 게시됨", link)
     telegram_msg(f"✅ 유튜브에 올라갔습니다\n{link}\n\n{title}")

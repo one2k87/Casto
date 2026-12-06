@@ -40,9 +40,12 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}      # 상황 스톡 사진(무료, 설명란 크레딧 자동)
           IMAGE_ALLOW_PAID: ${{ vars.IMAGE_ALLOW_PAID }}     # Variables 에 1 일 때만 Gemini 이미지(유료)
           VEO_API_KEY: ${{ secrets.VEO_API_KEY }}      # 유료(Veo·이미지)는 선불 프로젝트 키 — 10/26 키 분리
+          JOB_IN: ${{ inputs.job }}            # 코드리뷰 12/4 P0 #2 — 입력값은 env로
+          N_IN: ${{ inputs.n }}
+          EVENT: ${{ github.event_name }}
         run: |
-          JOB="${{ inputs.job }}"; N="${{ inputs.n }}"
-          if [ "${{ github.event_name }}" = "push" ]; then
+          JOB="$JOB_IN"; N="$N_IN"
+          if [ "$EVENT" = "push" ]; then
             read -r JOB N < assets/pick/request.txt
           fi
           echo "job=$JOB n=$N"
@@ -52,13 +55,15 @@ jobs:
             python make_pick.py "$JOB"
           fi
       - name: 결과 커밋
+        env:
+          JOB_IN: ${{ inputs.job }}
         run: |
           git config user.name casto-bot && git config user.email casto@solvup.local
           git add -A assets
           if git diff --cached --quiet; then
             echo "::warning::생성된 파일이 없다 — 로그의 [imagegen] 줄을 볼 것"
           else
-            git commit -m "assets: ${{ inputs.job }} $(date +%F)"
+            git commit -m "assets: ${JOB_IN:-push} $(date +%F)"
             git pull --rebase --autostash origin main && git push origin main
           fi
       - name: 텔레그램
@@ -66,6 +71,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          JOB_IN: ${{ inputs.job }}
         run: |
           python - <<'PY'
           import os, glob, urllib.parse, urllib.request
@@ -73,7 +79,7 @@ jobs:
           if not (tok and chat):
               raise SystemExit(0)
           n = len(glob.glob("assets/pick/*.png")) + len(glob.glob("assets/cast/*.png")) + len(glob.glob("assets/cast_photo/*.png")) + len(glob.glob("assets/cast_animal/*.png")) + len(glob.glob("assets/koki/*_sheet.png"))
-          job = open("assets/pick/request.txt").read().split()[0] if os.path.exists("assets/pick/request.txt") else "${{ inputs.job }}"
+          job = open("assets/pick/request.txt").read().split()[0] if os.path.exists("assets/pick/request.txt") else os.getenv("JOB_IN", "")
           msg = f"🎨 자산 생성 '{job}' 끝 — 저장소 assets/ 에 {n}장. famto가 보여 줄게요."
           urllib.request.urlopen("https://api.telegram.org/bot%s/sendMessage" % tok,
               urllib.parse.urlencode({"chat_id": chat, "text": msg}).encode())

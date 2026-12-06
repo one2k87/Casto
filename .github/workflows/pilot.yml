@@ -14,6 +14,11 @@ on:
 permissions:
   contents: write
 
+# 코드리뷰 12/4 P0 #6 — 유료(Veo) 파일럿은 한 번에 하나만(겹치면 월 예산 가드를 동시에 통과해 초과 과금).
+concurrency:
+  group: pilot
+  cancel-in-progress: false
+
 jobs:
   pilot:
     runs-on: ubuntu-latest
@@ -44,11 +49,14 @@ jobs:
           ELEVEN_VOICE_WIFE: ${{ vars.ELEVEN_VOICE_WIFE }}
           ELEVEN_VOICE_HUSBAND: ${{ vars.ELEVEN_VOICE_HUSBAND }}
           ELEVEN_VOICE_GUIDE: ${{ vars.ELEVEN_VOICE_GUIDE }}
+          ARGS_IN: ${{ inputs.args }}          # 코드리뷰 12/4 P0 #2 — 입력값을 셸 코드에 직접 넣지 않는다
+          EVENT: ${{ github.event_name }}
         run: |
-          ARGS="${{ inputs.args }}"
-          if [ "${{ github.event_name }}" = "push" ]; then ARGS="$(cat pilot/request.txt)"; fi
+          ARGS="$ARGS_IN"
+          if [ "$EVENT" = "push" ]; then ARGS="$(cat pilot/request.txt)"; fi
           echo "args: $ARGS"
-          python pilot.py $ARGS
+          read -r -a ARGV <<< "$ARGS"          # 공백으로만 나눈다(명령 치환·글롭 없음)
+          python pilot.py "${ARGV[@]}"
       - name: 결과 커밋 (렌더 중간물 제외)
         if: ${{ always() }}
         run: |

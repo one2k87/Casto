@@ -340,6 +340,11 @@ const store = {                                  // 실패해도 화면이 죽�
 const sent = new Set(JSON.parse(store.get("casto.sent") || "[]"));
 const saveSent = () => store.set("casto.sent", JSON.stringify([...sent]));
 
+// 외부에서 수집한 상품명·검색어가 innerHTML로 들어간다 — 모두 이스케이프한다(코드리뷰 12/4 P0 #1, XSS로 토큰 탈취 방지).
+const esc = v => String(v ?? "").replace(/[&<>"'`]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;","`":"&#96;"}[c]));
+// 링크는 https만 연다(javascript: 등 차단).
+const safeUrl = u => { try{ const x = new URL(String(u||"")); return x.protocol === "https:" ? x.href : ""; }catch(e){ return ""; } };
+
 function setNext(ico, t1, t2, btn){
   $("nextIco").textContent = ico; $("nextT1").textContent = t1; $("nextT2").textContent = t2;
   const b = $("nextBtn");
@@ -361,12 +366,13 @@ function renderShots(q){
   const card = it => {
     const who = it.display || [it.brand, it.model].filter(Boolean).join(" ") || it.name;
     const mark = {"높음":"◎","중간":"○","낮음":"△"}[it.confidence] || "";
-    return `<div class="shot"><div class="no">${it.n}</div>
-      <div class="nm"><b>${who} ${mark}</b><span>${it.search || it.name} → ${it.n}.png</span></div>
+    const n = esc(it.n);
+    return `<div class="shot"><div class="no">${n}</div>
+      <div class="nm"><b>${esc(who)} ${mark}</b><span>${esc(it.search || it.name)} → ${n}.png</span></div>
       <div class="act">
-        <button class="shop" data-url="${it.url||""}" aria-label="쿠팡에서 열기">🛒</button>
-        <button class="cam" data-n="${it.n}" data-name="${(who||"").replace(/"/g,"&quot;")}"
-                aria-label="${it.n}번 캡처 등록">📷</button>
+        <button class="shop" data-url="${esc(safeUrl(it.url))}" aria-label="쿠팡에서 열기">🛒</button>
+        <button class="cam" data-n="${n}" data-name="${esc(who)}"
+                aria-label="${n}번 캡처 등록">📷</button>
       </div></div>`;
   };
   $("shotList").innerHTML = items.length
@@ -703,7 +709,7 @@ $("send").onclick = async () => {
 document.addEventListener("click", e => {
   const shop = e.target.closest(".shot .shop");
   if(shop){
-    const u = shop.dataset.url;
+    const u = safeUrl(shop.dataset.url);
     if(!u) return toast("링크가 없습니다");
     // 별도 창으로 연다 — 홈 화면 앱에서 같은 창을 이동시키면 앱이 사라진다
     window.open(u, "_blank", "noopener");
@@ -751,12 +757,12 @@ async function loadLinkNeeds(){
     $("linkCount").textContent = due ? `${due}건 급함 · 전체 ${rows.length}건` : rows.length + "건";
     $("linkCard").hidden = rows.length === 0;
     $("linkList").className = "";
-    $("linkList").innerHTML = rows.map(r => `<div class="shot${r.due ? " due" : ""}" data-slug="${r.slug}">
+    $("linkList").innerHTML = rows.map(r => `<div class="shot${r.due ? " due" : ""}" data-slug="${esc(r.slug)}">
       <div class="no">${r.due ? "⏰" : "🔗"}</div>
-      <div class="nm"><b>${r.name}</b><span>${r.due ? r.due + " 영상에 쓸 상품 — 먼저" : "파트너스 링크 미등록"}</span></div>
+      <div class="nm"><b>${esc(r.name)}</b><span>${r.due ? esc(r.due) + " 영상에 쓸 상품 — 먼저" : "파트너스 링크 미등록"}</span></div>
       <div class="act">
-        <button class="find" data-name="${r.name.replace(/"/g,"&quot;")}" aria-label="파트너스에서 검색">🔎</button>
-        <button class="paste" data-slug="${r.slug}" data-name="${r.name.replace(/"/g,"&quot;")}"
+        <button class="find" data-name="${esc(r.name)}" aria-label="파트너스에서 검색">🔎</button>
+        <button class="paste" data-slug="${esc(r.slug)}" data-name="${esc(r.name)}"
         aria-label="링크 붙여넣기">📋</button></div></div>`).join("");
     if(due) $("linkWrap").open = true;      // 급한 게 있으면 접어두지 않는다
   }catch(e){ $("linkCard").hidden = true; }
@@ -791,11 +797,11 @@ async function loadPriceNeeds(){
     $("priceCount").textContent = rows.length + "건";
     $("priceCard").hidden = rows.length === 0;
     $("priceList").className = "";
-    $("priceList").innerHTML = rows.map(r => `<div class="shot" data-slug="${r.slug}">
+    $("priceList").innerHTML = rows.map(r => `<div class="shot" data-slug="${esc(r.slug)}">
       <div class="no">💰</div>
-      <div class="nm"><b>${r.name}</b><span>쿠팡 판매가를 숫자만</span></div>
+      <div class="nm"><b>${esc(r.name)}</b><span>쿠팡 판매가를 숫자만</span></div>
       <input class="won" type="number" inputmode="numeric" enterkeyhint="done"
-             placeholder="원" data-slug="${r.slug}" data-name="${r.name.replace(/"/g,"&quot;")}">
+             placeholder="원" data-slug="${esc(r.slug)}" data-name="${esc(r.name)}">
       </div>`).join("");
   }catch(e){ $("priceCard").hidden = true; }
 }

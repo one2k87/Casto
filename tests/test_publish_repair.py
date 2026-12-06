@@ -47,4 +47,8 @@ def test_보류는_소유자_토큰이_있으면_자동_해제(monkeypatch, tmp_
     monkeypatch.delenv("YT_REFRESH_TOKEN", raising=False)
     assert publish.on_hold() == "사유"
     monkeypatch.setenv("YT_REFRESH_TOKEN", "x")
+    # 코드리뷰 12/4 P0 #4 — 토큰이 있어도 검증(채널 일치)을 통과해야만 푼다
+    monkeypatch.setattr(publish, "token_ok", lambda: True)
     assert publish.on_hold() is None
+    monkeypatch.setattr(publish, "token_ok", lambda: False)
+    assert publish.on_hold().startswith("사유")

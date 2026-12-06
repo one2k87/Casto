@@ -73,6 +73,19 @@ def charge(seconds: int, resolution: str, path: str = USAGE, now: dt.date | None
     return cost
 
 
+def refund(seconds: int, resolution: str, path: str = USAGE, now: dt.date | None = None) -> float:
+    """선기록한 비용을 되돌린다 — 서버가 확실히 과금하지 않은 경우(오류·차단 응답)에만 쓴다."""
+    u = usage(path)
+    m = u.setdefault(month_key(now), {"usd": 0.0, "seconds": 0, "clips": 0})
+    cost = seconds * PRICE_PER_SEC.get(resolution, 0.08)
+    m["usd"] = round(max(0.0, m["usd"] - cost), 4)
+    m["seconds"] = max(0, m["seconds"] - seconds)
+    m["clips"] = max(0, m["clips"] - 1)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(u, f, ensure_ascii=False, indent=1)
+    return cost
+
+
 def within_budget(seconds: int, resolution: str, path: str = USAGE, now: dt.date | None = None) -> bool:
     return spent(path, now) + seconds * PRICE_PER_SEC.get(resolution, 0.08) <= BUDGET_USD_MONTH
 
@@ -149,6 +162,9 @@ def clip(prompt: str, first: str, out_path: str, last: str | None = None, second
             break
     if not op:
         return None
+    # 코드리뷰 12/4 P0 #6 — 접수 즉시 추정 비용을 선기록한다. 다운로드 뒤에만 기록하면 시간 초과·중간 실패 때
+    # 실제 과금이 장부에서 빠져 월 예산 가드가 샌다. 서버가 오류·차단으로 끝낸 경우에만 되돌린다.
+    cost = charge(seconds, resolution)
     t0 = time.time()
     while time.time() - t0 < timeout:
         time.sleep(poll)
@@ -160,10 +176,12 @@ def clip(prompt: str, first: str, out_path: str, last: str | None = None, second
         if s.get("done"):
             if s.get("error"):
                 print(f"[veo] 실패: {s['error']}")
+                refund(seconds, resolution)
                 return None
             uri = video_uri(s)
             if not uri:
                 print("[veo] 응답에 영상 없음(차단?) — 과금 없음")
+                refund(seconds, resolution)
                 return None
             v = requests.get(uri, headers=headers, timeout=120, allow_redirects=True)
             if v.status_code != 200:
@@ -172,10 +190,9 @@ def clip(prompt: str, first: str, out_path: str, last: str | None = None, second
             os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
             with open(out_path, "wb") as f:
                 f.write(v.content)
-            cost = charge(seconds, resolution)
             print(f"[veo] ✅ {out_path} {seconds}s {resolution} ${cost:.2f} (이달 ${spent():.2f})")
             return out_path
-    print("[veo] 시간 초과")
+    print("[veo] 시간 초과 — 선기록한 비용은 그대로 둔다(과금됐을 수 있음)")
     return None
 
 

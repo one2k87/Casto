@@ -145,7 +145,7 @@ def discover(c: dict, per_query: int = 50) -> tuple[list[dict], list[dict]]:
                 videos.append(v)
     if not videos:
         print("[discover] 유튜브 수집 0건 — YT_API_KEY를 확인할 것")
-        return []
+        return [], []          # 코드리뷰 12/4 P0 #5 — 호출부가 (found, pool)로 받는다
     print(f"[discover] 영상 {len(videos)}편 수집(설명란 포함)")
 
     linked = plinks.cluster(videos, min_channels=2)
@@ -246,6 +246,28 @@ def merge_watchlist(found: list[dict], today: dt.date) -> list[dict]:
     return [{"key": k, **v} for k, v in alive.items()]
 
 
+OVERSEAS_TTL_DAYS = 7
+
+
+def _overseas_cached(wl: dict, p: dict, kw: str, today: dt.date):
+    """해외 최초등장일은 매일 바뀌지 않는다 — 추적 목록에 캐시해 제품당 주 1회만 조회한다
+    (코드리뷰 12/4 P1 #9: 매일 search.list 200유닛 × 최대 20개 = 하루 4,000유닛 소모)."""
+    if not p.get("en_keyword"):
+        return None
+    rec = wl.get(p["key"])
+    cache = (rec or {}).get("overseas_cache") or {}
+    try:
+        fresh = (today - dt.date.fromisoformat(cache.get("date", ""))).days < OVERSEAS_TTL_DAYS
+    except ValueError:
+        fresh = False
+    if fresh and cache.get("kw") == f"{kw}|{p['en_keyword']}":
+        return cache.get("value")
+    value = src.overseas_lead(kw, p["en_keyword"])
+    if rec is not None and value is not None:     # 실패(None)는 캐시하지 않는다 — 다음 날 다시 시도
+        rec["overseas_cache"] = {"date": today.isoformat(), "kw": f"{kw}|{p['en_keyword']}", "value": value}
+    return value
+
+
 def collect() -> dict:
     c = cfg()
     avail = src.available()
@@ -255,6 +277,7 @@ def collect() -> dict:
     found, pool = discover(c)
     cands = merge_watchlist(found, today_d)
     today = today_d.isoformat()
+    wl = _load(WATCHLIST, {})
     rows = []
     for p in cands:
         kw = p.get("search_keyword") or p["name"]
@@ -277,8 +300,7 @@ def collect() -> dict:
             "category": cat,
             "mentions": src.naver_mentions(kw),
             # 해외가 먼저 떴는지 — 인스타·틱톡이 막힌 자리를 메우는 값싼 대체 신호
-            "overseas": (src.overseas_lead(kw, p.get("en_keyword") or "")
-                         if p.get("en_keyword") else None),
+            "overseas": _overseas_cached(wl, p, kw, today_d),
             # 발굴 키워드는 문장에 가까워 그대로는 수요가 안 잡힌다 → 사다리로 좁혀 재시도
             # ⚠️ `name`이 아니라 `p["name"]`이다 — 전역에 name이 없어 2026-09-11부터 매일
             #    NameError로 수집이 통째로 죽었고(4일치 스냅샷 유실), 성공/실패가 텔레그램으로
@@ -291,6 +313,8 @@ def collect() -> dict:
             "coupang_url": (coupang or {}).get("url"),
             "price_source": "coupang" if coupang else ("naver_shop" if shop else None),
         })
+    if wl:
+        _save(WATCHLIST, wl)           # 해외 최초등장일 캐시 저장
     snap = {"date": today, "sources": avail, "discovery": DISCOVERY_STATS.copy(), "products": rows}
     _save(os.path.join(DAILY_DIR, f"{today}.json"), snap)
     _print_summary(rows, today)
@@ -460,6 +484,18 @@ def mark_covered(key: str, price: float | None = None) -> None:
     covered = _load(COVERED, {})
     covered[key] = {"date": dt.date.today().isoformat(), "price": price}
     _save(COVERED, covered)
+
+
+def mark_covered_names(names: list[str], price: float | None = None) -> list[str]:
+    """게시된 편의 상품 **이름**을 추적 목록 키로 바꿔 기록한다(코드리뷰 12/4 P1 #10 — 호출부가 없던 문제).
+    발행 이력은 한글 상품명을 쓰고 추적 목록은 영문 키를 쓰므로 name·search_keyword로 맞춘다. 돌려주는 값 = 기록한 키."""
+    wl = _load(WATCHLIST, {})
+    want = {str(n).strip() for n in names if str(n).strip()}
+    keys = [k for k, r in wl.items()
+            if r.get("name") in want or (r.get("search_keyword") or "").split(" ")[0] in want]
+    for k in keys:
+        mark_covered(k, price)
+    return keys
 
 
 if __name__ == "__main__":

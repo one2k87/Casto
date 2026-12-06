@@ -37,11 +37,14 @@ jobs:
           ELEVEN_VOICE_HUSBAND: ${{ vars.ELEVEN_VOICE_HUSBAND }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ARGS_IN: ${{ inputs.args }}          # 코드리뷰 12/4 P0 #2
+          EVENT: ${{ github.event_name }}
         run: |
-          ARGS="${{ inputs.args }}"
-          if [ "${{ github.event_name }}" = "push" ]; then ARGS="$(cat pilot/ab/request.txt)"; fi
+          ARGS="$ARGS_IN"
+          if [ "$EVENT" = "push" ]; then ARGS="$(cat pilot/ab/request.txt)"; fi
           echo "args: $ARGS"
-          python clay_ab.py $ARGS
+          read -r -a ARGV <<< "$ARGS"
+          python clay_ab.py "${ARGV[@]}"
       - name: 결과 커밋 (렌더 중간물 제외)
         if: ${{ always() }}
         run: |

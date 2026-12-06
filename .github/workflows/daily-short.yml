@@ -12,6 +12,11 @@ on:
 permissions:
   contents: write
 
+# 코드리뷰 12/4 P0 #3 — 본 크론·백업 크론·수동 실행이 겹쳐 같은 날 두 번 게시되지 않게 한 번에 하나만.
+concurrency:
+  group: daily-short
+  cancel-in-progress: false
+
 jobs:
   short:
     runs-on: ubuntu-latest
@@ -99,6 +104,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}      # 상황 스톡 사진(무료, 설명란 크레딧 자동)
           IMAGE_ALLOW_PAID: ${{ vars.IMAGE_ALLOW_PAID }}     # Variables 에 1 일 때만 Gemini 이미지(유료)
           VEO_API_KEY: ${{ secrets.VEO_API_KEY }}      # 유료(Veo·이미지)는 선불 프로젝트 키 — 10/26 키 분리
+          VEO_DISABLED: ${{ vars.VEO_DISABLED }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -118,6 +124,8 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           MAKE_UPLOAD_HOOK: ${{ secrets.MAKE_UPLOAD_HOOK }}
+          VEO_DISABLED: ${{ vars.VEO_DISABLED }}       # 코드리뷰 12/4 P0 #6 — 다른 워크플로와 같은 Veo 끄기 스위치
+          CASTO_SLOT: ${{ steps.plan.outputs.slot }}   # 코드리뷰 12/4 P1 #8 — 발행 이력에 슬롯이 비지 않게
         run: python make_short.py
       # 여기가 수익의 시작점이다 — 올라가지 않은 영상의 수익은 0이다 (docs/콕픽_수익화_보고서.md §0).
       # MAKE_UPLOAD_HOOK 시크릿이 없으면 조용히 건너뛰고 텔레그램 mp4 수동 폴백으로 남는다.
@@ -133,8 +141,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SLOT: ${{ steps.plan.outputs.slot }}
         run: |
-          if [ "${{ steps.plan.outputs.slot }}" = "chart" ]; then
+          if [ -f out/hold.txt ]; then echo "발행 보류(make_short) — 게시하지 않는다: $(cat out/hold.txt)"; exit 0; fi
+          if [ "$SLOT" = "chart" ]; then
             python publish.py public out/chart.mp4 out/chart_caption.txt
           else
             python publish.py public out/short.mp4 out/caption.txt
@@ -149,11 +159,21 @@ jobs:
         run: python experiments.py log-publish "${{ steps.day.outputs.today }}" || true
       - name: 성공 마커 커밋 (중복 가드용)
         if: steps.dup.outputs.skip != 'true' && steps.plan.outputs.skip != 'true'
+        env:
+          TODAY: ${{ steps.day.outputs.today }}
+          SLOT: ${{ steps.plan.outputs.slot }}
         run: |
-          echo "${{ steps.day.outputs.today }}" > data/last_short.txt
+          # 코드리뷰 12/4 P1 #8 — 보류로 끝난 날은 마커를 쓰지 않는다(백업 크론이 다시 시도할 수 있게)
+          if [ -f out/hold.txt ]; then echo "보류 — 마커 생략"; exit 0; fi
+          echo "$TODAY" > data/last_short.txt
           git config user.name casto-bot && git config user.email casto@solvup.local
-          git add -A data && git commit -m "marker: ${{ steps.day.outputs.today }} ${{ steps.plan.outputs.slot }} 생성" || true
-          git pull --rebase --autostash origin main && git push origin main || true
+          git add -A data && git commit -m "marker: $TODAY $SLOT 생성" || true
+          # 코드리뷰 12/4 P0 #3 — 푸시 실패를 삼키지 않는다: 3번 재시도 후에도 실패면 이 스텝을 실패시켜 알림
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin main && exit 0
+            echo "푸시 재시도 $i"; sleep $((i * 5))
+          done
+          echo "::error::마커 푸시 실패 — 백업 크론이 같은 날 또 게시할 수 있음"; exit 1
       - name: 실패 알림
         if: failure()
         env:
@@ -178,8 +198,10 @@ jobs:
           name: short-${{ github.run_number }}
           path: |
             out/short.mp4
+            out/caption.txt
             out/chart.mp4
             out/chart_caption.txt
             out/redistribute/
+            data/last_caption.json
           if-no-files-found: ignore
           retention-days: 7
