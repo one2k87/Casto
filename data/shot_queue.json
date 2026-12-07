@@ -1,5 +1,5 @@
 {
- "next": 202,
+ "next": 204,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -1859,6 +1859,26 @@
    "done": false,
    "search": "전동믹싱컵",
    "url": "https://www.coupang.com/np/search?q=%EC%A0%84%EB%8F%99%EB%AF%B9%EC%8B%B1%EC%BB%B5"
+  },
+  "202": {
+   "name": "3단 계란보관함",
+   "slug": "",
+   "key": "3단계란보관함",
+   "done": false,
+   "search": "3단 계란보관함",
+   "url": "https://www.coupang.com/np/search?q=3%EB%8B%A8+%EA%B3%84%EB%9E%80%EB%B3%B4%EA%B4%80%ED%95%A8",
+   "hold": true,
+   "note": "181번과 같은 물건으로 보임 — 181번으로 캡처"
+  },
+  "203": {
+   "name": "세척볼",
+   "slug": "",
+   "key": "세척볼",
+   "done": false,
+   "search": "세척볼",
+   "url": "https://www.coupang.com/np/search?q=%EC%84%B8%EC%B2%99%EB%B3%BC",
+   "hold": true,
+   "note": "135번과 같은 물건으로 보임 — 135번으로 캡처"
   }
  }
 }
