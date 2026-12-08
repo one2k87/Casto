@@ -1,5 +1,5 @@
 {
- "next": 204,
+ "next": 206,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -1879,6 +1879,26 @@
    "url": "https://www.coupang.com/np/search?q=%EC%84%B8%EC%B2%99%EB%B3%BC",
    "hold": true,
    "note": "135번과 같은 물건으로 보임 — 135번으로 캡처"
+  },
+  "204": {
+   "name": "접시형 도마",
+   "slug": "",
+   "key": "접시형도마",
+   "done": false,
+   "search": "접시형 도마",
+   "url": "https://www.coupang.com/np/search?q=%EC%A0%91%EC%8B%9C%ED%98%95+%EB%8F%84%EB%A7%88",
+   "hold": true,
+   "note": "71번과 같은 물건으로 보임 — 71번으로 캡처"
+  },
+  "205": {
+   "name": "싱크대 식세기",
+   "slug": "",
+   "key": "싱크대식세기",
+   "done": false,
+   "search": "싱크대 식세기",
+   "url": "https://www.coupang.com/np/search?q=%EC%8B%B1%ED%81%AC%EB%8C%80+%EC%8B%9D%EC%84%B8%EA%B8%B0",
+   "hold": true,
+   "note": "9번과 같은 물건으로 보임 — 9번으로 캡처"
   }
  }
 }
