@@ -1,10 +1,18 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "subscribers": 2,
  "total_views": 9,
- "video_count": 6,
+ "video_count": 7,
  "hidden_subscriber_count": false,
  "videos": [
+  {
+   "id": "dGr3Cae1JQw",
+   "title": "야근해 주세요 🐋 | Overtime, Please · Tailored EP7",
+   "published": "2026-12-08",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "N_-PQQfzcRM",
    "title": "등대지기는 칼퇴근 💡 | The Lighthouse Clocks Out · Tailored EP6",
