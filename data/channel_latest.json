@@ -1,10 +1,18 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "subscribers": 2,
- "total_views": 9,
- "video_count": 7,
+ "total_views": 10,
+ "video_count": 8,
  "hidden_subscriber_count": false,
  "videos": [
+  {
+   "id": "a4G4TnP21eU",
+   "title": "집 🐧 | Home · Tailored EP8 (시즌 1 마지막 화)",
+   "published": "2026-12-09",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "dGr3Cae1JQw",
    "title": "야근해 주세요 🐋 | Overtime, Please · Tailored EP7",
@@ -17,7 +25,7 @@
    "id": "N_-PQQfzcRM",
    "title": "등대지기는 칼퇴근 💡 | The Lighthouse Clocks Out · Tailored EP6",
    "published": "2026-12-07",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
