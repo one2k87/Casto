@@ -1,4 +1,220 @@
 {
+ "oil_sprayer": {
+  "name": "오일스프레이",
+  "search_keyword": "아래로 분사되는 오일스프레이",
+  "en_keyword": "oil sprayer",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "이제 표현 반복 등장 및 오일스프레이 관련 쇼츠 다수 확인",
+  "category": "50000008",
+  "last_found": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "overseas_cache": {
+   "date": "2026-12-12",
+   "kw": "아래로 분사되는 오일스프레이|oil sprayer",
+   "value": {
+    "ko": {
+     "query": "아래로 분사되는 오일스프레이",
+     "region": "KR",
+     "count": 25,
+     "views": 41131,
+     "earliest": "2026-08-11",
+     "titles": [
+      "하단 분사형 오일 스프레이",
+      "오일 스프레이 기름이 남았는데 안 나오는 이유ㅣ빨대 없는 스프레이",
+      "집에 있던 오일스프레이 다 버렸어요🫢"
+     ]
+    },
+    "en": {
+     "query": "oil sprayer",
+     "region": "US",
+     "count": 25,
+     "views": 25208519,
+     "earliest": "2026-06-18",
+     "titles": [
+      "a spray on hair oil?! GENIUS!! 👩🏼‍🔬🫧⭐️ the NEW @Olaplex 7 Shine Serum Hair Oil! #olaplexpartner",
+      "Oil Dispenser #shorts",
+      "230/-Super oil spray✅#productreview #tamilshorts #familyvlog #karur"
+     ]
+    },
+    "lead_days": 54,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "cleaning_ball": {
+  "name": "세척볼",
+  "search_keyword": "주방 세척볼",
+  "en_keyword": "cleaning ball",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주부들, 정체 표현 반복 및 신박한 세척볼 관련 쇼츠 4개 채널 확인",
+  "category": "50000008",
+  "last_found": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "overseas_cache": {
+   "date": "2026-12-12",
+   "kw": "주방 세척볼|cleaning ball",
+   "value": {
+    "ko": {
+     "query": "주방 세척볼",
+     "region": "KR",
+     "count": 25,
+     "views": 8204190,
+     "earliest": "2026-06-23",
+     "titles": [
+      "이걸 이렇게 쓴다고? 지금 난리난 원터치 세척볼 활용법 2탄 ㅋㅋㅋ",
+      "아이디어 ㄷㄷ 일본에서 난리난 원터치 세척볼",
+      "오히려 한국에서 대박난 일본 천재의 발명품"
+     ]
+    },
+    "en": {
+     "query": "cleaning ball",
+     "region": "US",
+     "count": 25,
+     "views": 280033627,
+     "earliest": "2026-06-20",
+     "titles": [
+      "FIFA Worldcup ball transformed into WHAT ?! 😱✂️⚽️ Part 1 #adidasfootball #trionda #fifaworldcup2026",
+      "Cleaning the Dirty FIFA World Cup 2026 Trionda ball⚽️in Brazil😱",
+      "Sticky Bag Cleaning Ball for Crumbs"
+     ]
+    },
+    "lead_days": 3,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "egg_dispenser": {
+  "name": "계란 냉장고 정리템",
+  "search_keyword": "계란 롤러 냉장고 정리함",
+  "en_keyword": "egg dispenser for fridge",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "백지영 냉장고 정리템 관련 쇼츠 다수 채널 확인",
+  "category": "50000008",
+  "last_found": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "overseas_cache": {
+   "date": "2026-12-12",
+   "kw": "계란 롤러 냉장고 정리함|egg dispenser for fridge",
+   "value": {
+    "ko": {
+     "query": "계란 롤러 냉장고 정리함",
+     "region": "KR",
+     "count": 0,
+     "views": 0,
+     "earliest": null,
+     "titles": []
+    },
+    "en": {
+     "query": "egg dispenser for fridge",
+     "region": "US",
+     "count": 25,
+     "views": 3306049,
+     "earliest": "2026-07-03",
+     "titles": [
+      "Egg dispenser #kitchen #reelitfeelit #reelkrofeelkro #reelkrofeel #viral #explore #home",
+      "Kitchen Must-Have #shorts #shortsviral  #kitchen #egg #rolling #tray #saasbahu #relatable",
+      "Egg Container #shorts"
+     ]
+    },
+    "lead_days": null,
+    "verdict": "unknown"
+   }
+  }
+ },
+ "rotating_oil_bottle": {
+  "name": "오일병",
+  "search_keyword": "기울이면 열리는 오일병",
+  "en_keyword": "automatic oil bottle",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "신기한 오일병 관련 쇼츠 4개 채널 확인",
+  "category": "50000008",
+  "last_found": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "overseas_cache": {
+   "date": "2026-12-12",
+   "kw": "기울이면 열리는 오일병|automatic oil bottle",
+   "value": {
+    "ko": {
+     "query": "기울이면 열리는 오일병",
+     "region": "KR",
+     "count": 14,
+     "views": 11637,
+     "earliest": "2026-09-06",
+     "titles": [
+      "기울이면 뚜껑이 싹 열리는 고소영 자동 오일병 & 회전 정리대 #고소영 #오일병 #회전정리대 #주방정리 #살림꿀팁 #쇼츠",
+      "기름병 뚜껑 귀찮다면, 기울이면 열리는 자동 개폐 오일병 #shorts",
+      "기름 줄줄 흐르는 병, 이걸로 끝냈어요 (자동 개폐 오일병)"
+     ]
+    },
+    "en": {
+     "query": "automatic oil bottle",
+     "region": "US",
+     "count": 25,
+     "views": 13893319,
+     "earliest": "2026-07-04",
+     "titles": [
+      "8 Head Edible Oil Filling Machine | High-Speed Oil Bottling Process #fillingmachine",
+      "Hair Oil Applicator Comb | Scalp Massager & Oil Dispenser",
+      "automatic water & oil pump #viral #kitchen #explorepage #trending #useful #reelitfeelit"
+     ]
+    },
+    "lead_days": 64,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "water_bottle": {
+  "name": "물통",
+  "search_keyword": "다이소 신박한 물통",
+  "en_keyword": "water bottle",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "3가지, 추천템 표현 반복 및 다이소 물통 쇼츠 채널 확인",
+  "category": "50000008",
+  "last_found": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "overseas_cache": {
+   "date": "2026-12-12",
+   "kw": "다이소 신박한 물통|water bottle",
+   "value": {
+    "ko": {
+     "query": "다이소 신박한 물통",
+     "region": "KR",
+     "count": 5,
+     "views": 64168,
+     "earliest": "2026-08-16",
+     "titles": [
+      "일본제 다이소 신박한 꿀템 11가지! 예쁜데 실용적이고 간편한데 신박해! 다이소 꿀템 리스트/ 다양한 활용꿀팁까지! /공간활용 센스있게 /스텐다드프로덕트/ 여행 캐리어 추천",
+      "다이소 아이들 물통 누수 방지 템   #다이소 #꿀템 #생활용품 #추천 #리뷰",
+      "🔥다이소 신박한 물통 추천템 3가지!"
+     ]
+    },
+    "en": {
+     "query": "water bottle",
+     "region": "US",
+     "count": 25,
+     "views": 508402089,
+     "earliest": "2026-06-24",
+     "titles": [
+      "Donati Hand Wash & 20 litter water bottle",
+      "Samayra ki Bottle pe kya likha hai❓😱 #shorts #samayranarula #siblings",
+      "🌊 Floating Bottle House | An A-Frame Dream Home Built on Recycled Water Bottles 🏠✨"
+     ]
+    },
+    "lead_days": 53,
+    "verdict": "overseas_first"
+   }
+  }
+ },
  " 접시변신도마": {
   "name": "접시로 변신하는 도마",
   "search_keyword": "접시 변신 도마",
@@ -304,226 +520,6 @@
     },
     "lead_days": 50,
     "verdict": "overseas_first"
-   }
-  }
- },
- "steam_jimgi": {
-  "name": "찜기 대체 용기",
-  "search_keyword": "전자레인지 찜기",
-  "en_keyword": "microwave steamer",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "살림꿀템 키워드에 등장, 채널 11개 확인",
-  "category": "50000008",
-  "last_found": "2026-12-10",
-  "first_seen": "2026-12-10",
-  "overseas_cache": {
-   "date": "2026-12-10",
-   "kw": "전자레인지 찜기|microwave steamer",
-   "value": {
-    "ko": {
-     "query": "전자레인지 찜기",
-     "region": "KR",
-     "count": 25,
-     "views": 37760878,
-     "earliest": "2026-06-16",
-     "titles": [
-      "전자레인지로 3분 완성! 야노시호 초간단 계란볶음밥",
-      "돼지 수육 전자렌지 10분만 돌리면 인생수육된다!!",
-      "전자렌지로 만드는 초간단 다이어트 식단"
-     ]
-    },
-    "en": {
-     "query": "microwave steamer",
-     "region": "US",
-     "count": 25,
-     "views": 15238641,
-     "earliest": "2026-06-13",
-     "titles": [
-      "초간단 다이어트 전자레인지 고기 찜",
-      "【3COINS・無印良品・ニトリ】買って大正解！優秀すぎるキッチングッズ30選 | 電子レンジ時短調理器・便利調理家電・感動の蒸し器・アイデアがすごいツール",
-      "Chef Tests Ninja Products Against Their Own Ads"
-     ]
-    },
-    "lead_days": 3,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "daepa_cutter": {
-  "name": "대파 커터",
-  "search_keyword": "대파 채칼",
-  "en_keyword": "green onion cutter",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 쿠팡추천템 키워드에 다수 등장",
-  "category": "50000008",
-  "last_found": "2026-12-10",
-  "first_seen": "2026-12-10",
-  "overseas_cache": {
-   "date": "2026-12-10",
-   "kw": "대파 채칼|green onion cutter",
-   "value": {
-    "ko": {
-     "query": "대파 채칼",
-     "region": "KR",
-     "count": 25,
-     "views": 7874185,
-     "earliest": "2026-06-22",
-     "titles": [
-      "채칼 무서운 분들 다이소 이거 사세요",
-      "삼합일 다기능 스테인리스 대파 커터",
-      "대파 파채 3초 완성 만능채칼 | 감자 당근 무채까지 이거 하나로"
-     ]
-    },
-    "en": {
-     "query": "green onion cutter",
-     "region": "US",
-     "count": 25,
-     "views": 60849821,
-     "earliest": "2026-07-30",
-     "titles": [
-      "Viral Vegetable Slicer Test 🥕",
-      "Premium 5-Blade Herb Scissors | Multi-Blade Kitchen Cutter for Quick Vegetable  Chopping #shorts",
-      "Walk Behind Green Onion Trimmer and Leaf Cutter in Agriculture"
-     ]
-    },
-    "lead_days": -38,
-    "verdict": "korea_first"
-   }
-  }
- },
- "gyeran_boranham": {
-  "name": "3단 자동 계란보관함",
-  "search_keyword": "3단 자동 계란보관함",
-  "en_keyword": "automatic egg dispenser",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "신박한 키워드에 등장, 채널 16개 확인",
-  "category": "50000008",
-  "last_found": "2026-12-10",
-  "first_seen": "2026-12-10",
-  "overseas_cache": {
-   "date": "2026-12-10",
-   "kw": "3단 자동 계란보관함|automatic egg dispenser",
-   "value": {
-    "ko": {
-     "query": "3단 자동 계란보관함",
-     "region": "KR",
-     "count": 25,
-     "views": 34392,
-     "earliest": "2026-06-13",
-     "titles": [
-      "살림 영상에 맨날 나오던 자동 롤링 보관함 #계란보관함 #롤링계란보관함 #냉장고정리 #살림치트키",
-      "계란판 그대로 넣는 분 보세요🔥 3단 자동 오픈 보관함으로 냉장고 달라지는 정리꿀템 #계란보관함 #냉장고정리 #정리꿀템 #주방정리 #주방꿀템",
-      "\"냉장고 공간 2배 넓어지는 계란 보관 꿀팁!\""
-     ]
-    },
-    "en": {
-     "query": "automatic egg dispenser",
-     "region": "US",
-     "count": 25,
-     "views": 1596845,
-     "earliest": "2026-06-14",
-     "titles": [
-      "Egg dispenser #kitchen #reelitfeelit #reelkrofeelkro #reelkrofeel #viral #explore #home",
-      "🥚 Smart Automatic Egg Collector for Chickens | Amazing DIY Poultry Hack! #shorts",
-      "Product Link in Bio ( # 1567 ) 🔔 @MaviGadgets Eggs Dispenser Fridge Organizer Rack"
-     ]
-    },
-    "lead_days": -1,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "mini_geonjogi": {
-  "name": "미니 건조기",
-  "search_keyword": "소형 미니 건조기",
-  "en_keyword": "mini dryer",
-  "price_band": "고가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "원룸 수납추천템 키워드에 등장, 채널 5개 확인",
-  "category": "50000003",
-  "last_found": "2026-12-10",
-  "first_seen": "2026-12-10",
-  "overseas_cache": {
-   "date": "2026-12-10",
-   "kw": "소형 미니 건조기|mini dryer",
-   "value": {
-    "ko": {
-     "query": "소형 미니 건조기",
-     "region": "KR",
-     "count": 25,
-     "views": 4150653,
-     "earliest": "2026-06-20",
-     "titles": [
-      "건조기대신 이걸 쓴다고?? 평생 쓸 수 있는 찐템",
-      "장마철 필수템. 미니 건조기의 치명적인 단점",
-      "요즘 난리난 미니 건조기,, 용량 실화임?;;;"
-     ]
-    },
-    "en": {
-     "query": "mini dryer",
-     "region": "US",
-     "count": 25,
-     "views": 332795663,
-     "earliest": "2026-06-17",
-     "titles": [
-      "Smart Rain-Proof Clothes Drying System",
-      "Mini Washing Machine….#kitchen #reelitfeelit #reelkarofeelkaro #reelkrofeel #viral #explore #home",
-      "Mini Spray Fan UNBOXING | Anup Ananda"
-     ]
-    },
-    "lead_days": 3,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "jeondong_mixing_cup": {
-  "name": "전동 믹싱컵",
-  "search_keyword": "자동 전동 믹싱컵",
-  "en_keyword": "automatic mixing cup",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "살림꿀팁 키워드에 등장, 채널 5개 확인",
-  "category": "50000008",
-  "last_found": "2026-12-10",
-  "first_seen": "2026-12-10",
-  "overseas_cache": {
-   "date": "2026-12-10",
-   "kw": "자동 전동 믹싱컵|automatic mixing cup",
-   "value": {
-    "ko": {
-     "query": "자동 전동 믹싱컵",
-     "region": "KR",
-     "count": 22,
-     "views": 28811,
-     "earliest": "2026-07-03",
-     "titles": [
-      "자동회전컵 자동믹서컵,제품정보는 영상 하단 좌측에서 확인 가능합니다#자동회전머그컵 #자동믹싱컵 #전동머그컵 #단백질쉐이크 #프로틴쉐이커 #쉐이크컵 #운동필수템 #생활꿀템",
-      "쿠팡에서 품절났던 살림 찐꿀템☕ #쿠팡추천템 #자동머그컵 #주방꿀템",
-      "주방일 줄여주는 주방꿀템 3가지"
-     ]
-    },
-    "en": {
-     "query": "automatic mixing cup",
-     "region": "US",
-     "count": 25,
-     "views": 3768843,
-     "earliest": "2026-06-14",
-     "titles": [
-      "Self stirring coffee mug❤️ #youtube #telugu #shorts #viralshorts #coffee",
-      "Automatic Self-Stirring Coffee Mug 400ml – One Touch Lid | Rs.1599",
-      "Latest self stirring coffee cup Best borosilicate design mug #amazonfinds #flipkartfinds #meeshofind"
-     ]
-    },
-    "lead_days": 19,
-    "verdict": "simultaneous"
    }
   }
  }
