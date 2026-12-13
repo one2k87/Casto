@@ -1,4 +1,142 @@
 {
+ "suv_oil_spray": {
+  "name": "오일스프레이",
+  "search_keyword": "아래로 분사되는 오일스프레이",
+  "en_keyword": "oil sprayer for cooking",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "‘이제’ 관련 쇼츠 영상 5개 / 채널 5개에서 기존 오일스프레이 비교 아이템으로 언급됨",
+  "category": "50000008",
+  "last_found": "2026-12-13",
+  "first_seen": "2026-12-13",
+  "overseas_cache": {
+   "date": "2026-12-13",
+   "kw": "아래로 분사되는 오일스프레이|oil sprayer for cooking",
+   "value": {
+    "ko": {
+     "query": "아래로 분사되는 오일스프레이",
+     "region": "KR",
+     "count": 25,
+     "views": 46234,
+     "earliest": "2026-08-11",
+     "titles": [
+      "기름 절대 병째로 붓지마세요",
+      "하단 분사형 오일 스프레이",
+      "오일 스프레이 기름이 남았는데 안 나오는 이유ㅣ빨대 없는 스프레이"
+     ]
+    },
+    "en": {
+     "query": "oil sprayer for cooking",
+     "region": "US",
+     "count": 25,
+     "views": 7077060,
+     "earliest": "2026-06-17",
+     "titles": [
+      "2-in-1 Oil Sprayer….#kitchen #reelitfeelit #reelkrofeeelkro #reelkrofeel #explore #viral #home",
+      "2-in-1 Oil Sprayer से तेल डालना हुआ आसान | Kitchen Gadget",
+      "kitchen Finds - Amazon🏠🦢🧿💕#ytshorts #amazonfinds #kitchenfinds #tamilreels #tamilvlog #oilsprayer"
+     ]
+    },
+    "lead_days": 55,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "suv_bowl_cutting_board": {
+  "name": "접시형 도마",
+  "search_keyword": "접시로 변신하는 도마",
+  "en_keyword": "folding cutting board dish",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "‘살림꿀템’ 관련 쇼츠 영상 28개 / 채널 13개에서 도마의 변형 형태로 언급됨",
+  "category": "50000008",
+  "last_found": "2026-12-13",
+  "first_seen": "2026-12-13",
+  "overseas_cache": {
+   "date": "2026-12-13",
+   "kw": "접시로 변신하는 도마|folding cutting board dish",
+   "value": {
+    "ko": {
+     "query": "접시로 변신하는 도마",
+     "region": "KR",
+     "count": 8,
+     "views": 11361,
+     "earliest": "2026-06-22",
+     "titles": [
+      "요즘 도마는 접시로도 변신한다고? #살림꿀템 #주방용품 #쿠팡추천템",
+      "설거지 줄여주는 도마가 있다는데? 접시로 변신하는 실리콘도마 추천",
+      "도마가 접시가 되는 마술? 주방 설거지 싹 줄여드림!"
+     ]
+    },
+    "en": {
+     "query": "folding cutting board dish",
+     "region": "US",
+     "count": 14,
+     "views": 25999,
+     "earliest": "2026-07-14",
+     "titles": [
+      "ஒரே Board-ல 4 வேலை! இதுதான் Kitchen-க்கு தேவையான Gadget 🔥 | Smart Washing Bowl #shorts",
+      "계속 쓰게 되는 다이소 주방템 3가지",
+      "Hanging, Foldable, and Expandable Dish Drying Basket"
+     ]
+    },
+    "lead_days": -22,
+    "verdict": "korea_first"
+   }
+  }
+ },
+ "suv_cleaning_ball": {
+  "name": "세척볼",
+  "search_keyword": "신박한 세척볼",
+  "en_keyword": "washing ball kitchen",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "‘정체’ 관련 쇼츠 영상 4개 / 채널 4개에서 한국 주부들이 탐내는 아이템으로 등장",
+  "category": "50000008",
+  "last_found": "2026-12-13",
+  "first_seen": "2026-12-13",
+  "overseas_cache": {
+   "date": "2026-12-13",
+   "kw": "신박한 세척볼|washing ball kitchen",
+   "value": {
+    "ko": {
+     "query": "신박한 세척볼",
+     "region": "KR",
+     "count": 16,
+     "views": 17224,
+     "earliest": "2026-07-23",
+     "titles": [
+      "주방 살림 필수템! 쌀 씻기 편해지는 원터치 쌀세척볼",
+      "쌀 씻을 때 물 빼기 3초면 끝나는 신박한 꿀템! #살림꿀템 #주방꿀템 #쿠팡추천템",
+      "물만 틀었는데 과일이 돈다?🍓 #신기한아이템 #주방용품 #살림템추천 #과일씻기 #회전세척볼"
+     ]
+    },
+    "en": {
+     "query": "washing ball kitchen",
+     "region": "US",
+     "count": 25,
+     "views": 7332915,
+     "earliest": "2026-06-24",
+     "titles": [
+      "3 in 1 soap dispenser #kitchen #explore #reelitfeelit #home #howto #viral",
+      "Kahin aap log bhi dishwasher lekar galati toh nahi kar rahe hai ? 🤔 #boschdishwasher #dishwasher",
+      "Kitchen Surface and Chimney Cleaner  Spray #kitchen #cleaning #musthave #homeessentials #shorts"
+     ]
+    },
+    "lead_days": 29,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "suv_auto_oil_bottle": {
+  "name": "오일병",
+  "search_keyword": "기울이면 뚜껑이 열리는 오일병",
+  "last_found": "2026-12-13",
+  "first_seen": "2026-12-13"
+ },
  "oil_sprayer": {
   "name": "오일스프레이",
   "search_keyword": "아래로 분사되는 오일스프레이",
@@ -346,181 +484,5 @@
   "category": "50000008",
   "last_found": "2026-12-11",
   "first_seen": "2026-12-11"
- },
- "sujeong_doma": {
-  "name": "접시로 변신하는 도마",
-  "search_keyword": "접시 도마",
-  "en_keyword": "cutting board plate",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "살림꿀템, 쿠팡추천템 키워드에 다수 등장 (채널 11~17개)",
-  "category": "50000008",
-  "last_found": "2026-12-10",
-  "first_seen": "2026-12-10",
-  "overseas_cache": {
-   "date": "2026-12-10",
-   "kw": "접시 도마|cutting board plate",
-   "value": {
-    "ko": {
-     "query": "접시 도마",
-     "region": "KR",
-     "count": 25,
-     "views": 4125789,
-     "earliest": "2026-06-19",
-     "titles": [
-      "도마위에서 야채썰기 하시나요?",
-      "7 Kitchen Tools I Regret Not Discovering Sooner",
-      "10 Kitchen Gadgets You Need to Try (Nicole’s Favorites!) | Allrecipes"
-     ]
-    },
-    "en": {
-     "query": "cutting board plate",
-     "region": "US",
-     "count": 25,
-     "views": 17712647,
-     "earliest": "2026-06-25",
-     "titles": [
-      "This might be the most important video you watch all afternoon‼️￼",
-      "Stainless steel chopping board with belan #viral #kitchen #reelitfeelit #explorepage #useful",
-      "Stainless Steel Chopping Board Multipurpose Uses! 😍 45×60 cm | No More Shaking!"
-     ]
-    },
-    "lead_days": -6,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "frypan_sonjabi": {
-  "name": "후라이팬 손잡이 커버",
-  "search_keyword": "후라이팬 손잡이 실리콘 커버",
-  "en_keyword": "pan handle cover",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 키워드에 등장, 채널 16개 확인",
-  "category": "50000008",
-  "last_found": "2026-12-10",
-  "first_seen": "2026-12-10",
-  "overseas_cache": {
-   "date": "2026-12-10",
-   "kw": "후라이팬 손잡이 실리콘 커버|pan handle cover",
-   "value": {
-    "ko": {
-     "query": "후라이팬 손잡이 실리콘 커버",
-     "region": "KR",
-     "count": 4,
-     "views": 6301,
-     "earliest": "2026-07-21",
-     "titles": [
-      "왜 손잡이에 이걸 감을까요? 방열실리콘 손잡이 커버 #꿀팁 #살림초보",
-      "실리콘 냄비 손잡이 커버, 이제 맨손으로 안 잡아요",
-      "후라이팬 손잡이 커버, 뜨거운 손잡이 잡기 전에 확인할 점 #손잡이커버 #실리콘커버 #Shorts"
-     ]
-    },
-    "en": {
-     "query": "pan handle cover",
-     "region": "US",
-     "count": 25,
-     "views": 2262103,
-     "earliest": "2026-06-14",
-     "titles": [
-      "🔥This Little Kitchen Find Makes Hot Pans Easier to Handle 😍 Silicone Handle Cover #unboxing #shorts",
-      "Stop Burning Your Hands! Sew These Pot Handle Holders ✂️",
-      "Hurricane Isaias makes landfall in Panhandle"
-     ]
-    },
-    "lead_days": 37,
-    "verdict": "overseas_first"
-   }
-  }
- },
- "sing_seonban": {
-  "name": "좁은 주방 선반",
-  "search_keyword": "좁은 주방 선반",
-  "en_keyword": "narrow kitchen shelf",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "신박한 키워드에 등장, 채널 16개 확인",
-  "category": "50000008",
-  "last_found": "2026-12-10",
-  "first_seen": "2026-12-10",
-  "overseas_cache": {
-   "date": "2026-12-10",
-   "kw": "좁은 주방 선반|narrow kitchen shelf",
-   "value": {
-    "ko": {
-     "query": "좁은 주방 선반",
-     "region": "KR",
-     "count": 25,
-     "views": 14897772,
-     "earliest": "2026-06-25",
-     "titles": [
-      "🔥 다이소 직원도 모르는 선반 바구니 활용법(0268번)",
-      "좁은 주방이 2배 넓어지는 마법의 틈새 선반 #주방인테리어 #꿀템 #틈새슬라이딩수납장 #틈새전자렌지수납장",
-      "주방 좁다고 비싼 수납장부터 짜지 마세요 👀"
-     ]
-    },
-    "en": {
-     "query": "narrow kitchen shelf",
-     "region": "US",
-     "count": 25,
-     "views": 20840279,
-     "earliest": "2026-06-14",
-     "titles": [
-      "Cardboard se banayi Shelf #diy #craft #shelf #papercraft",
-      "DIY Crate Wall Shelves Around the Kitchen Door",
-      "Transform your small kitchen into a stylish, organized, and super-functional space! 🏡✨"
-     ]
-    },
-    "lead_days": 11,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "soogarak_number": {
-  "name": "숫자 뜨는 숟가락",
-  "search_keyword": "온도 측정 숟가락",
-  "en_keyword": "digital thermometer spoon",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방템 키워드에 등장, 채널 16개 확인",
-  "category": "50000008",
-  "last_found": "2026-12-10",
-  "first_seen": "2026-12-10",
-  "overseas_cache": {
-   "date": "2026-12-10",
-   "kw": "온도 측정 숟가락|digital thermometer spoon",
-   "value": {
-    "ko": {
-     "query": "온도 측정 숟가락",
-     "region": "KR",
-     "count": 5,
-     "views": 4198,
-     "earliest": "2026-10-03",
-     "titles": [
-      "같은 온도인데 쇠숟가락만 더 차가운 이유",
-      "같은 방에 둔 쇠숟가락은 왜 더 차갑게 느껴질까?",
-      "같은 온도인데, 왜 금속만 더 차갑게 느껴질까?"
-     ]
-    },
-    "en": {
-     "query": "digital thermometer spoon",
-     "region": "US",
-     "count": 3,
-     "views": 56387,
-     "earliest": "2026-08-14",
-     "titles": [
-      "전 세계 주부들이 환장한 미국 천재의 발명품",
-      "Your Hand Is a Terrible Thermometer 🥄🤯  #science",
-      "Candy thermometer spatula"
-     ]
-    },
-    "lead_days": 50,
-    "verdict": "overseas_first"
-   }
-  }
  }
 }
