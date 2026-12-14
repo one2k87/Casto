@@ -1,5 +1,5 @@
 {
- "next": 221,
+ "next": 226,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2033,6 +2033,54 @@
    "done": false,
    "search": "물통",
    "url": "https://www.coupang.com/np/search?q=%EB%AC%BC%ED%86%B5"
+  },
+  "221": {
+   "name": "올라오는 수저통",
+   "slug": "",
+   "key": "올라오는수저통",
+   "done": false,
+   "search": "올라오는 수저통",
+   "url": "https://www.coupang.com/np/search?q=%EC%98%AC%EB%9D%BC%EC%98%A4%EB%8A%94+%EC%88%98%EC%A0%80%ED%86%B5"
+  },
+  "222": {
+   "name": "신박한 랩 커터기",
+   "slug": "",
+   "key": "신박한랩커터기",
+   "done": false,
+   "search": "신박한 랩 커터기",
+   "url": "https://www.coupang.com/np/search?q=%EC%8B%A0%EB%B0%95%ED%95%9C+%EB%9E%A9+%EC%BB%A4%ED%84%B0%EA%B8%B0",
+   "hold": true,
+   "note": "111번과 같은 물건으로 보임 — 111번으로 캡처"
+  },
+  "223": {
+   "name": "대파 채칼",
+   "slug": "",
+   "key": "대파채칼",
+   "done": false,
+   "search": "대파 채칼",
+   "url": "https://www.coupang.com/np/search?q=%EB%8C%80%ED%8C%8C+%EC%B1%84%EC%B9%BC",
+   "hold": true,
+   "note": "58번과 같은 물건으로 보임 — 58번으로 캡처"
+  },
+  "224": {
+   "name": "키친타월 디스펜서",
+   "slug": "",
+   "key": "키친타월디스펜서",
+   "done": false,
+   "search": "키친타월 디스펜서",
+   "url": "https://www.coupang.com/np/search?q=%ED%82%A4%EC%B9%9C%ED%83%80%EC%9B%94+%EB%94%94%EC%8A%A4%ED%8E%9C%EC%84%9C",
+   "hold": true,
+   "note": "32번과 같은 물건으로 보임 — 32번으로 캡처"
+  },
+  "225": {
+   "name": "자동 뚜껑 오일병",
+   "slug": "",
+   "key": "자동뚜껑오일병",
+   "done": false,
+   "search": "자동 뚜껑 오일병",
+   "url": "https://www.coupang.com/np/search?q=%EC%9E%90%EB%8F%99+%EB%9A%9C%EA%BB%91+%EC%98%A4%EC%9D%BC%EB%B3%91",
+   "hold": true,
+   "note": "29번과 같은 물건으로 보임 — 29번으로 캡처"
   }
  }
 }
