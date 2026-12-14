@@ -42,8 +42,7 @@ jobs:
           LINE="$ARGS_IN"
           if [ "$EVENT" = "push" ]; then LINE="$(head -1 pilot/story/request.txt)"; fi
           python story_plots.py refresh || true
-          read -r -a ARGV <<< "$LINE"
-          python story_writer.py "${ARGV[@]}"
+          ARGS="$LINE" python argrun.py story_writer.py
       - name: 결과 커밋
         if: ${{ always() }}
         run: |

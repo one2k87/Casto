@@ -152,11 +152,17 @@ jobs:
       # 재배포 준비(릴스·틱톡·Threads) — 계정이 생기기 전까지는 캡션 파일만 만들어 보존한다
       - name: 재배포 캡션
         if: steps.dup.outputs.skip != 'true' && steps.plan.outputs.skip != 'true'
-        run: python redistribute.py || true
+        run: |
+          [ -f out/hold.txt ] && { echo "발행 보류 — 재배포 캡션 생략"; exit 0; }
+          python redistribute.py || true
       # 정체성 실험(3개월, docs/정체성_실험_3개월_2026-10-12.md): 오늘 편의 변수·예측 등급을 남긴다
       - name: 실험 기록
         if: steps.dup.outputs.skip != 'true' && steps.plan.outputs.skip != 'true'
-        run: python experiments.py log-publish "${{ steps.day.outputs.today }}" || true
+        env:
+          TODAY: ${{ steps.day.outputs.today }}
+        run: |
+          [ -f out/hold.txt ] && { echo "발행 보류 — 실험 기록 생략"; exit 0; }
+          python experiments.py log-publish "$TODAY" || true
       - name: 성공 마커 커밋 (중복 가드용)
         if: steps.dup.outputs.skip != 'true' && steps.plan.outputs.skip != 'true'
         env:
@@ -192,7 +198,7 @@ jobs:
           PYEOF
 
       - name: 결과 보존 (텔레그램 실패 대비 7일)
-        if: steps.dup.outputs.skip != 'true' && steps.plan.outputs.skip != 'true'
+        if: always() && steps.dup.outputs.skip != 'true' && steps.plan.outputs.skip != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: short-${{ github.run_number }}

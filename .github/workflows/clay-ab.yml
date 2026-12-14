@@ -43,8 +43,7 @@ jobs:
           ARGS="$ARGS_IN"
           if [ "$EVENT" = "push" ]; then ARGS="$(cat pilot/ab/request.txt)"; fi
           echo "args: $ARGS"
-          read -r -a ARGV <<< "$ARGS"
-          python clay_ab.py "${ARGV[@]}"
+          ARGS="$ARGS" python argrun.py clay_ab.py
       - name: 결과 커밋 (렌더 중간물 제외)
         if: ${{ always() }}
         run: |

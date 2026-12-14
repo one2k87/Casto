@@ -55,8 +55,7 @@ jobs:
           ARGS="$ARGS_IN"
           if [ "$EVENT" = "push" ]; then ARGS="$(cat pilot/request.txt)"; fi
           echo "args: $ARGS"
-          read -r -a ARGV <<< "$ARGS"          # 공백으로만 나눈다(명령 치환·글롭 없음)
-          python pilot.py "${ARGV[@]}"
+          ARGS="$ARGS" python argrun.py pilot.py   # 코드리뷰 12/6 2차 P2 — 따옴표 인자 보존(shlex)
       - name: 결과 커밋 (렌더 중간물 제외)
         if: ${{ always() }}
         run: |
@@ -64,7 +63,9 @@ jobs:
           find pilot -path '*/render' -prune -o -type f -print | grep -v request.txt | xargs -r git add -f
           for p in assets/clay assets/cast assets/cast_photo assets/cast_animal assets/photo_products data/veo_usage.json; do [ -e "$p" ] && git add -A "$p"; done; true
           if git diff --cached --quiet; then echo "::warning::산출물 없음"; else
-            git commit -m "pilot: $(date +%F) 콕이네 집" && git pull --rebase --autostash origin main && git push origin main
+            git commit -m "pilot: $(date +%F) 콕이네 집"
+            # 코드리뷰 12/6 2차 P1 #4 — Veo 장부(data/veo_usage.json)가 유실되지 않게 재시도
+            for i in 1 2 3; do git pull --rebase --autostash origin main && git push origin main && break; [ "$i" = 3 ] && exit 1; echo "푸시 재시도 $i"; sleep $((i * 5)); done
           fi
       - name: 영상 보존 (7일)
         if: ${{ always() }}
@@ -77,3 +78,20 @@ jobs:
             pilot/*/report.json
           retention-days: 7
           if-no-files-found: ignore
+      # 코드리뷰 12/6 2차 — 실패하면 폰으로 알린다
+      - name: 실패 알림
+        if: failure()
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python - <<'PYEOF'
+          import os, urllib.parse, urllib.request
+          tok, chat = os.getenv("TELEGRAM_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
+          if not (tok and chat):
+              raise SystemExit(0)
+          msg = "⚠️ 파일럿 제작 실패 — 실행 기록을 확인하세요.\n" + (os.getenv("RUN_URL") or "")
+          urllib.request.urlopen("https://api.telegram.org/bot%s/sendMessage" % tok,
+              urllib.parse.urlencode({"chat_id": chat, "text": msg}).encode())
+          PYEOF

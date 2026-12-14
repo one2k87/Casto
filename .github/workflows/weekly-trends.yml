@@ -21,6 +21,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_API_KEY_PAID: ${{ secrets.LLM_API_KEY_PAID }}
           VEO_API_KEY: ${{ secrets.VEO_API_KEY }}      # 유료(Veo·이미지)는 선불 프로젝트 키 — 10/26 키 분리
+          VEO_DISABLED: ${{ vars.VEO_DISABLED }}     # 코드리뷰 12/6 2차 P1 #5
           LLM_MODEL: gemini-3.5-flash-lite   # 내부 작업은 Lite(무료 키 우선)
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
         run: python trend_scan.py

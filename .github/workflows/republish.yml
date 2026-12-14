@@ -35,6 +35,8 @@ jobs:
           [ -n "$MP4" ] || { echo "short.mp4 없음 — 아티팩트가 만료(7일)됐거나 실행 번호가 틀림"; exit 1; }
           cp "$MP4" out/short.mp4
           CAP=$(find _art -name caption.txt | head -1); [ -n "$CAP" ] && cp "$CAP" out/caption.txt || true
+          # 코드리뷰 12/6 2차 P1 #2 — 그 실행의 메타(제목·날짜)를 레포 최신본보다 우선한다
+          META=$(find _art -name last_caption.json | head -1); [ -n "$META" ] && cp "$META" data/last_caption.json && echo "메타 ← 아티팩트" || true
           ls -la out
       - name: 설명란 복원 (아티팩트에 caption.txt 가 없으면 last_caption.json 에서)
         run: |
@@ -65,4 +67,4 @@ jobs:
         run: |
           git config user.name casto-bot && git config user.email casto@solvup.local
           git add -A data && git commit -m "republish: run ${RUN_ID} 게시" || true
-          git pull --rebase --autostash origin main && git push origin main || true
+          for i in 1 2 3; do git pull --rebase --autostash origin main && git push origin main && break; [ "$i" = 3 ] && exit 1; echo "푸시 재시도 $i"; sleep $((i * 5)); done

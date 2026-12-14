@@ -43,9 +43,11 @@ jobs:
           SHOT=$(echo "$LINE" | awk '{print $1}'); OUT=$(echo "$LINE" | awk '{print $2}')
           NOTE=$(echo "$LINE" | cut -d' ' -f3-)
           echo "shot=$SHOT out=$OUT"
+          # 코드리뷰 12/6 2차 P1 #6 — 빈 입력이면 루트 폴더를 커밋하지 않게 멈춘다
+          if [ -z "$SHOT" ] || [ -z "$OUT" ]; then echo "::error::<shot> <out.mp4> 두 값이 필요하다: '$LINE'"; exit 1; fi
           # 코드리뷰 12/4 P1 #12 — 커밋 스텝이 request.txt가 아니라 이번 실행의 실제 출력 폴더를 커밋하게 넘긴다
           echo "outdir=$(dirname "$OUT")" >> "$GITHUB_OUTPUT"
-          echo "line=$(echo "$LINE" | tr -d '\r')" >> "$GITHUB_OUTPUT"
+          { echo "line<<LINE_EOF"; printf '%s\n' "$LINE" | tr -d '\r' | head -1; echo "LINE_EOF"; } >> "$GITHUB_OUTPUT"
           python clay_stop.py "$SHOT" "$OUT"
           python -c "import sys; from common import telegram_video; telegram_video(sys.argv[1], sys.argv[2])" "$OUT" "[원템포 시험 컷 · Actions 렌더] $NOTE"
       - name: 결과 커밋 (중간 프레임 제외)
