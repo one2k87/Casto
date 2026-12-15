@@ -93,7 +93,7 @@ def cast(job, vdir):
         c = requests.post(f"{API}/v1/text-to-voice", headers=H(), timeout=120,
                           json={"voice_name": prefix + r, "voice_description": spec["design"][:1000],
                                 "generated_voice_id": prev[k]["generated_voice_id"],
-                                "labels": {"series": "tailored_office", "role": r}})
+                                "labels": {"series": job.get("series", "tailored_office"), "role": r}})
         if c.status_code != 200:
             raise SystemExit(f"[voice] {r} 저장 실패 {c.status_code}: {c.text[:300]}")
         casting[r] = {"voice_id": c.json()["voice_id"], "source": f"디자인 미리듣기 {k}번", "previews": len(prev),

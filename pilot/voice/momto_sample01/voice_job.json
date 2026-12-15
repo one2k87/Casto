@@ -1,0 +1,97 @@
+{
+ "kind": "office_voice",
+ "note": "Momto(깨알) 배역 낭독 견본 1 — 해설·깨알·품(여성/남성 두 안). 대표 승인 12/15 「만들어봐」",
+ "model": "eleven_v4",
+ "design_model": "eleven_ttv_v3",
+ "voice_prefix": "Momto - ",
+ "roles": {
+  "narrator": {
+   "name_ko": "해설",
+   "pick": 0,
+   "design": "A Korean woman in her 30s reading a bedtime picture book to a toddler; soft, slow, low and warm voice, gentle smile in the tone, very calm pacing with small pauses, never sing-song or exaggerated. Clean studio quality. Native Korean speaker.",
+   "sample": "옛날 옛날, 작은 알에서 깨알이 태어났어요. 깨알은 머리에 알껍데기를 쓰고, 세상을 처음 보았지요. 하늘은 넓고, 바람은 살랑살랑 불었어요. 깨알은 눈을 동그랗게 뜨고 주위를 둘러보았답니다. 자, 오늘은 깨알과 함께 어디로 가 볼까요?"
+  },
+  "kkaeal": {
+   "name_ko": "깨알",
+   "pick": 0,
+   "design": "A cute, bright, curious little character voice for a Korean children's picture book, sounding like a small child around five years old; light, clear and playful, rising tone when asking questions, innocent and friendly, not squeaky or cartoonishly high. Native Korean speaker.",
+   "sample": "어? 이게 뭐지? 우와, 동그랗고 반짝반짝해! 나도 이렇게 반짝이고 싶다. 품, 품! 이것 좀 봐요. 이거 만져 봐도 돼요? 나 이거 정말 궁금해요. 우리 같이 알아보러 가요!"
+  },
+  "pum_f": {
+   "name_ko": "품(여성 안)",
+   "pick": 0,
+   "design": "A gentle Korean woman in her 40s who cares for young children; slow, low, unhurried and reassuring, warm and kind like a patient teacher, soft breathy smile, never rushing. Native Korean speaker.",
+   "sample": "그랬구나. 깨알이 그게 정말 궁금했구나. 괜찮아, 천천히 보자. 서두르지 않아도 돼. 우리 같이 손으로 살짝 만져 볼까? 어떤 느낌이 드는지 품한테도 알려 줄래?"
+  },
+  "pum_m": {
+   "name_ko": "품(남성 안)",
+   "pick": 0,
+   "design": "A gentle Korean man in his 40s who cares for young children; soft, low, unhurried and reassuring, warm and kind like a patient kindergarten teacher, quiet smile in the voice, never loud or deep-booming. Native Korean speaker.",
+   "sample": "그랬구나. 깨알이 그게 정말 궁금했구나. 괜찮아, 천천히 보자. 서두르지 않아도 돼. 우리 같이 손으로 살짝 만져 볼까? 어떤 느낌이 드는지 품한테도 알려 줄래?"
+  }
+ },
+ "series": "momto",
+ "source": "SolvUp_Workspace/Momto/voice/sample01/voice_job.json (momto 요청 12/15, 장면 2개를 lines 12줄로 이어 붙임: A01~A06=품 여성안, B01~B06=품 남성안)",
+ "lines": [
+  {
+   "id": "A01",
+   "who": "narrator",
+   "text": "[softly] 아침 햇살이 풀잎 위에 반짝반짝 내려앉았어요."
+  },
+  {
+   "id": "A02",
+   "who": "kkaeal",
+   "text": "[curious] 어? 이게 뭐지? 동그랗고 반짝반짝해!"
+  },
+  {
+   "id": "A03",
+   "who": "pum_f",
+   "text": "[warmly] 그건 이슬이란다. 밤새 풀잎이 모아 둔 작은 물방울이야."
+  },
+  {
+   "id": "A04",
+   "who": "kkaeal",
+   "text": "[excited] 우와, 풀잎이 물을 모았어요?"
+  },
+  {
+   "id": "A05",
+   "who": "pum_f",
+   "text": "[gently] 그랬구나, 궁금했구나. 우리 살짝 만져 볼까?"
+  },
+  {
+   "id": "A06",
+   "who": "narrator",
+   "text": "[quietly] 깨알은 이슬을 톡, 건드려 보았어요. 차갑고 동그란 느낌이었지요."
+  },
+  {
+   "id": "B01",
+   "who": "narrator",
+   "text": "[softly] 아침 햇살이 풀잎 위에 반짝반짝 내려앉았어요."
+  },
+  {
+   "id": "B02",
+   "who": "kkaeal",
+   "text": "[curious] 어? 이게 뭐지? 동그랗고 반짝반짝해!"
+  },
+  {
+   "id": "B03",
+   "who": "pum_m",
+   "text": "[warmly] 그건 이슬이란다. 밤새 풀잎이 모아 둔 작은 물방울이야."
+  },
+  {
+   "id": "B04",
+   "who": "kkaeal",
+   "text": "[excited] 우와, 풀잎이 물을 모았어요?"
+  },
+  {
+   "id": "B05",
+   "who": "pum_m",
+   "text": "[gently] 그랬구나, 궁금했구나. 우리 살짝 만져 볼까?"
+  },
+  {
+   "id": "B06",
+   "who": "narrator",
+   "text": "[quietly] 깨알은 이슬을 톡, 건드려 보았어요. 차갑고 동그란 느낌이었지요."
+  }
+ ]
+}

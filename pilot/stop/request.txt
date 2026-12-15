@@ -1,1 +1,1 @@
-tailored/office/sts_test tailored/office/sts_test/voice_preview.mp4 목소리 바꾸기 연결 시험(1줄)
+pilot/voice/momto_sample01 pilot/voice/momto_sample01/preview.mp4 Momto(깨알) 목소리 견본 1 — 4배역 미리듣기 3개씩 + 장면 A(품 여성)·B(품 남성)
