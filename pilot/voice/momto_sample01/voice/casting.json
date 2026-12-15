@@ -1,0 +1,22 @@
+{
+ "narrator": {
+  "source": "미리듣기만(저장 안 함)",
+  "previews": 3,
+  "design": "A Korean woman in her 30s reading a bedtime picture book to a toddler; soft, slow, low and warm voice, gentle smile in the tone, very calm pacing with small pauses, never sing-song or exaggerated. Clean studio quality. Native Korean speaker."
+ },
+ "kkaeal": {
+  "source": "미리듣기만(저장 안 함)",
+  "previews": 3,
+  "design": "A tiny, gentle egg-born forest creature character in a Korean picture book; a bright, clear, light young-adult female voice, curious and friendly with a soft airy tone and rising intonation on questions; warm and calm, not squeaky. Native Korean speaker."
+ },
+ "pum_f": {
+  "source": "미리듣기만(저장 안 함)",
+  "previews": 3,
+  "design": "A gentle Korean woman in her 40s who cares for young children; slow, low, unhurried and reassuring, warm and kind like a patient teacher, soft breathy smile, never rushing. Native Korean speaker."
+ },
+ "pum_m": {
+  "source": "미리듣기만(저장 안 함)",
+  "previews": 3,
+  "design": "A gentle Korean man in his 40s who cares for young children; soft, low, unhurried and reassuring, warm and kind like a patient kindergarten teacher, quiet smile in the voice, never loud or deep-booming. Native Korean speaker."
+ }
+}
