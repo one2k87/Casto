@@ -14,8 +14,9 @@
   "kkaeal": {
    "name_ko": "깨알",
    "pick": 0,
-   "design": "A cute, bright, curious little character voice for a Korean children's picture book, sounding like a small child around five years old; light, clear and playful, rising tone when asking questions, innocent and friendly, not squeaky or cartoonishly high. Native Korean speaker.",
-   "sample": "어? 이게 뭐지? 우와, 동그랗고 반짝반짝해! 나도 이렇게 반짝이고 싶다. 품, 품! 이것 좀 봐요. 이거 만져 봐도 돼요? 나 이거 정말 궁금해요. 우리 같이 알아보러 가요!"
+   "design": "A tiny, gentle egg-born forest creature character in a Korean picture book; a bright, clear, light young-adult female voice, curious and friendly with a soft airy tone and rising intonation on questions; warm and calm, not squeaky. Native Korean speaker.",
+   "sample": "어? 이게 뭐지? 우와, 동그랗고 반짝반짝해! 나도 이렇게 반짝이고 싶다. 품, 품! 이것 좀 봐요. 이거 만져 봐도 돼요? 나 이거 정말 궁금해요. 우리 같이 알아보러 가요!",
+   "design_note": "12/15 대표 결정: 깨알은 아이가 아니라 「작은 생명체」 캐릭터. 아이 목소리는 ElevenLabs 정책상 불가(첫 문구 403 차단)"
   },
   "pum_f": {
    "name_ko": "품(여성 안)",

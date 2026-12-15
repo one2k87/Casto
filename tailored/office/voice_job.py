@@ -85,6 +85,9 @@ def cast(job, vdir):
         d = requests.post(f"{API}/v1/text-to-voice/design", params={"output_format": "mp3_44100_128"},
                           headers=H(), json=body, timeout=300)
         if d.status_code != 200:
+            if job.get("preview_only"):                          # 미리듣기만이면 한 배역 실패로 전체를 버리지 않는다(12/15 깨알 403)
+                print(f"[voice] ⚠️ {r} 디자인 실패 {d.status_code}: {d.text[:300]}", flush=True)
+                casting[r] = {"source": "디자인 실패", "error": d.status_code}; continue
             raise SystemExit(f"[voice] {r} 디자인 실패 {d.status_code}: {d.text[:300]}")
         prev = d.json()["previews"]
         for i, p in enumerate(prev):
