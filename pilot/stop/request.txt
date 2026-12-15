@@ -1,1 +1,1 @@
-pilot/voice/momto_sample01 pilot/voice/momto_sample01/preview.mp4 Momto(깨알) 목소리 견본 1 — 4배역 미리듣기 3개씩 + 장면 A(품 여성)·B(품 남성)
+pilot/voice/momto_sample01 pilot/voice/momto_sample01/preview.mp4 Momto(깨알) 목소리 미리듣기만 — 4배역 x 3개, 저장·녹음 없음(슬롯 0)

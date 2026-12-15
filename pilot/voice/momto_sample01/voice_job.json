@@ -1,6 +1,6 @@
 {
  "kind": "office_voice",
- "note": "Momto(깨알) 배역 낭독 견본 1 — 해설·깨알·품(여성/남성 두 안). 대표 승인 12/15 「만들어봐」",
+ "note": "Momto(깨알) 배역 낭독 견본 1 — 해설·깨알·품(여성/남성 두 안). 대표 승인 12/15 「만들어봐」 · 12/15 대표: 미리듣기만 받기(저장·녹음 없음, 슬롯 0)",
  "model": "eleven_v4",
  "design_model": "eleven_ttv_v3",
  "voice_prefix": "Momto - ",
@@ -93,5 +93,6 @@
    "who": "narrator",
    "text": "[quietly] 깨알은 이슬을 톡, 건드려 보았어요. 차갑고 동그란 느낌이었지요."
   }
- ]
+ ],
+ "preview_only": true
 }

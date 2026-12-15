@@ -70,7 +70,7 @@ def cast(job, vdir):
     need = [r for r in roles if not roles[r].get("voice_id") and (prefix + r) not in have and not casting.get(r, {}).get("voice_id")]
     s = sub_info("시작")
     lim, used = s.get("voice_limit"), s.get("voice_slots_used")
-    if need and isinstance(lim, int) and isinstance(used, int) and used + len(need) > lim:
+    if need and not job.get("preview_only") and isinstance(lim, int) and isinstance(used, int) and used + len(need) > lim:
         raise SystemExit(f"[voice] 목소리 슬롯 부족: 사용 {used}/{lim}, 새로 {len(need)}개 필요 → 멈춤")
     os.makedirs(os.path.join(vdir, "audition"), exist_ok=True)
     for r, spec in roles.items():
@@ -89,6 +89,9 @@ def cast(job, vdir):
         prev = d.json()["previews"]
         for i, p in enumerate(prev):
             open(os.path.join(vdir, "audition", f"{r}_{i}.mp3"), "wb").write(base64.b64decode(p["audio_base_64"]))
+        if job.get("preview_only"):                              # 미리듣기만(슬롯 0) — 12/15 Momto 견본
+            casting[r] = {"source": "미리듣기만(저장 안 함)", "previews": len(prev), "design": spec["design"]}
+            print(f"[voice] 🎧 미리듣기 {r} {len(prev)}개(저장 안 함)", flush=True); continue
         k = min(spec.get("pick", 0), len(prev) - 1)
         c = requests.post(f"{API}/v1/text-to-voice", headers=H(), timeout=120,
                           json={"voice_name": prefix + r, "voice_description": spec["design"][:1000],
@@ -312,6 +315,17 @@ def main(ep_dir, preview):
     vdir = os.path.join(ep_dir, "voice"); os.makedirs(vdir, exist_ok=True)
     casting = cast(job, vdir) if job.get("casting", "design") == "design" else \
         (json.load(open(os.path.join(vdir, "casting.json"), encoding="utf-8")) if os.path.exists(os.path.join(vdir, "casting.json")) else {})
+    if job.get("preview_only"):                                   # 녹음·저장 없이 미리듣기만 이어 붙인 확인용 영상
+        sub_info("끝")
+        aud = sorted(f for f in os.listdir(os.path.join(vdir, "audition")) if f.endswith(".mp3"))
+        lst = os.path.join(vdir, "audition", "_list.txt")
+        open(lst, "w").write("".join(f"file '{f}'\n" for f in aud))
+        allp = os.path.join(vdir, "audition_all.mp3")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c:a", "libmp3lame", "-b:a", "128k", allp], check=True)
+        os.remove(lst)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=0x1e1a16:s=360x640:r=10", "-i", allp,
+                        "-shortest", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", preview], check=True)
+        print(f"[voice] 확인용 {preview} (미리듣기 {len(aud)}개)"); return
     if any(r.get("library") for r in job["roles"].values()):
         casting = cast_library(job, vdir, casting)
     record(job, vdir, casting)
