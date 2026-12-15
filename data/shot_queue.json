@@ -1,5 +1,5 @@
 {
- "next": 226,
+ "next": 228,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2081,6 +2081,24 @@
    "url": "https://www.coupang.com/np/search?q=%EC%9E%90%EB%8F%99+%EB%9A%9C%EA%BB%91+%EC%98%A4%EC%9D%BC%EB%B3%91",
    "hold": true,
    "note": "29번과 같은 물건으로 보임 — 29번으로 캡처"
+  },
+  "226": {
+   "name": "전기 크레페 메이커",
+   "slug": "",
+   "key": "전기크레페메이커",
+   "done": false,
+   "search": "전기 크레페 메이커",
+   "url": "https://www.coupang.com/np/search?q=%EC%A0%84%EA%B8%B0+%ED%81%AC%EB%A0%88%ED%8E%98+%EB%A9%94%EC%9D%B4%EC%BB%A4"
+  },
+  "227": {
+   "name": "다기능 야채채칼",
+   "slug": "",
+   "key": "다기능야채채칼",
+   "done": false,
+   "search": "다기능 야채채칼",
+   "url": "https://www.coupang.com/np/search?q=%EB%8B%A4%EA%B8%B0%EB%8A%A5+%EC%95%BC%EC%B1%84%EC%B1%84%EC%B9%BC",
+   "hold": true,
+   "note": "130번과 같은 물건으로 보임 — 130번으로 캡처"
   }
  }
 }
