@@ -1,14 +1,14 @@
 {
  "sujeotong": {
-  "name": "올라오는 수저통",
+  "name": "수저통",
   "search_keyword": "자동 수저통",
-  "en_keyword": "pop up chopstick holder",
+  "en_keyword": "",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "주방꿀템 키워드 영상 29개, 채널 19개에서 반복 등장",
+  "evidence": "영상 4개, 채널 4개에서 반복 등장하며 수저가 쏙 올라오는 기능으로 언급됨",
   "category": "50000008",
-  "last_found": "2026-12-16",
+  "last_found": "2026-12-17",
   "first_seen": "2026-12-14",
   "overseas_cache": {
    "date": "2026-12-16",
@@ -38,6 +38,74 @@
     "verdict": "korea_only"
    }
   }
+ },
+ "electric_crepe_maker": {
+  "name": "전기 크레페 메이커",
+  "search_keyword": "전기 크레페 메이커",
+  "en_keyword": "electric crepe maker",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 및 신박한아이템 키워드 영상 다수에서 제품 정보가 노출됨",
+  "category": "50000003",
+  "last_found": "2026-12-17",
+  "first_seen": "2026-12-15",
+  "overseas_cache": {
+   "date": "2026-12-15",
+   "kw": "전기 크레페 메이커|electric crepe maker",
+   "value": {
+    "ko": {
+     "query": "전기 크레페 메이커",
+     "region": "KR",
+     "count": 18,
+     "views": 29232,
+     "earliest": "2026-07-30",
+     "titles": [
+      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
+      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
+      "뒤집지도 않았는데 크레페가 완벽하게?"
+     ]
+    },
+    "en": {
+     "query": "electric crepe maker",
+     "region": "US",
+     "count": 25,
+     "views": 42295042,
+     "earliest": "2026-06-20",
+     "titles": [
+      "$10 Crepe Machine",
+      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
+      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
+     ]
+    },
+    "lead_days": 40,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "rice_spatula": {
+  "name": "다용도 밥주걱",
+  "search_keyword": "다용도 쌀세척 밥주걱",
+  "en_keyword": "",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "생활꿀템 및 아이디어상품 키워드 영상의 쌀세척·쌀씻기 관련 용품으로 등장",
+  "category": "50000008",
+  "last_found": "2026-12-17",
+  "first_seen": "2026-12-17"
+ },
+ "calf_board": {
+  "name": "종아리보드",
+  "search_keyword": "종아리 스트레칭 보드",
+  "en_keyword": "",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "자취필수템 키워드 영상에서 자취생 마사지 스트레칭템으로 언급됨",
+  "category": "50000007",
+  "last_found": "2026-12-17",
+  "first_seen": "2026-12-17"
  },
  "crepe_maker": {
   "name": "전기 크레페 메이커",
@@ -293,50 +361,6 @@
    }
   }
  },
- "electric_crepe_maker": {
-  "name": "전기 크레페 메이커",
-  "search_keyword": "전기 크레페 메이커",
-  "en_keyword": "electric crepe maker",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 키워드로 다수의 쇼츠 채널에서 노출",
-  "category": "50000003",
-  "last_found": "2026-12-15",
-  "first_seen": "2026-12-15",
-  "overseas_cache": {
-   "date": "2026-12-15",
-   "kw": "전기 크레페 메이커|electric crepe maker",
-   "value": {
-    "ko": {
-     "query": "전기 크레페 메이커",
-     "region": "KR",
-     "count": 18,
-     "views": 29232,
-     "earliest": "2026-07-30",
-     "titles": [
-      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
-      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
-      "뒤집지도 않았는데 크레페가 완벽하게?"
-     ]
-    },
-    "en": {
-     "query": "electric crepe maker",
-     "region": "US",
-     "count": 25,
-     "views": 42295042,
-     "earliest": "2026-06-20",
-     "titles": [
-      "$10 Crepe Machine",
-      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
-      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
-     ]
-    },
-    "lead_days": 40,
-    "verdict": "overseas_first"
-   }
-  }
- },
  "multipurpose_vegetable_slicer": {
   "name": "다기능 야채채칼",
   "search_keyword": "다기능 야채 채칼 슬라이서",
@@ -549,94 +573,6 @@
      ]
     },
     "lead_days": 55,
-    "verdict": "overseas_first"
-   }
-  }
- },
- "suv_bowl_cutting_board": {
-  "name": "접시형 도마",
-  "search_keyword": "접시로 변신하는 도마",
-  "en_keyword": "folding cutting board dish",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "‘살림꿀템’ 관련 쇼츠 영상 28개 / 채널 13개에서 도마의 변형 형태로 언급됨",
-  "category": "50000008",
-  "last_found": "2026-12-13",
-  "first_seen": "2026-12-13",
-  "overseas_cache": {
-   "date": "2026-12-13",
-   "kw": "접시로 변신하는 도마|folding cutting board dish",
-   "value": {
-    "ko": {
-     "query": "접시로 변신하는 도마",
-     "region": "KR",
-     "count": 8,
-     "views": 11361,
-     "earliest": "2026-06-22",
-     "titles": [
-      "요즘 도마는 접시로도 변신한다고? #살림꿀템 #주방용품 #쿠팡추천템",
-      "설거지 줄여주는 도마가 있다는데? 접시로 변신하는 실리콘도마 추천",
-      "도마가 접시가 되는 마술? 주방 설거지 싹 줄여드림!"
-     ]
-    },
-    "en": {
-     "query": "folding cutting board dish",
-     "region": "US",
-     "count": 14,
-     "views": 25999,
-     "earliest": "2026-07-14",
-     "titles": [
-      "ஒரே Board-ல 4 வேலை! இதுதான் Kitchen-க்கு தேவையான Gadget 🔥 | Smart Washing Bowl #shorts",
-      "계속 쓰게 되는 다이소 주방템 3가지",
-      "Hanging, Foldable, and Expandable Dish Drying Basket"
-     ]
-    },
-    "lead_days": -22,
-    "verdict": "korea_first"
-   }
-  }
- },
- "suv_cleaning_ball": {
-  "name": "세척볼",
-  "search_keyword": "신박한 세척볼",
-  "en_keyword": "washing ball kitchen",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "‘정체’ 관련 쇼츠 영상 4개 / 채널 4개에서 한국 주부들이 탐내는 아이템으로 등장",
-  "category": "50000008",
-  "last_found": "2026-12-13",
-  "first_seen": "2026-12-13",
-  "overseas_cache": {
-   "date": "2026-12-13",
-   "kw": "신박한 세척볼|washing ball kitchen",
-   "value": {
-    "ko": {
-     "query": "신박한 세척볼",
-     "region": "KR",
-     "count": 16,
-     "views": 17224,
-     "earliest": "2026-07-23",
-     "titles": [
-      "주방 살림 필수템! 쌀 씻기 편해지는 원터치 쌀세척볼",
-      "쌀 씻을 때 물 빼기 3초면 끝나는 신박한 꿀템! #살림꿀템 #주방꿀템 #쿠팡추천템",
-      "물만 틀었는데 과일이 돈다?🍓 #신기한아이템 #주방용품 #살림템추천 #과일씻기 #회전세척볼"
-     ]
-    },
-    "en": {
-     "query": "washing ball kitchen",
-     "region": "US",
-     "count": 25,
-     "views": 7332915,
-     "earliest": "2026-06-24",
-     "titles": [
-      "3 in 1 soap dispenser #kitchen #explore #reelitfeelit #home #howto #viral",
-      "Kahin aap log bhi dishwasher lekar galati toh nahi kar rahe hai ? 🤔 #boschdishwasher #dishwasher",
-      "Kitchen Surface and Chimney Cleaner  Spray #kitchen #cleaning #musthave #homeessentials #shorts"
-     ]
-    },
-    "lead_days": 29,
     "verdict": "overseas_first"
    }
   }

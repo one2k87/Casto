@@ -1,5 +1,5 @@
 {
- "next": 231,
+ "next": 234,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2127,6 +2127,32 @@
    "done": false,
    "search": "물기 거치대",
    "url": "https://www.coupang.com/np/search?q=%EB%AC%BC%EA%B8%B0+%EA%B1%B0%EC%B9%98%EB%8C%80"
+  },
+  "231": {
+   "name": "수저통",
+   "slug": "",
+   "key": "수저통",
+   "done": false,
+   "search": "수저통",
+   "url": "https://www.coupang.com/np/search?q=%EC%88%98%EC%A0%80%ED%86%B5",
+   "hold": true,
+   "note": "221번과 같은 물건으로 보임 — 221번으로 캡처"
+  },
+  "232": {
+   "name": "다용도 밥주걱",
+   "slug": "",
+   "key": "다용도밥주걱",
+   "done": false,
+   "search": "다용도 밥주걱",
+   "url": "https://www.coupang.com/np/search?q=%EB%8B%A4%EC%9A%A9%EB%8F%84+%EB%B0%A5%EC%A3%BC%EA%B1%B1"
+  },
+  "233": {
+   "name": "종아리보드",
+   "slug": "",
+   "key": "종아리보드",
+   "done": false,
+   "search": "종아리보드",
+   "url": "https://www.coupang.com/np/search?q=%EC%A2%85%EC%95%84%EB%A6%AC%EB%B3%B4%EB%93%9C"
   }
  }
 }
