@@ -2,13 +2,13 @@
  "sujeotong": {
   "name": "수저통",
   "search_keyword": "자동 수저통",
-  "en_keyword": "",
+  "en_keyword": "pop up chopstick holder",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "영상 4개, 채널 4개에서 반복 등장하며 수저가 쏙 올라오는 기능으로 언급됨",
+  "evidence": "제목 반복 등장 4개 채널 확인",
   "category": "50000008",
-  "last_found": "2026-12-17",
+  "last_found": "2026-12-18",
   "first_seen": "2026-12-14",
   "overseas_cache": {
    "date": "2026-12-16",
@@ -36,6 +36,180 @@
     },
     "lead_days": null,
     "verdict": "korea_only"
+   }
+  }
+ },
+ "crepe_maker": {
+  "name": "크레페 메이커",
+  "search_keyword": "전기 크레페 메이커",
+  "en_keyword": "electric crepe maker",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 및 살림꿀템 관련 다수 영상 확인",
+  "category": "50000003",
+  "last_found": "2026-12-18",
+  "first_seen": "2026-12-16",
+  "overseas_cache": {
+   "date": "2026-12-16",
+   "kw": "전기 크레페 메이커|electric crepe maker",
+   "value": {
+    "ko": {
+     "query": "전기 크레페 메이커",
+     "region": "KR",
+     "count": 18,
+     "views": 33206,
+     "earliest": "2026-07-30",
+     "titles": [
+      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
+      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
+      "뒤집지도 않았는데 크레페가 완벽하게?"
+     ]
+    },
+    "en": {
+     "query": "electric crepe maker",
+     "region": "US",
+     "count": 25,
+     "views": 42335750,
+     "earliest": "2026-06-20",
+     "titles": [
+      "$10 Crepe Machine",
+      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
+      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
+     ]
+    },
+    "lead_days": 40,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "rice_paddle": {
+  "name": "다용도 밥주걱",
+  "search_keyword": "다용도 밥주걱 쌀세척",
+  "en_keyword": "multifunctional rice paddle",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "생활꿀템 및 주방용품 관련 다수 채널 확인",
+  "category": "50000008",
+  "last_found": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "overseas_cache": {
+   "date": "2026-12-18",
+   "kw": "다용도 밥주걱 쌀세척|multifunctional rice paddle",
+   "value": {
+    "ko": {
+     "query": "다용도 밥주걱 쌀세척",
+     "region": "KR",
+     "count": 1,
+     "views": 1194,
+     "earliest": "2026-12-09",
+     "titles": [
+      "#밥주걱 #다용도밥주걱 #쌀세척 #쌀씻기 #주방용품 #주방꿀템 #살림꿀템 #생활꿀템 #살림노하우 #아이디어상품 #신박한제품 #주방필수템 #살림추천 #쿠팡추천 #쇼핑쇼츠 #살림용품"
+     ]
+    },
+    "en": {
+     "query": "multifunctional rice paddle",
+     "region": "US",
+     "count": 6,
+     "views": 3662,
+     "earliest": "2026-07-18",
+     "titles": [
+      "product Link in description#viral #shorts #youtube#kitchen #kitchengadgets #amazongadgets #clikvualt",
+      "쌀을 씻는 주걱이 나왔다구요?",
+      "Genius Rice Scoop with Bug Repellent Handle #kitchenhacks #cooking"
+     ]
+    },
+    "lead_days": 144,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "polygon_measuring_spoon": {
+  "name": "폴리곤 계량 스푼",
+  "search_keyword": "폴리곤 계량스푼",
+  "en_keyword": "polygon measuring spoon",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "아이디어상품 6개 채널 확인",
+  "category": "50000008",
+  "last_found": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "overseas_cache": {
+   "date": "2026-12-18",
+   "kw": "폴리곤 계량스푼|polygon measuring spoon",
+   "value": {
+    "ko": {
+     "query": "폴리곤 계량스푼",
+     "region": "KR",
+     "count": 14,
+     "views": 450541,
+     "earliest": "2026-06-20",
+     "titles": [
+      "디자인 연구소 천재 개발자가 만든 제품",
+      "투자자들도 놀란 접이식 계량스푼",
+      "샤크탱크에 나온 접는 스푼, 진짜 편한 건 펼칠 때 #폴리곤스푼 #계량스푼 #샤크탱크 #주방꿀템"
+     ]
+    },
+    "en": {
+     "query": "polygon measuring spoon",
+     "region": "US",
+     "count": 25,
+     "views": 102754094,
+     "earliest": "2026-10-15",
+     "titles": [
+      "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
+      "Rate this invention from 1 to 10!",
+      "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US"
+     ]
+    },
+    "lead_days": -117,
+    "verdict": "korea_first"
+   }
+  }
+ },
+ "bottle_opener": {
+  "name": "병뚜껑 오프너",
+  "search_keyword": "신박한 병뚜껑 오프너",
+  "en_keyword": "novelty bottle opener",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "쇼츠 영상 4개 채널 확인",
+  "category": "50000008",
+  "last_found": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "overseas_cache": {
+   "date": "2026-12-18",
+   "kw": "신박한 병뚜껑 오프너|novelty bottle opener",
+   "value": {
+    "ko": {
+     "query": "신박한 병뚜껑 오프너",
+     "region": "KR",
+     "count": 25,
+     "views": 7574317,
+     "earliest": "2026-07-09",
+     "titles": [
+      "맥주 마실 때 인싸되는 법! 병뚜껑 발사기 캡블래스트",
+      "병따개가 이렇게까지 커야 하는 이유? #신기한도구 #생활지혜 #tools #gadget",
+      "아직도 숟가락으로 땀? 역대급 치트키 발견ㄷㄷ"
+     ]
+    },
+    "en": {
+     "query": "novelty bottle opener",
+     "region": "US",
+     "count": 25,
+     "views": 429239434,
+     "earliest": "2026-06-22",
+     "titles": [
+      "No one can resist a golf-themed bottle opener fridge magnet that launches bottle caps! #BottleOpener",
+      "Golf Bottle Opener ⛳ Funny Beer Cap Launcher | Creative Desk Toy & Home Bar Gift",
+      "Women Golf Bottle Opener ⛳ Funny Desk Toy & Beer Cap Launcher | Perfect Gift Idea"
+     ]
+    },
+    "lead_days": 17,
+    "verdict": "simultaneous"
    }
   }
  },
@@ -106,50 +280,6 @@
   "category": "50000007",
   "last_found": "2026-12-17",
   "first_seen": "2026-12-17"
- },
- "crepe_maker": {
-  "name": "전기 크레페 메이커",
-  "search_keyword": "전기 크레페 메이커",
-  "en_keyword": "electric crepe maker",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 키워드 영상 29개, 채널 19개에서 반복 등장",
-  "category": "50000003",
-  "last_found": "2026-12-16",
-  "first_seen": "2026-12-16",
-  "overseas_cache": {
-   "date": "2026-12-16",
-   "kw": "전기 크레페 메이커|electric crepe maker",
-   "value": {
-    "ko": {
-     "query": "전기 크레페 메이커",
-     "region": "KR",
-     "count": 18,
-     "views": 33206,
-     "earliest": "2026-07-30",
-     "titles": [
-      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
-      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
-      "뒤집지도 않았는데 크레페가 완벽하게?"
-     ]
-    },
-    "en": {
-     "query": "electric crepe maker",
-     "region": "US",
-     "count": 25,
-     "views": 42335750,
-     "earliest": "2026-06-20",
-     "titles": [
-      "$10 Crepe Machine",
-      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
-      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
-     ]
-    },
-    "lead_days": 40,
-    "verdict": "overseas_first"
-   }
-  }
  },
  "water_bottle": {
   "name": "다이소 물통",
@@ -508,73 +638,5 @@
   "category": "50000008",
   "last_found": "2026-12-14",
   "first_seen": "2026-12-14"
- },
- "oil_bottle": {
-  "name": "자동 뚜껑 오일병",
-  "search_keyword": "원터치 오일병",
-  "en_keyword": "",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "신기한 오일병 영상 채널 노출",
-  "category": "50000008",
-  "last_found": "2026-12-14",
-  "first_seen": "2026-12-14"
- },
- "washing_ball": {
-  "name": "세척볼",
-  "search_keyword": "주방 세척볼",
-  "en_keyword": "",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "한국 주부들이 보면 탐낼 신박한 세척볼 영상 노출",
-  "category": "50000008",
-  "last_found": "2026-12-14",
-  "first_seen": "2026-12-14"
- },
- "suv_oil_spray": {
-  "name": "오일스프레이",
-  "search_keyword": "아래로 분사되는 오일스프레이",
-  "en_keyword": "oil sprayer for cooking",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "‘이제’ 관련 쇼츠 영상 5개 / 채널 5개에서 기존 오일스프레이 비교 아이템으로 언급됨",
-  "category": "50000008",
-  "last_found": "2026-12-13",
-  "first_seen": "2026-12-13",
-  "overseas_cache": {
-   "date": "2026-12-13",
-   "kw": "아래로 분사되는 오일스프레이|oil sprayer for cooking",
-   "value": {
-    "ko": {
-     "query": "아래로 분사되는 오일스프레이",
-     "region": "KR",
-     "count": 25,
-     "views": 46234,
-     "earliest": "2026-08-11",
-     "titles": [
-      "기름 절대 병째로 붓지마세요",
-      "하단 분사형 오일 스프레이",
-      "오일 스프레이 기름이 남았는데 안 나오는 이유ㅣ빨대 없는 스프레이"
-     ]
-    },
-    "en": {
-     "query": "oil sprayer for cooking",
-     "region": "US",
-     "count": 25,
-     "views": 7077060,
-     "earliest": "2026-06-17",
-     "titles": [
-      "2-in-1 Oil Sprayer….#kitchen #reelitfeelit #reelkrofeeelkro #reelkrofeel #explore #viral #home",
-      "2-in-1 Oil Sprayer से तेल डालना हुआ आसान | Kitchen Gadget",
-      "kitchen Finds - Amazon🏠🦢🧿💕#ytshorts #amazonfinds #kitchenfinds #tamilreels #tamilvlog #oilsprayer"
-     ]
-    },
-    "lead_days": 55,
-    "verdict": "overseas_first"
-   }
-  }
  }
 }

@@ -1,5 +1,5 @@
 {
- "next": 234,
+ "next": 237,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2153,6 +2153,34 @@
    "done": false,
    "search": "종아리보드",
    "url": "https://www.coupang.com/np/search?q=%EC%A2%85%EC%95%84%EB%A6%AC%EB%B3%B4%EB%93%9C"
+  },
+  "234": {
+   "name": "크레페 메이커",
+   "slug": "",
+   "key": "크레페메이커",
+   "done": false,
+   "search": "크레페 메이커",
+   "url": "https://www.coupang.com/np/search?q=%ED%81%AC%EB%A0%88%ED%8E%98+%EB%A9%94%EC%9D%B4%EC%BB%A4",
+   "hold": true,
+   "note": "226번과 같은 물건으로 보임 — 226번으로 캡처"
+  },
+  "235": {
+   "name": "폴리곤 계량 스푼",
+   "slug": "",
+   "key": "폴리곤계량스푼",
+   "done": false,
+   "search": "폴리곤 계량 스푼",
+   "url": "https://www.coupang.com/np/search?q=%ED%8F%B4%EB%A6%AC%EA%B3%A4+%EA%B3%84%EB%9F%89+%EC%8A%A4%ED%91%BC",
+   "hold": true,
+   "note": "143번과 같은 물건으로 보임 — 143번으로 캡처"
+  },
+  "236": {
+   "name": "병뚜껑 오프너",
+   "slug": "",
+   "key": "병뚜껑오프너",
+   "done": false,
+   "search": "병뚜껑 오프너",
+   "url": "https://www.coupang.com/np/search?q=%EB%B3%91%EB%9A%9C%EA%BB%91+%EC%98%A4%ED%94%84%EB%84%88"
   }
  }
 }
