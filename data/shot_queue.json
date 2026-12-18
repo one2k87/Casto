@@ -1,5 +1,5 @@
 {
- "next": 237,
+ "next": 239,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2181,6 +2181,22 @@
    "done": false,
    "search": "병뚜껑 오프너",
    "url": "https://www.coupang.com/np/search?q=%EB%B3%91%EB%9A%9C%EA%BB%91+%EC%98%A4%ED%94%84%EB%84%88"
+  },
+  "237": {
+   "name": "비비고 왕교자",
+   "slug": "",
+   "key": "비비고왕교자",
+   "done": false,
+   "search": "비비고 왕교자",
+   "url": "https://www.coupang.com/np/search?q=%EB%B9%84%EB%B9%84%EA%B3%A0+%EC%99%95%EA%B5%90%EC%9E%90"
+  },
+  "238": {
+   "name": "계란 거품 컵",
+   "slug": "",
+   "key": "계란거품컵",
+   "done": false,
+   "search": "계란 거품 컵",
+   "url": "https://www.coupang.com/np/search?q=%EA%B3%84%EB%9E%80+%EA%B1%B0%ED%92%88+%EC%BB%B5"
   }
  }
 }
