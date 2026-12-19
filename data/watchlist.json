@@ -1,4 +1,48 @@
 {
+ "bibigo_king_mandu": {
+  "name": "비비고 왕교자",
+  "search_keyword": "비비고 왕교자 1.4kg",
+  "en_keyword": "bibigo dumplings",
+  "price_band": "저가",
+  "brand": "비비고",
+  "product_id": "coupang:short:jr95Qb4rdY",
+  "evidence": "채널 2개·영상 2개, 합산 조회 1,895",
+  "category": "50000006",
+  "last_found": "2026-12-20",
+  "first_seen": "2026-12-19",
+  "overseas_cache": {
+   "date": "2026-12-19",
+   "kw": "비비고 왕교자 1.4kg|bibigo dumplings",
+   "value": {
+    "ko": {
+     "query": "비비고 왕교자 1.4kg",
+     "region": "KR",
+     "count": 25,
+     "views": 8819,
+     "earliest": "2026-06-28",
+     "titles": [
+      "29만 후기 왕교자 vs 국산 부추 만두, 100g에 딱 98원 차이 #냉동만두 #원산지 #비비고왕교자",
+      "밤 11시엔 이거 하나면 돼요 🥟 #비비고왕교자 #살림템 #꿀템추천 #생활꿀팁",
+      "미국 마트에 '덤플링' 대신 '만두'라고 쓴 회사의 결말 #비비고 #만두"
+     ]
+    },
+    "en": {
+     "query": "bibigo dumplings",
+     "region": "US",
+     "count": 25,
+     "views": 13253170,
+     "earliest": "2026-07-16",
+     "titles": [
+      "울지마 넌 그 시절 최고의 만두야 / 스브스뉴스",
+      "한국인은 몰랐던 만두의 비밀",
+      "중국산 재료 들어간 비비고 왕교자"
+     ]
+    },
+    "lead_days": -18,
+    "verdict": "simultaneous"
+   }
+  }
+ },
  "polygon_measuring_spoon": {
   "name": "폴리곤 계량 스푼",
   "search_keyword": "신박한 폴리곤 계량 스푼",
@@ -83,50 +127,6 @@
     },
     "lead_days": 40,
     "verdict": "overseas_first"
-   }
-  }
- },
- "bibigo_king_mandu": {
-  "name": "비비고 왕교자",
-  "search_keyword": "비비고 왕교자 1.4kg",
-  "en_keyword": "bibigo dumplings",
-  "price_band": "저가",
-  "brand": "비비고",
-  "product_id": "coupang:short:jr95Qb4rdY",
-  "evidence": "채널 2개 · 영상 2개 · 합산 조회 1,893으로 실제 제휴 링크가 건 유일한 상품",
-  "category": "50000006",
-  "last_found": "2026-12-19",
-  "first_seen": "2026-12-19",
-  "overseas_cache": {
-   "date": "2026-12-19",
-   "kw": "비비고 왕교자 1.4kg|bibigo dumplings",
-   "value": {
-    "ko": {
-     "query": "비비고 왕교자 1.4kg",
-     "region": "KR",
-     "count": 25,
-     "views": 8819,
-     "earliest": "2026-06-28",
-     "titles": [
-      "29만 후기 왕교자 vs 국산 부추 만두, 100g에 딱 98원 차이 #냉동만두 #원산지 #비비고왕교자",
-      "밤 11시엔 이거 하나면 돼요 🥟 #비비고왕교자 #살림템 #꿀템추천 #생활꿀팁",
-      "미국 마트에 '덤플링' 대신 '만두'라고 쓴 회사의 결말 #비비고 #만두"
-     ]
-    },
-    "en": {
-     "query": "bibigo dumplings",
-     "region": "US",
-     "count": 25,
-     "views": 13253170,
-     "earliest": "2026-07-16",
-     "titles": [
-      "울지마 넌 그 시절 최고의 만두야 / 스브스뉴스",
-      "한국인은 몰랐던 만두의 비밀",
-      "중국산 재료 들어간 비비고 왕교자"
-     ]
-    },
-    "lead_days": -18,
-    "verdict": "simultaneous"
    }
   }
  },
