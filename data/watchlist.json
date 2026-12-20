@@ -1,4 +1,333 @@
 {
+ "polygon_measuring_spoon": {
+  "name": "폴리곤 계량스푼",
+  "search_keyword": "폴리곤 계량스푼",
+  "en_keyword": "polygon measuring spoon",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "아이디어상품 및 주방꿀템으로 등장",
+  "category": "50000008",
+  "last_found": "2026-12-21",
+  "first_seen": "2026-12-18",
+  "overseas_cache": {
+   "date": "2026-12-21",
+   "kw": "폴리곤 계량스푼|polygon measuring spoon",
+   "value": {
+    "ko": {
+     "query": "폴리곤 계량스푼",
+     "region": "KR",
+     "count": 13,
+     "views": 450522,
+     "earliest": "2026-07-07",
+     "titles": [
+      "디자인 연구소 천재 개발자가 만든 제품",
+      "투자자들도 놀란 접이식 계량스푼",
+      "샤크탱크에 나온 접는 스푼, 진짜 편한 건 펼칠 때 #폴리곤스푼 #계량스푼 #샤크탱크 #주방꿀템"
+     ]
+    },
+    "en": {
+     "query": "polygon measuring spoon",
+     "region": "US",
+     "count": 25,
+     "views": 103083698,
+     "earliest": "2026-10-15",
+     "titles": [
+      "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
+      "Rate this invention from 1 to 10!",
+      "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US"
+     ]
+    },
+    "lead_days": -100,
+    "verdict": "korea_first"
+   }
+  }
+ },
+ "electric_crepe_maker": {
+  "name": "전기 크레페 메이커",
+  "search_keyword": "전기 크레페 메이커",
+  "en_keyword": "electric crepe maker",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 관련 여러 채널에서 반복 언급",
+  "category": "50000003",
+  "last_found": "2026-12-21",
+  "first_seen": "2026-12-15",
+  "overseas_cache": {
+   "date": "2026-12-15",
+   "kw": "전기 크레페 메이커|electric crepe maker",
+   "value": {
+    "ko": {
+     "query": "전기 크레페 메이커",
+     "region": "KR",
+     "count": 18,
+     "views": 29232,
+     "earliest": "2026-07-30",
+     "titles": [
+      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
+      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
+      "뒤집지도 않았는데 크레페가 완벽하게?"
+     ]
+    },
+    "en": {
+     "query": "electric crepe maker",
+     "region": "US",
+     "count": 25,
+     "views": 42295042,
+     "earliest": "2026-06-20",
+     "titles": [
+      "$10 Crepe Machine",
+      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
+      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
+     ]
+    },
+    "lead_days": 40,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "multi_rice_scoop": {
+  "name": "다용도 밥주걱",
+  "search_keyword": "쌀세척 다용도 밥주걱",
+  "en_keyword": "",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "130",
+  "evidence": "생활꿀템 및 주방용품 관련 다수 채널 언급",
+  "category": "50000008",
+  "last_found": "2026-12-21",
+  "first_seen": "2026-12-19",
+  "overseas_cache": {
+   "date": "2026-12-19",
+   "kw": "다용도 밥주걱 쌀세척|multi purpose rice paddle",
+   "value": {
+    "ko": {
+     "query": "다용도 밥주걱 쌀세척",
+     "region": "KR",
+     "count": 1,
+     "views": 1196,
+     "earliest": "2026-12-09",
+     "titles": [
+      "#밥주걱 #다용도밥주걱 #쌀세척 #쌀씻기 #주방용품 #주방꿀템 #살림꿀템 #생활꿀템 #살림노하우 #아이디어상품 #신박한제품 #주방필수템 #살림추천 #쿠팡추천 #쇼핑쇼츠 #살림용품"
+     ]
+    },
+    "en": {
+     "query": "multi purpose rice paddle",
+     "region": "US",
+     "count": 21,
+     "views": 4995482,
+     "earliest": "2026-06-24",
+     "titles": [
+      "KENAPA SENDOK NASI.. #shorts",
+      "Product Link in Bio ( # 3469 ) ✅ Scoop & Stir Multipurpose Rice Paddle",
+      "Product Link in Bio ( # 3444 ) 🔔Easy Handle Self-Standing Non-Stick Rice Paddle"
+     ]
+    },
+    "lead_days": 168,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "sujeo_tong": {
+  "name": "올라오는 수저통",
+  "search_keyword": "올라오는 수저통",
+  "en_keyword": "",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 및 살림꿀템 키워드 영상 다수 등장",
+  "category": "50000008",
+  "last_found": "2026-12-21",
+  "first_seen": "2026-12-21"
+ },
+ "sink_dish_washer": {
+  "name": "싱크대 식기세척기",
+  "search_keyword": "싱크대 빌트인 식기세척기",
+  "en_keyword": "sink dishwasher",
+  "price_band": "고가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "싱크대 및 식기세척기 키워드 영상 4개 채널 동시 등장",
+  "category": "50000003",
+  "last_found": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "overseas_cache": {
+   "date": "2026-12-21",
+   "kw": "싱크대 빌트인 식기세척기|sink dishwasher",
+   "value": {
+    "ko": {
+     "query": "싱크대 빌트인 식기세척기",
+     "region": "KR",
+     "count": 25,
+     "views": 5029606,
+     "earliest": "2026-06-27",
+     "titles": [
+      "식세기 뚜껑이 위로 열리는건 첨 봤어요. 🫢 #식기세척기 #식세기",
+      "✨요즘 식기세척기는 이란거 쓴대요 #매립형식기세척기 #식기세척기추천 #위로여는식세기 #주방꿀템",
+      "싱크대 혁신 식기세척기"
+     ]
+    },
+    "en": {
+     "query": "sink dishwasher",
+     "region": "US",
+     "count": 25,
+     "views": 86487246,
+     "earliest": "2026-06-24",
+     "titles": [
+      "He poured ashes down the sink... #shorts #shortsfeed #youtubeshorts #cringe #lifehack #comedy #funny",
+      "Over Sink Dish Rack…#kitchen #reelkarofeelkaro #reelkrofeel #viral #explore #reelitfeelit #home",
+      "Stainless steel Dish Drying rack #kitchen #reelitfeelit #viral #explorepage #useful #amazing"
+     ]
+    },
+    "lead_days": 3,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "garlic_chopper": {
+  "name": "마늘 다지기",
+  "search_keyword": "마늘 햄 당근 다지기",
+  "en_keyword": "garlic chopper",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "130",
+  "evidence": "마늘 및 주방꿀템 키워드 4개 채널 등장",
+  "category": "50000008",
+  "last_found": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "overseas_cache": {
+   "date": "2026-12-21",
+   "kw": "마늘 햄 당근 다지기|garlic chopper",
+   "value": {
+    "ko": {
+     "query": "마늘 햄 당근 다지기",
+     "region": "KR",
+     "count": 2,
+     "views": 4989,
+     "earliest": "2026-09-05",
+     "titles": [
+      "마늘다지기 초간단방법!",
+      "[제품번호 130] 마늘부터 햄과 당근까지! 요리 준비가 편해지는 꿀템 #주방용품 #생활꿀템 #shorts"
+     ]
+    },
+    "en": {
+     "query": "garlic chopper",
+     "region": "US",
+     "count": 25,
+     "views": 70148062,
+     "earliest": "2026-07-11",
+     "titles": [
+      "One Press, Perfect Slices! 😱 How This Onion Cutter Works",
+      "More $1 Kitchen Gadgets",
+      "Professional Vegetable Chopper | Slice & Chop Like a Pro! 🥕 #Shorts"
+     ]
+    },
+    "lead_days": 56,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "egg_boiler": {
+  "name": "펭귄 계란 삶기",
+  "search_keyword": "펭귄 계란 삶기 찜기",
+  "en_keyword": "egg boiler",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "계란 키워드 영상 6개 채널 등장",
+  "category": "50000008",
+  "last_found": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "overseas_cache": {
+   "date": "2026-12-21",
+   "kw": "펭귄 계란 삶기 찜기|egg boiler",
+   "value": {
+    "ko": {
+     "query": "펭귄 계란 삶기 찜기",
+     "region": "KR",
+     "count": 19,
+     "views": 18967,
+     "earliest": "2026-07-06",
+     "titles": [
+      "펭귄에게 온천을 선물했습니다.  #계란삶기 #주방꿀템 #생활꿀템 #계란찜기 #살림템 #shorts",
+      "세상에서 제일 귀여운 계란 삶기 도구 🐧 #잇템 #주방",
+      "황금반숙 펭귄 계란 찜기! 찜기는 뜨겁고  하나씩 꺼내기도 불편하고 얼른 적당히 식혀줘야 하는데 요건 삶아지면 바로 들어서얼음에  풍덩! #펭귄계란찜기#폥귄달걀삶는도구 #달갈삶기"
+     ]
+    },
+    "en": {
+     "query": "egg boiler",
+     "region": "US",
+     "count": 25,
+     "views": 23215971,
+     "earliest": "2026-06-26",
+     "titles": [
+      "रोज़ अंडा खाने वालों के लिए 🥚🔥",
+      "I Bought an Automatic Egg Boiler for My Son! 🥚😱 #is2motivation #shorts",
+      "ദിവസവും മുട്ട കഴിക്കുന്നവർക്ക് 🥚🔥"
+     ]
+    },
+    "lead_days": 10,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "egg_filter_cup": {
+  "name": "거품 걸러주는 컵",
+  "search_keyword": "계란 거품 분리 컵",
+  "en_keyword": "",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "145",
+  "evidence": "계란 키워드 및 제품번호 145로 등장",
+  "category": "50000008",
+  "last_found": "2026-12-21",
+  "first_seen": "2026-12-21"
+ },
+ "spoon_scale": {
+  "name": "스푼 전자저울",
+  "search_keyword": "스푼형 전자저울",
+  "en_keyword": "spoon scale",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "하나라는 키워드 및 주방 꿀템으로 등장",
+  "category": "50000008",
+  "last_found": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "overseas_cache": {
+   "date": "2026-12-21",
+   "kw": "스푼형 전자저울|spoon scale",
+   "value": {
+    "ko": {
+     "query": "스푼형 전자저울",
+     "region": "KR",
+     "count": 5,
+     "views": 3662,
+     "earliest": "2026-08-05",
+     "titles": [
+      "전 세계 주부들 환장하게 만든 미친 발명품",
+      "요리용 전자저울이 싹 사라진 이유 ㄷㄷ",
+      "디지털스푼저울 사료계량스푼 스푼형전자저울 계량스푼 다용도저울스푼 다이어트용 요리용 계량저울 주걱"
+     ]
+    },
+    "en": {
+     "query": "spoon scale",
+     "region": "US",
+     "count": 25,
+     "views": 7981289,
+     "earliest": "2026-07-08",
+     "titles": [
+      "Unboxing Diecast Spoon Sports Honda Civic Type R EK9 with Worldwide Limited 699 units #diecast",
+      "Digital Spoon Scale for Accurate Cooking & Baking #kitchengadgets #kitchenessentials #kitchentools",
+      "Digital Spoon Scale in Pakistan | Electronic Measuring Spoon for Baking & Cooking | Rs.1,199"
+     ]
+    },
+    "lead_days": 28,
+    "verdict": "overseas_first"
+   }
+  }
+ },
  "bibigo_king_mandu": {
   "name": "비비고 왕교자",
   "search_keyword": "비비고 왕교자 1.4kg",
@@ -43,93 +372,6 @@
    }
   }
  },
- "polygon_measuring_spoon": {
-  "name": "폴리곤 계량 스푼",
-  "search_keyword": "신박한 폴리곤 계량 스푼",
-  "en_keyword": "polygon measuring spoon",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "해외에서 3만 명이나 기다린 아이디어상품 및 주방꿀템 키워드로 노출",
-  "category": "50000008",
-  "last_found": "2026-12-19",
-  "first_seen": "2026-12-18",
-  "overseas_cache": {
-   "date": "2026-12-19",
-   "kw": "신박한 폴리곤 계량 스푼|polygon measuring spoon",
-   "value": {
-    "ko": {
-     "query": "신박한 폴리곤 계량 스푼",
-     "region": "KR",
-     "count": 2,
-     "views": 2977,
-     "earliest": "2026-11-10",
-     "titles": [
-      "해외에서 3만 명이나 기다린 신박한 폴리곤 계량 스! #주방꿀템 #살림꿀템 #아이디어상품",
-      "🤣 아니 계량스푼 하나가 이렇게 똑똑해도 되는 겁니까?"
-     ]
-    },
-    "en": {
-     "query": "polygon measuring spoon",
-     "region": "US",
-     "count": 25,
-     "views": 102716796,
-     "earliest": "2026-10-15",
-     "titles": [
-      "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
-      "Rate this invention from 1 to 10!",
-      "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US"
-     ]
-    },
-    "lead_days": 26,
-    "verdict": "overseas_first"
-   }
-  }
- },
- "electric_crepe_maker": {
-  "name": "전기 크레페 메이커",
-  "search_keyword": "전기 크레페 메이커",
-  "en_keyword": "electric crepe maker",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 신박한아이템 키워드 반복 등장 영상들에 다수 노출",
-  "category": "50000003",
-  "last_found": "2026-12-19",
-  "first_seen": "2026-12-15",
-  "overseas_cache": {
-   "date": "2026-12-15",
-   "kw": "전기 크레페 메이커|electric crepe maker",
-   "value": {
-    "ko": {
-     "query": "전기 크레페 메이커",
-     "region": "KR",
-     "count": 18,
-     "views": 29232,
-     "earliest": "2026-07-30",
-     "titles": [
-      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
-      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
-      "뒤집지도 않았는데 크레페가 완벽하게?"
-     ]
-    },
-    "en": {
-     "query": "electric crepe maker",
-     "region": "US",
-     "count": 25,
-     "views": 42295042,
-     "earliest": "2026-06-20",
-     "titles": [
-      "$10 Crepe Machine",
-      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
-      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
-     ]
-    },
-    "lead_days": 40,
-    "verdict": "overseas_first"
-   }
-  }
- },
  "rising_cutlery_holder": {
   "name": "올라오는 수저통",
   "search_keyword": "올라오는 수저통",
@@ -171,48 +413,6 @@
     },
     "lead_days": 4,
     "verdict": "simultaneous"
-   }
-  }
- },
- "multi_rice_scoop": {
-  "name": "다용도 밥주걱",
-  "search_keyword": "다용도 밥주걱 쌀세척",
-  "en_keyword": "multi purpose rice paddle",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "생활꿀템 및 주방용품 키워드와 함께 쌀씻기 밥주걱 연관 영상 다수 노출",
-  "category": "50000008",
-  "last_found": "2026-12-19",
-  "first_seen": "2026-12-19",
-  "overseas_cache": {
-   "date": "2026-12-19",
-   "kw": "다용도 밥주걱 쌀세척|multi purpose rice paddle",
-   "value": {
-    "ko": {
-     "query": "다용도 밥주걱 쌀세척",
-     "region": "KR",
-     "count": 1,
-     "views": 1196,
-     "earliest": "2026-12-09",
-     "titles": [
-      "#밥주걱 #다용도밥주걱 #쌀세척 #쌀씻기 #주방용품 #주방꿀템 #살림꿀템 #생활꿀템 #살림노하우 #아이디어상품 #신박한제품 #주방필수템 #살림추천 #쿠팡추천 #쇼핑쇼츠 #살림용품"
-     ]
-    },
-    "en": {
-     "query": "multi purpose rice paddle",
-     "region": "US",
-     "count": 21,
-     "views": 4995482,
-     "earliest": "2026-06-24",
-     "titles": [
-      "KENAPA SENDOK NASI.. #shorts",
-      "Product Link in Bio ( # 3469 ) ✅ Scoop & Stir Multipurpose Rice Paddle",
-      "Product Link in Bio ( # 3444 ) 🔔Easy Handle Self-Standing Non-Stick Rice Paddle"
-     ]
-    },
-    "lead_days": 168,
-    "verdict": "overseas_first"
    }
   }
  },
@@ -533,227 +733,5 @@
     "verdict": "simultaneous"
    }
   }
- },
- "vegetable_chopper": {
-  "name": "다기능 야채채칼",
-  "search_keyword": "다기능 야채채칼",
-  "en_keyword": "vegetable cutter",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "신기한 키워드 영상 4개, 채널 4개에서 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-12-16",
-  "first_seen": "2026-12-16",
-  "overseas_cache": {
-   "date": "2026-12-16",
-   "kw": "다기능 야채채칼|vegetable cutter",
-   "value": {
-    "ko": {
-     "query": "다기능 야채채칼",
-     "region": "KR",
-     "count": 25,
-     "views": 9083498,
-     "earliest": "2026-07-07",
-     "titles": [
-      "채칼 무서운 분들 다이소 이거 사세요",
-      "전동채칼,제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#전동채칼 #다기능채칼 #야채다지기 #전동다지기 #주방용품추천 #주방꿀템 #살림꿀템 #요리꿀템",
-      "한번 알아두면 평생 써먹는 다기능 채칼 활용법"
-     ]
-    },
-    "en": {
-     "query": "vegetable cutter",
-     "region": "US",
-     "count": 25,
-     "views": 202309779,
-     "earliest": "2026-06-21",
-     "titles": [
-      "Viral Vegetable Slicer Test 🥕",
-      "“This Vegetable Chopper Cuts Everything in Seconds 😳🔥”",
-      "Wooden Handle Stainless Steel Peeler | 2-in-1 Shredder & Slicer! 🥕🔪 #shorts"
-     ]
-    },
-    "lead_days": 16,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "dish_rack": {
-  "name": "물기 거치대",
-  "search_keyword": "물기 쏙 빼주는 거치대",
-  "en_keyword": "dish drying rack",
-  "price_band": "저가",
-  "brand": "다이소",
-  "product_id": "",
-  "evidence": "3가지 키워드 영상 10개, 채널 8개에서 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-12-16",
-  "first_seen": "2026-12-16",
-  "overseas_cache": {
-   "date": "2026-12-16",
-   "kw": "물기 쏙 빼주는 거치대|dish drying rack",
-   "value": {
-    "ko": {
-     "query": "물기 쏙 빼주는 거치대",
-     "region": "KR",
-     "count": 1,
-     "views": 1924,
-     "earliest": "2026-12-09",
-     "titles": [
-      "🔥 다이소 물기 쏙 빼주는 거치대 추천템 3가지!"
-     ]
-    },
-    "en": {
-     "query": "dish drying rack",
-     "region": "US",
-     "count": 25,
-     "views": 100684698,
-     "earliest": "2026-06-25",
-     "titles": [
-      "Over Sink Dish Rack…#kitchen #reelkarofeelkaro #reelkrofeel #viral #explore #reelitfeelit #home",
-      "Over Sink Dish Rack…#kitchen #reelitfeelit #reelkrofeelkro #reelkrofeel #explore #viral #home",
-      "Stainless steel Dish Drying rack #kitchen #reelitfeelit #viral #explorepage #useful #amazing"
-     ]
-    },
-    "lead_days": 167,
-    "verdict": "overseas_first"
-   }
-  }
- },
- "rising_chopsticks_holder": {
-  "name": "올라오는 수저통",
-  "search_keyword": "자동 승강 수저통",
-  "en_keyword": "pop up chopstick holder",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 관련 영상 다수 등장, 채널 21개 이상에서 언급",
-  "category": "50000008",
-  "last_found": "2026-12-15",
-  "first_seen": "2026-12-15",
-  "overseas_cache": {
-   "date": "2026-12-15",
-   "kw": "자동 승강 수저통|pop up chopstick holder",
-   "value": {
-    "ko": {
-     "query": "자동 승강 수저통",
-     "region": "KR",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "en": {
-     "query": "pop up chopstick holder",
-     "region": "US",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "lead_days": null,
-    "verdict": "korea_only"
-   }
-  }
- },
- "multipurpose_vegetable_slicer": {
-  "name": "다기능 야채채칼",
-  "search_keyword": "다기능 야채 채칼 슬라이서",
-  "en_keyword": "multifunctional vegetable cutter",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "신기한 주방템 및 쿠팡추천템 관련 영상에서 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-12-15",
-  "first_seen": "2026-12-15",
-  "overseas_cache": {
-   "date": "2026-12-15",
-   "kw": "다기능 야채 채칼 슬라이서|multifunctional vegetable cutter",
-   "value": {
-    "ko": {
-     "query": "다기능 야채 채칼 슬라이서",
-     "region": "KR",
-     "count": 25,
-     "views": 8348632,
-     "earliest": "2026-07-11",
-     "titles": [
-      "채칼 무서운 분들 다이소 이거 사세요",
-      "한번 알아두면 평생 써먹는 다기능 채칼 활용법",
-      "[광고] 채칼 야채 슬라이서 안전 손잡이 두께조절 채썰기 강판"
-     ]
-    },
-    "en": {
-     "query": "multifunctional vegetable cutter",
-     "region": "US",
-     "count": 25,
-     "views": 133734399,
-     "earliest": "2026-07-08",
-     "titles": [
-      "Viral Vegetable Slicer Test 🥕",
-      "Wooden Handle Stainless Steel Peeler | 2-in-1 Shredder & Slicer! 🥕🔪 #shorts",
-      "Ninja Kitchen Vegetable Slicer and Dicer"
-     ]
-    },
-    "lead_days": 3,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "folding_cutting_board": {
-  "name": "접시로 변신하는 도마",
-  "search_keyword": "접이식 도마 폴딩 도마",
-  "en_keyword": "folding cutting board",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "살림꿀템, 쿠팡추천템 키워드로 다수 채널에서 소개됨",
-  "category": "50000008",
-  "last_found": "2026-12-15",
-  "first_seen": "2026-12-15",
-  "overseas_cache": {
-   "date": "2026-12-15",
-   "kw": "접이식 도마 폴딩 도마|folding cutting board",
-   "value": {
-    "ko": {
-     "query": "접이식 도마 폴딩 도마",
-     "region": "KR",
-     "count": 10,
-     "views": 30605,
-     "earliest": "2026-07-23",
-     "titles": [
-      "영국 천재 디자이너가 개발해 떼돈번 제품",
-      "채소 껍질 버릴 때 봉지 입구 자꾸 접힌다면? 최은경이 도마 옆에 세워두는 접이식 봉지걸이",
-      "도마를 접어서 쓴다고?"
-     ]
-    },
-    "en": {
-     "query": "folding cutting board",
-     "region": "US",
-     "count": 25,
-     "views": 74568083,
-     "earliest": "2026-06-19",
-     "titles": [
-      "Finally bana diya 😍🤣🤌🏻 #shorts",
-      "Never ending Birthday Card 🥳💗#shorts #art #drawing  #youtubeshorts",
-      "Paper Snowflakes ❄️ #diy #christmas #papercraft #short"
-     ]
-    },
-    "lead_days": 34,
-    "verdict": "overseas_first"
-   }
-  }
- },
- "doma": {
-  "name": "접시로 변신하는 도마",
-  "search_keyword": "접시 도마",
-  "en_keyword": "",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "쿠팡추천템·살림꿀템 영상 다수 노출",
-  "category": "50000008",
-  "last_found": "2026-12-14",
-  "first_seen": "2026-12-14"
  }
 }

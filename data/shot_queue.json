@@ -1,5 +1,5 @@
 {
- "next": 239,
+ "next": 242,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2197,6 +2197,34 @@
    "done": false,
    "search": "계란 거품 컵",
    "url": "https://www.coupang.com/np/search?q=%EA%B3%84%EB%9E%80+%EA%B1%B0%ED%92%88+%EC%BB%B5"
+  },
+  "239": {
+   "name": "펭귄 계란 삶기",
+   "slug": "",
+   "key": "펭귄계란삶기",
+   "done": false,
+   "search": "펭귄 계란 삶기",
+   "url": "https://www.coupang.com/np/search?q=%ED%8E%AD%EA%B7%84+%EA%B3%84%EB%9E%80+%EC%82%B6%EA%B8%B0"
+  },
+  "240": {
+   "name": "거품 걸러주는 컵",
+   "slug": "",
+   "key": "거품걸러주는컵",
+   "done": false,
+   "search": "거품 걸러주는 컵",
+   "url": "https://www.coupang.com/np/search?q=%EA%B1%B0%ED%92%88+%EA%B1%B8%EB%9F%AC%EC%A3%BC%EB%8A%94+%EC%BB%B5",
+   "hold": true,
+   "note": "238번과 같은 물건으로 보임 — 238번으로 캡처"
+  },
+  "241": {
+   "name": "스푼 전자저울",
+   "slug": "",
+   "key": "스푼전자저울",
+   "done": false,
+   "search": "스푼 전자저울",
+   "url": "https://www.coupang.com/np/search?q=%EC%8A%A4%ED%91%BC+%EC%A0%84%EC%9E%90%EC%A0%80%EC%9A%B8",
+   "hold": true,
+   "note": "117번과 같은 물건으로 보임 — 117번으로 캡처"
   }
  }
 }
