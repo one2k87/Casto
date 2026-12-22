@@ -1,34 +1,36 @@
 {
  "polygon_measuring_spoon": {
   "name": "폴리곤 계량 스푼",
-  "search_keyword": "다용도 폴리곤 계량 스푼",
+  "search_keyword": "폴리곤 계량 스푼",
   "en_keyword": "polygon measuring spoon",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "아이디어상품 및 주방꿀템 키워드 4개 채널 이상 등장",
+  "evidence": "해외 3만 명 대기 아이디어상품, 주방꿀템 키워드 등장",
   "category": "50000008",
-  "last_found": "2026-12-22",
+  "last_found": "2026-12-23",
   "first_seen": "2026-12-18",
   "overseas_cache": {
-   "date": "2026-12-22",
-   "kw": "다용도 폴리곤 계량 스푼|polygon measuring spoon",
+   "date": "2026-12-23",
+   "kw": "폴리곤 계량 스푼|polygon measuring spoon",
    "value": {
     "ko": {
-     "query": "다용도 폴리곤 계량 스푼",
+     "query": "폴리곤 계량 스푼",
      "region": "KR",
-     "count": 1,
-     "views": 1854,
-     "earliest": "2026-12-16",
+     "count": 19,
+     "views": 3472643,
+     "earliest": "2026-07-07",
      "titles": [
-      "해외에서 3만 명이나 기다린 신박한 폴리곤 계량 스! #주방꿀템 #살림꿀템 #아이디어상품"
+      "Mindy Kaling Calls Polygons Ingenious | Shark Tank US | Shark Tank Global",
+      "디자인 연구소 천재 개발자가 만든 제품",
+      "투자자들도 놀란 접이식 계량스푼"
      ]
     },
     "en": {
      "query": "polygon measuring spoon",
      "region": "US",
      "count": 25,
-     "views": 103164812,
+     "views": 103276387,
      "earliest": "2026-10-15",
      "titles": [
       "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
@@ -36,8 +38,311 @@
       "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US"
      ]
     },
-    "lead_days": 62,
+    "lead_days": -100,
+    "verdict": "korea_first"
+   }
+  }
+ },
+ "sujeotong": {
+  "name": "올라오는 수저통",
+  "search_keyword": "자동 수저통",
+  "en_keyword": "pop up chopstick holder",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템, 살림꿀템, 신박한아이템 키워드 다수 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-23",
+  "first_seen": "2026-12-14",
+  "overseas_cache": {
+   "date": "2026-12-23",
+   "kw": "자동 수저통|pop up chopstick holder",
+   "value": {
+    "ko": {
+     "query": "자동 수저통",
+     "region": "KR",
+     "count": 25,
+     "views": 61574,
+     "earliest": "2026-07-03",
+     "titles": [
+      "다이소가면 꼭 사야하는 주방살림꿀템 3가지",
+      "올라오는 수저통, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#수저통 #올라오는수저통 저보관함 #밀폐수저통 #자동수저통 #주방용품 #주방꿀템",
+      "설거지 후 꽂아두기만 하면 위생 끝판왕, 자동 물빠짐 수저통"
+     ]
+    },
+    "en": {
+     "query": "pop up chopstick holder",
+     "region": "US",
+     "count": 0,
+     "views": 0,
+     "earliest": null,
+     "titles": []
+    },
+    "lead_days": null,
+    "verdict": "korea_only"
+   }
+  }
+ },
+ "crepe_maker": {
+  "name": "전기 크레페 메이커",
+  "search_keyword": "전기 크레페 메이커",
+  "en_keyword": "electric crepe maker",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템, 살림꿀템, 신박한아이템 키워드 다수 반복 등장",
+  "category": "50000003",
+  "last_found": "2026-12-23",
+  "first_seen": "2026-12-16",
+  "overseas_cache": {
+   "date": "2026-12-23",
+   "kw": "전기 크레페 메이커|electric crepe maker",
+   "value": {
+    "ko": {
+     "query": "전기 크레페 메이커",
+     "region": "KR",
+     "count": 25,
+     "views": 42275,
+     "earliest": "2026-07-30",
+     "titles": [
+      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
+      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
+      "뒤집지도 않았는데 크레페가 완벽하게?"
+     ]
+    },
+    "en": {
+     "query": "electric crepe maker",
+     "region": "US",
+     "count": 25,
+     "views": 42506671,
+     "earliest": "2026-07-23",
+     "titles": [
+      "$10 Crepe Machine",
+      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
+      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
+     ]
+    },
+    "lead_days": 7,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "kitty_mood_lamp": {
+  "name": "키티 무드등",
+  "search_keyword": "키티 무드등",
+  "en_keyword": "hello kitty night light",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "생활꿀템, 아이디어상품, 신박한 키워드와 함께 영상 3개, 채널 3개 등장",
+  "category": "50000004",
+  "last_found": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "overseas_cache": {
+   "date": "2026-12-23",
+   "kw": "키티 무드등|hello kitty night light",
+   "value": {
+    "ko": {
+     "query": "키티 무드등",
+     "region": "KR",
+     "count": 25,
+     "views": 4078767,
+     "earliest": "2026-07-04",
+     "titles": [
+      "세븐일레븐 헬로키티 그립톡",
+      "DIY Hello Kitty Night Light 🎀✨",
+      "✨와룡룡이랑 카시트✨#와룡룡 #카시트 #두두 #무드등 #신상 #루루 #피규어 #키티 #산리오 #베이비쓰리 #랜덤깡 #인형뽑기 #양도 #도라 #노미 #인형 #베쓰 #장난감 #지이모"
+     ]
+    },
+    "en": {
+     "query": "hello kitty night light",
+     "region": "US",
+     "count": 25,
+     "views": 4383252,
+     "earliest": "2026-06-26",
+     "titles": [
+      "Dreamy Lullaby🌙Calm Music with Twinkling Stars and Soft Piano",
+      "Night Light#short#hello Kitty#funny",
+      "DIY Hello Kitty Light Switch Cover 🎀 Perler Beads Craft Idea #diy #craft #viral #hellokitty"
+     ]
+    },
+    "lead_days": 8,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "minced_garlic_press": {
+  "name": "마늘 다지기",
+  "search_keyword": "마늘 다지기 수동 프레스",
+  "en_keyword": "garlic press",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "130",
+  "evidence": "마늘 키워드 영상 5개, 채널 5개 등장 및 [제품번호 130] 표기 확인",
+  "category": "50000008",
+  "last_found": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "overseas_cache": {
+   "date": "2026-12-23",
+   "kw": "마늘 다지기 수동 프레스|garlic press",
+   "value": {
+    "ko": {
+     "query": "마늘 다지기 수동 프레스",
+     "region": "KR",
+     "count": 14,
+     "views": 16521,
+     "earliest": "2026-06-30",
+     "titles": [
+      "마늘 다지기 이렇게 편하다고? #또샀템 #마늘다지기 #수동마늘다지기 #주방꿀템 #생활꿀템 #주방용품",
+      "마늘 다질 때 손 냄새 안 배는 법, 수동 마늘 다지기",
+      "소량 다질 때 딱 좋은 미니 마늘 다지기🧄 #마늘다지기 #미니마늘다지기 #수동마늘다지기 #마늘다지기도구 #마늘다지기프레스 #살림하는숙이"
+     ]
+    },
+    "en": {
+     "query": "garlic press",
+     "region": "US",
+     "count": 25,
+     "views": 20837071,
+     "earliest": "2026-07-19",
+     "titles": [
+      "Lots of choco Balls Crushing & Garlic Press Satisfying & relaxing Shorts #shorts #chocolate",
+      "Satisfying Water Beads Crushing With Garlic Press - So Relaxing & Satisfying 🌈💦😍 #shorts",
+      "Kaunsa better hai ? best amazon finds #usefulgadgets #amazonfinds #kitchenfinds #honestreview"
+     ]
+    },
+    "lead_days": -19,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "egg_dispenser": {
+  "name": "계란 자판기 보관함",
+  "search_keyword": "계란 자판기 냉장고 정리함",
+  "en_keyword": "egg dispenser for fridge",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "계란 키워드 영상 6개, 채널 6개 및 쇼핑쇼츠 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "overseas_cache": {
+   "date": "2026-12-23",
+   "kw": "계란 자판기 냉장고 정리함|egg dispenser for fridge",
+   "value": {
+    "ko": {
+     "query": "계란 자판기 냉장고 정리함",
+     "region": "KR",
+     "count": 2,
+     "views": 3531,
+     "earliest": "2026-11-06",
+     "titles": [
+      "계란 한 판 사면 늘 둘 데가 없었는데 | 계란 자판기 보관함",
+      "요즘은 계란도 자판기처럼 꺼낸다고?! #쇼핑쇼츠 #꿀템 #신박한아이템"
+     ]
+    },
+    "en": {
+     "query": "egg dispenser for fridge",
+     "region": "US",
+     "count": 25,
+     "views": 8533948,
+     "earliest": "2026-07-03",
+     "titles": [
+      "Make It Easy Egg holder Egg Holder (Plastic) #shorts #viral",
+      "Egg dispenser #kitchen #reelitfeelit #reelkrofeelkro #reelkrofeel #viral #explore #home",
+      "Kitchen Must-Have #shorts #shortsviral  #kitchen #egg #rolling #tray #saasbahu #relatable"
+     ]
+    },
+    "lead_days": 126,
     "verdict": "overseas_first"
+   }
+  }
+ },
+ "penguin_egg_boiler": {
+  "name": "펭귄 계란 삶기",
+  "search_keyword": "펭귄 에그보일러",
+  "en_keyword": "penguin egg boiler",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "계란 하나 삶겠다고 펭귄 6마리를 동원함 표현으로 등장",
+  "category": "50000008",
+  "last_found": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "overseas_cache": {
+   "date": "2026-12-23",
+   "kw": "펭귄 에그보일러|penguin egg boiler",
+   "value": {
+    "ko": {
+     "query": "펭귄 에그보일러",
+     "region": "KR",
+     "count": 25,
+     "views": 763698,
+     "earliest": "2026-06-27",
+     "titles": [
+      "This Penguin Egg Mold Is Absolutely Genius 🐧🥚 Satisfying Kitchen Gadget",
+      "Cute penguin egg holder for boiling ✨✨ #meeshofinds #eggboiler",
+      "Premium Penguin Egg Poacher | Cute Silicone Egg Boiling Holder 🐧🥚 #shorts"
+     ]
+    },
+    "en": {
+     "query": "penguin egg boiler",
+     "region": "US",
+     "count": 25,
+     "views": 965625,
+     "earliest": "2026-07-17",
+     "titles": [
+      "This Penguin Egg Mold Is Absolutely Genius 🐧🥚 Satisfying Kitchen Gadget",
+      "Cute penguin egg holder for boiling ✨✨ #meeshofinds #eggboiler",
+      "Premium Penguin Egg Poacher | Cute Silicone Egg Boiling Holder 🐧🥚 #shorts"
+     ]
+    },
+    "lead_days": -20,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "spoon_electronic_scale": {
+  "name": "스푼 전자저울",
+  "search_keyword": "디지털 스푼 저울",
+  "en_keyword": "digital spoon scale",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "스푼과 전자저울을 하나로 합친 주방 꿀템으로 등장",
+  "category": "50000003",
+  "last_found": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "overseas_cache": {
+   "date": "2026-12-23",
+   "kw": "디지털 스푼 저울|digital spoon scale",
+   "value": {
+    "ko": {
+     "query": "디지털 스푼 저울",
+     "region": "KR",
+     "count": 25,
+     "views": 1228390,
+     "earliest": "2026-07-02",
+     "titles": [
+      "Digital Spoon Scale for Accurate Cooking & Baking #kitchengadgets #kitchenessentials #kitchentools",
+      "Digital Spoon Scale in Pakistan | Electronic Measuring Spoon for Baking & Cooking | Rs.1,199",
+      "Product Link in Bio ( # 1710 )  @MaviGadgets  ✅ Digital Measuring Food Scale Spoon"
+     ]
+    },
+    "en": {
+     "query": "digital spoon scale",
+     "region": "US",
+     "count": 25,
+     "views": 3498966,
+     "earliest": "2026-07-02",
+     "titles": [
+      "Flipkart Big Billion Days 🔥 2 Kitchen Products Under ₹199 | 9 October Sale #shorts",
+      "Digital Spoon Scale for Accurate Cooking & Baking #kitchengadgets #kitchenessentials #kitchentools",
+      "Digital Spoon Scale in Pakistan | Electronic Measuring Spoon for Baking & Cooking | Rs.1,199"
+     ]
+    },
+    "lead_days": 0,
+    "verdict": "simultaneous"
    }
   }
  },
@@ -82,85 +387,6 @@
     },
     "lead_days": -22,
     "verdict": "korea_first"
-   }
-  }
- },
- "sujeotong": {
-  "name": "올라오는 수저통",
-  "search_keyword": "자동 팝업 수저통",
-  "en_keyword": "pop up chopstick holder",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 키워드에 다수 등장, 채널 16개 이상 언급",
-  "category": "50000008",
-  "last_found": "2026-12-22",
-  "first_seen": "2026-12-14",
-  "overseas_cache": {
-   "date": "2026-12-22",
-   "kw": "자동 팝업 수저통|pop up chopstick holder",
-   "value": {
-    "ko": {
-     "query": "자동 팝업 수저통",
-     "region": "KR",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "en": {
-     "query": "pop up chopstick holder",
-     "region": "US",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "lead_days": null,
-    "verdict": "korea_only"
-   }
-  }
- },
- "crepe_maker": {
-  "name": "전기 크레페 메이커",
-  "search_keyword": "가정용 전기 크레페 메이커",
-  "en_keyword": "electric crepe maker",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 제목에 반복 등장, 채널 16개 언급",
-  "category": "50000003",
-  "last_found": "2026-12-22",
-  "first_seen": "2026-12-16",
-  "overseas_cache": {
-   "date": "2026-12-22",
-   "kw": "가정용 전기 크레페 메이커|electric crepe maker",
-   "value": {
-    "ko": {
-     "query": "가정용 전기 크레페 메이커",
-     "region": "KR",
-     "count": 2,
-     "views": 6636,
-     "earliest": "2026-08-17",
-     "titles": [
-      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
-      "가정용 전기 오믈렛 메이커 #쿠팡추천템 #전기메이커 #꿀템"
-     ]
-    },
-    "en": {
-     "query": "electric crepe maker",
-     "region": "US",
-     "count": 25,
-     "views": 41783282,
-     "earliest": "2026-07-23",
-     "titles": [
-      "$10 Crepe Machine",
-      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
-      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
-     ]
-    },
-    "lead_days": 25,
-    "verdict": "overseas_first"
    }
   }
  },
@@ -572,215 +798,5 @@
   "category": "50000008",
   "last_found": "2026-12-21",
   "first_seen": "2026-12-21"
- },
- "spoon_scale": {
-  "name": "스푼 전자저울",
-  "search_keyword": "스푼형 전자저울",
-  "en_keyword": "spoon scale",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "하나라는 키워드 및 주방 꿀템으로 등장",
-  "category": "50000008",
-  "last_found": "2026-12-21",
-  "first_seen": "2026-12-21",
-  "overseas_cache": {
-   "date": "2026-12-21",
-   "kw": "스푼형 전자저울|spoon scale",
-   "value": {
-    "ko": {
-     "query": "스푼형 전자저울",
-     "region": "KR",
-     "count": 5,
-     "views": 3662,
-     "earliest": "2026-08-05",
-     "titles": [
-      "전 세계 주부들 환장하게 만든 미친 발명품",
-      "요리용 전자저울이 싹 사라진 이유 ㄷㄷ",
-      "디지털스푼저울 사료계량스푼 스푼형전자저울 계량스푼 다용도저울스푼 다이어트용 요리용 계량저울 주걱"
-     ]
-    },
-    "en": {
-     "query": "spoon scale",
-     "region": "US",
-     "count": 25,
-     "views": 7981289,
-     "earliest": "2026-07-08",
-     "titles": [
-      "Unboxing Diecast Spoon Sports Honda Civic Type R EK9 with Worldwide Limited 699 units #diecast",
-      "Digital Spoon Scale for Accurate Cooking & Baking #kitchengadgets #kitchenessentials #kitchentools",
-      "Digital Spoon Scale in Pakistan | Electronic Measuring Spoon for Baking & Cooking | Rs.1,199"
-     ]
-    },
-    "lead_days": 28,
-    "verdict": "overseas_first"
-   }
-  }
- },
- "bibigo_king_mandu": {
-  "name": "비비고 왕교자",
-  "search_keyword": "비비고 왕교자 1.4kg",
-  "en_keyword": "bibigo dumplings",
-  "price_band": "저가",
-  "brand": "비비고",
-  "product_id": "coupang:short:jr95Qb4rdY",
-  "evidence": "채널 2개·영상 2개, 합산 조회 1,895",
-  "category": "50000006",
-  "last_found": "2026-12-20",
-  "first_seen": "2026-12-19",
-  "overseas_cache": {
-   "date": "2026-12-19",
-   "kw": "비비고 왕교자 1.4kg|bibigo dumplings",
-   "value": {
-    "ko": {
-     "query": "비비고 왕교자 1.4kg",
-     "region": "KR",
-     "count": 25,
-     "views": 8819,
-     "earliest": "2026-06-28",
-     "titles": [
-      "29만 후기 왕교자 vs 국산 부추 만두, 100g에 딱 98원 차이 #냉동만두 #원산지 #비비고왕교자",
-      "밤 11시엔 이거 하나면 돼요 🥟 #비비고왕교자 #살림템 #꿀템추천 #생활꿀팁",
-      "미국 마트에 '덤플링' 대신 '만두'라고 쓴 회사의 결말 #비비고 #만두"
-     ]
-    },
-    "en": {
-     "query": "bibigo dumplings",
-     "region": "US",
-     "count": 25,
-     "views": 13253170,
-     "earliest": "2026-07-16",
-     "titles": [
-      "울지마 넌 그 시절 최고의 만두야 / 스브스뉴스",
-      "한국인은 몰랐던 만두의 비밀",
-      "중국산 재료 들어간 비비고 왕교자"
-     ]
-    },
-    "lead_days": -18,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "rising_cutlery_holder": {
-  "name": "올라오는 수저통",
-  "search_keyword": "올라오는 수저통",
-  "en_keyword": "pop up cutlery holder",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "제목에 반복 등장하며 수저통 관련 영상 4개 및 주방꿀템 키워드 다수 노출",
-  "category": "50000008",
-  "last_found": "2026-12-19",
-  "first_seen": "2026-12-19",
-  "overseas_cache": {
-   "date": "2026-12-19",
-   "kw": "올라오는 수저통|pop up cutlery holder",
-   "value": {
-    "ko": {
-     "query": "올라오는 수저통",
-     "region": "KR",
-     "count": 21,
-     "views": 171538,
-     "earliest": "2026-09-05",
-     "titles": [
-      "올라오는 수저통 무타공,제품정보는 영상 하단 좌측에서 확인 가능합니다#주방용품 #주방꿀템 #수저통 #수저정리 #주방정리 #주방수납 #살림템 #살림꿀템 #주방인테리어 #신혼살림",
-      "올라오는 수저통, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#수저통 #수저보관함 #주방용품 #주방정리 #살림템 #주방꿀템 #살림꿀템 #신박한아이템",
-      "올라오는 수저통, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#수저통 #올라오는수저통 저보관함 #밀폐수저통 #자동수저통 #주방용품 #주방꿀템"
-     ]
-    },
-    "en": {
-     "query": "pop up cutlery holder",
-     "region": "US",
-     "count": 5,
-     "views": 16408,
-     "earliest": "2026-09-01",
-     "titles": [
-      "올라오는 수저통, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#수저통 #올라오는수저통 저보관함 #밀폐수저통 #자동수저통 #주방용품 #주방꿀템",
-      "주방용품 2500원부터 시작하는 팝업..?",
-      "톡 누르면 수저가 쓱 올라와요"
-     ]
-    },
-    "lead_days": 4,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "egg_bubble_cup": {
-  "name": "계란 거품 컵",
-  "search_keyword": "계란 풀고 거품 거르는 컵",
-  "en_keyword": "egg separator whisk cup",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "계란 키워드 및 제품번호 145로 노출된 신박한 주방용품",
-  "category": "50000008",
-  "last_found": "2026-12-19",
-  "first_seen": "2026-12-19",
-  "overseas_cache": {
-   "date": "2026-12-19",
-   "kw": "계란 풀고 거품 거르는 컵|egg separator whisk cup",
-   "value": {
-    "ko": {
-     "query": "계란 풀고 거품 거르는 컵",
-     "region": "KR",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "en": {
-     "query": "egg separator whisk cup",
-     "region": "US",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "lead_days": null,
-    "verdict": "korea_only"
-   }
-  }
- },
- "rice_paddle": {
-  "name": "다용도 밥주걱",
-  "search_keyword": "다용도 밥주걱 쌀세척",
-  "en_keyword": "multifunctional rice paddle",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "생활꿀템 및 주방용품 관련 다수 채널 확인",
-  "category": "50000008",
-  "last_found": "2026-12-18",
-  "first_seen": "2026-12-18",
-  "overseas_cache": {
-   "date": "2026-12-18",
-   "kw": "다용도 밥주걱 쌀세척|multifunctional rice paddle",
-   "value": {
-    "ko": {
-     "query": "다용도 밥주걱 쌀세척",
-     "region": "KR",
-     "count": 1,
-     "views": 1194,
-     "earliest": "2026-12-09",
-     "titles": [
-      "#밥주걱 #다용도밥주걱 #쌀세척 #쌀씻기 #주방용품 #주방꿀템 #살림꿀템 #생활꿀템 #살림노하우 #아이디어상품 #신박한제품 #주방필수템 #살림추천 #쿠팡추천 #쇼핑쇼츠 #살림용품"
-     ]
-    },
-    "en": {
-     "query": "multifunctional rice paddle",
-     "region": "US",
-     "count": 6,
-     "views": 3662,
-     "earliest": "2026-07-18",
-     "titles": [
-      "product Link in description#viral #shorts #youtube#kitchen #kitchengadgets #amazongadgets #clikvualt",
-      "쌀을 씻는 주걱이 나왔다구요?",
-      "Genius Rice Scoop with Bug Repellent Handle #kitchenhacks #cooking"
-     ]
-    },
-    "lead_days": 144,
-    "verdict": "overseas_first"
-   }
-  }
  }
 }
