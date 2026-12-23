@@ -1,36 +1,36 @@
 {
  "polygon_measuring_spoon": {
   "name": "폴리곤 계량 스푼",
-  "search_keyword": "폴리곤 계량 스푼",
+  "search_keyword": "폴리곤 계량스푼",
   "en_keyword": "polygon measuring spoon",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "해외 3만 명 대기 아이디어상품, 주방꿀템 키워드 등장",
+  "evidence": "해외 반응 및 신박한아이템 키워드로 다수 채널에서 언급",
   "category": "50000008",
-  "last_found": "2026-12-23",
+  "last_found": "2026-12-24",
   "first_seen": "2026-12-18",
   "overseas_cache": {
-   "date": "2026-12-23",
-   "kw": "폴리곤 계량 스푼|polygon measuring spoon",
+   "date": "2026-12-24",
+   "kw": "폴리곤 계량스푼|polygon measuring spoon",
    "value": {
     "ko": {
-     "query": "폴리곤 계량 스푼",
+     "query": "폴리곤 계량스푼",
      "region": "KR",
-     "count": 19,
-     "views": 3472643,
+     "count": 13,
+     "views": 451217,
      "earliest": "2026-07-07",
      "titles": [
-      "Mindy Kaling Calls Polygons Ingenious | Shark Tank US | Shark Tank Global",
       "디자인 연구소 천재 개발자가 만든 제품",
-      "투자자들도 놀란 접이식 계량스푼"
+      "투자자들도 놀란 접이식 계량스푼",
+      "샤크탱크에 나온 접는 스푼, 진짜 편한 건 펼칠 때 #폴리곤스푼 #계량스푼 #샤크탱크 #주방꿀템"
      ]
     },
     "en": {
      "query": "polygon measuring spoon",
      "region": "US",
      "count": 25,
-     "views": 103276387,
+     "views": 103503049,
      "earliest": "2026-10-15",
      "titles": [
       "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
@@ -40,6 +40,182 @@
     },
     "lead_days": -100,
     "verdict": "korea_first"
+   }
+  }
+ },
+ "kitty_mood_lamp": {
+  "name": "키티 무드등",
+  "search_keyword": "키티 무드등",
+  "en_keyword": "kitty mood light",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "생활꿀템, 아이디어상품 키워드 영상들에 다수 등장",
+  "category": "50000004",
+  "last_found": "2026-12-24",
+  "first_seen": "2026-12-23",
+  "overseas_cache": {
+   "date": "2026-12-24",
+   "kw": "키티 무드등|kitty mood light",
+   "value": {
+    "ko": {
+     "query": "키티 무드등",
+     "region": "KR",
+     "count": 25,
+     "views": 4101196,
+     "earliest": "2026-07-04",
+     "titles": [
+      "세븐일레븐 헬로키티 그립톡",
+      "DIY Hello Kitty Night Light 🎀✨",
+      "✨와룡룡이랑 카시트✨#와룡룡 #카시트 #두두 #무드등 #신상 #루루 #피규어 #키티 #산리오 #베이비쓰리 #랜덤깡 #인형뽑기 #양도 #도라 #노미 #인형 #베쓰 #장난감 #지이모"
+     ]
+    },
+    "en": {
+     "query": "kitty mood light",
+     "region": "US",
+     "count": 25,
+     "views": 257920,
+     "earliest": "2026-07-07",
+     "titles": [
+      "I Turned a Hello Kitty Drink Case into a C Mood Light! 💗✨ #HelloKitty #Sanrio #DIY #Daiso",
+      "He Added Mood Lights to the Cat House — Now It Looks Haunted! 😂🐱",
+      "11-Minute Toy Unboxing |Hello Kitty Pool Party Mood Light | Sanrio Cinnamoroll |Building Block Robot"
+     ]
+    },
+    "lead_days": -3,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "electric_crepe_maker": {
+  "name": "전기 크레페 메이커",
+  "search_keyword": "전기 크레페 메이커",
+  "en_keyword": "electric crepe maker",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 및 살림꿀템 관련 여러 채널에서 반복 언급된 제품",
+  "category": "50000003",
+  "last_found": "2026-12-24",
+  "first_seen": "2026-12-15",
+  "overseas_cache": {
+   "date": "2026-12-22",
+   "kw": "전기 크레페 메이커|electric crepe maker",
+   "value": {
+    "ko": {
+     "query": "전기 크레페 메이커",
+     "region": "KR",
+     "count": 24,
+     "views": 41905,
+     "earliest": "2026-07-30",
+     "titles": [
+      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
+      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
+      "뒤집지도 않았는데 크레페가 완벽하게?"
+     ]
+    },
+    "en": {
+     "query": "electric crepe maker",
+     "region": "US",
+     "count": 25,
+     "views": 41783307,
+     "earliest": "2026-07-23",
+     "titles": [
+      "$10 Crepe Machine",
+      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
+      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
+     ]
+    },
+    "lead_days": 7,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "mini_ramen_pot": {
+  "name": "초미니 라면포트",
+  "search_keyword": "초미니 라면포트",
+  "en_keyword": "mini ramen cooker",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "자취생 및 주방꿀템 키워드와 함께 다수 채널에서 언급",
+  "category": "50000003",
+  "last_found": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "overseas_cache": {
+   "date": "2026-12-24",
+   "kw": "초미니 라면포트|mini ramen cooker",
+   "value": {
+    "ko": {
+     "query": "초미니 라면포트",
+     "region": "KR",
+     "count": 25,
+     "views": 1276553,
+     "earliest": "2026-07-23",
+     "titles": [
+      "휴대용 전기포트 I 여행용 전기 라면포트 접이식 멀티포트 커피포트",
+      "냄비 없이 라면 끓이는 전기컵이에요 #자취템 #라면포트 #미니쿠커 #주방꿀템 #살림템",
+      "1인 가구 필수템 🍜 | 멀티 라면포트 미니 전기냄비! 자취생 추천 ✨️"
+     ]
+    },
+    "en": {
+     "query": "mini ramen cooker",
+     "region": "US",
+     "count": 25,
+     "views": 73848209,
+     "earliest": "2026-06-27",
+     "titles": [
+      "Aaj mai Korean Ramen banaungi🌶️🥵🍜| Sneha Choudhary | #shortvideo #explorenow #comedy #trending",
+      "ToyCooking | Ramen Lunchbox Making",
+      "Small Seafood Recipe 🐙 Cooking Spicy Gochujang Octopus Buldak Noodles | Mimi Cooking"
+     ]
+    },
+    "lead_days": 26,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "kitchen_spoon_holder": {
+  "name": "벽걸이 수저통",
+  "search_keyword": "벽걸이 수저통",
+  "en_keyword": "wall mount utensil holder",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템, 살림꿀템 관련 채널에서 반복적으로 등장",
+  "category": "50000008",
+  "last_found": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "overseas_cache": {
+   "date": "2026-12-24",
+   "kw": "벽걸이 수저통|wall mount utensil holder",
+   "value": {
+    "ko": {
+     "query": "벽걸이 수저통",
+     "region": "KR",
+     "count": 25,
+     "views": 2319983,
+     "earliest": "2026-07-12",
+     "titles": [
+      "수저통 벽걸이수저통 무타공 | 싱크대 위가 확 넓어져요",
+      "깔끔하게 보관하고 하나씩 꺼내 쓰는 주방 정리 꿀템",
+      "다이소에서 이거 사면 주방 싱크대 넓어져요"
+     ]
+    },
+    "en": {
+     "query": "wall mount utensil holder",
+     "region": "US",
+     "count": 25,
+     "views": 47739645,
+     "earliest": "2026-07-02",
+     "titles": [
+      "Over Sink Dish Rack…#kitchen #reelkarofeelkaro #reelkrofeel #viral #explore #reelitfeelit #home",
+      "Stainless steel Dish Drying rack #kitchen #reelitfeelit #viral #explorepage #useful #amazing",
+      "Minivlog#963||🤗Kitchen organizer rack||9oct|| #shorts #vlog #home #minivlog #trending #diml #short"
+     ]
+    },
+    "lead_days": 10,
+    "verdict": "simultaneous"
    }
   }
  },
@@ -123,50 +299,6 @@
      ]
     },
     "lead_days": 7,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "kitty_mood_lamp": {
-  "name": "키티 무드등",
-  "search_keyword": "키티 무드등",
-  "en_keyword": "hello kitty night light",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "생활꿀템, 아이디어상품, 신박한 키워드와 함께 영상 3개, 채널 3개 등장",
-  "category": "50000004",
-  "last_found": "2026-12-23",
-  "first_seen": "2026-12-23",
-  "overseas_cache": {
-   "date": "2026-12-23",
-   "kw": "키티 무드등|hello kitty night light",
-   "value": {
-    "ko": {
-     "query": "키티 무드등",
-     "region": "KR",
-     "count": 25,
-     "views": 4078767,
-     "earliest": "2026-07-04",
-     "titles": [
-      "세븐일레븐 헬로키티 그립톡",
-      "DIY Hello Kitty Night Light 🎀✨",
-      "✨와룡룡이랑 카시트✨#와룡룡 #카시트 #두두 #무드등 #신상 #루루 #피규어 #키티 #산리오 #베이비쓰리 #랜덤깡 #인형뽑기 #양도 #도라 #노미 #인형 #베쓰 #장난감 #지이모"
-     ]
-    },
-    "en": {
-     "query": "hello kitty night light",
-     "region": "US",
-     "count": 25,
-     "views": 4383252,
-     "earliest": "2026-06-26",
-     "titles": [
-      "Dreamy Lullaby🌙Calm Music with Twinkling Stars and Soft Piano",
-      "Night Light#short#hello Kitty#funny",
-      "DIY Hello Kitty Light Switch Cover 🎀 Perler Beads Craft Idea #diy #craft #viral #hellokitty"
-     ]
-    },
-    "lead_days": 8,
     "verdict": "simultaneous"
    }
   }
@@ -602,50 +734,6 @@
    }
   }
  },
- "electric_crepe_maker": {
-  "name": "전기 크레페 메이커",
-  "search_keyword": "전기 크레페 메이커",
-  "en_keyword": "electric crepe maker",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 관련 여러 채널에서 반복 언급",
-  "category": "50000003",
-  "last_found": "2026-12-21",
-  "first_seen": "2026-12-15",
-  "overseas_cache": {
-   "date": "2026-12-22",
-   "kw": "전기 크레페 메이커|electric crepe maker",
-   "value": {
-    "ko": {
-     "query": "전기 크레페 메이커",
-     "region": "KR",
-     "count": 24,
-     "views": 41905,
-     "earliest": "2026-07-30",
-     "titles": [
-      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
-      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
-      "뒤집지도 않았는데 크레페가 완벽하게?"
-     ]
-    },
-    "en": {
-     "query": "electric crepe maker",
-     "region": "US",
-     "count": 25,
-     "views": 41783307,
-     "earliest": "2026-07-23",
-     "titles": [
-      "$10 Crepe Machine",
-      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
-      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
-     ]
-    },
-    "lead_days": 7,
-    "verdict": "simultaneous"
-   }
-  }
- },
  "multi_rice_scoop": {
   "name": "다용도 밥주걱",
   "search_keyword": "쌀세척 다용도 밥주걱",
@@ -743,60 +831,5 @@
     "verdict": "simultaneous"
    }
   }
- },
- "garlic_chopper": {
-  "name": "마늘 다지기",
-  "search_keyword": "마늘 햄 당근 다지기",
-  "en_keyword": "garlic chopper",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "130",
-  "evidence": "마늘 및 주방꿀템 키워드 4개 채널 등장",
-  "category": "50000008",
-  "last_found": "2026-12-21",
-  "first_seen": "2026-12-21",
-  "overseas_cache": {
-   "date": "2026-12-21",
-   "kw": "마늘 햄 당근 다지기|garlic chopper",
-   "value": {
-    "ko": {
-     "query": "마늘 햄 당근 다지기",
-     "region": "KR",
-     "count": 2,
-     "views": 4989,
-     "earliest": "2026-09-05",
-     "titles": [
-      "마늘다지기 초간단방법!",
-      "[제품번호 130] 마늘부터 햄과 당근까지! 요리 준비가 편해지는 꿀템 #주방용품 #생활꿀템 #shorts"
-     ]
-    },
-    "en": {
-     "query": "garlic chopper",
-     "region": "US",
-     "count": 25,
-     "views": 70148062,
-     "earliest": "2026-07-11",
-     "titles": [
-      "One Press, Perfect Slices! 😱 How This Onion Cutter Works",
-      "More $1 Kitchen Gadgets",
-      "Professional Vegetable Chopper | Slice & Chop Like a Pro! 🥕 #Shorts"
-     ]
-    },
-    "lead_days": 56,
-    "verdict": "overseas_first"
-   }
-  }
- },
- "egg_filter_cup": {
-  "name": "거품 걸러주는 컵",
-  "search_keyword": "계란 거품 분리 컵",
-  "en_keyword": "",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "145",
-  "evidence": "계란 키워드 및 제품번호 145로 등장",
-  "category": "50000008",
-  "last_found": "2026-12-21",
-  "first_seen": "2026-12-21"
  }
 }

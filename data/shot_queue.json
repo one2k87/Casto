@@ -1,5 +1,5 @@
 {
- "next": 245,
+ "next": 247,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2255,6 +2255,24 @@
    "url": "https://www.coupang.com/np/search?q=%EA%B3%84%EB%9E%80+%EC%9E%90%ED%8C%90%EA%B8%B0+%EB%B3%B4%EA%B4%80%ED%95%A8",
    "hold": true,
    "note": "179번과 같은 물건으로 보임 — 179번으로 캡처"
+  },
+  "245": {
+   "name": "초미니 라면포트",
+   "slug": "",
+   "key": "초미니라면포트",
+   "done": false,
+   "search": "초미니 라면포트",
+   "url": "https://www.coupang.com/np/search?q=%EC%B4%88%EB%AF%B8%EB%8B%88+%EB%9D%BC%EB%A9%B4%ED%8F%AC%ED%8A%B8"
+  },
+  "246": {
+   "name": "벽걸이 수저통",
+   "slug": "",
+   "key": "벽걸이수저통",
+   "done": false,
+   "search": "벽걸이 수저통",
+   "url": "https://www.coupang.com/np/search?q=%EB%B2%BD%EA%B1%B8%EC%9D%B4+%EC%88%98%EC%A0%80%ED%86%B5",
+   "hold": true,
+   "note": "221번과 같은 물건으로 보임 — 221번으로 캡처"
   }
  }
 }
