@@ -6,9 +6,9 @@
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "해외 반응 및 신박한아이템 키워드로 다수 채널에서 언급",
+  "evidence": "아이디어상품 키워드 영상 4개 / 채널 3개 등장",
   "category": "50000008",
-  "last_found": "2026-12-24",
+  "last_found": "2026-12-25",
   "first_seen": "2026-12-18",
   "overseas_cache": {
    "date": "2026-12-24",
@@ -50,9 +50,9 @@
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "생활꿀템, 아이디어상품 키워드 영상들에 다수 등장",
+  "evidence": "아이디어상품/생활꿀템 채널 3개 이상 등장",
   "category": "50000004",
-  "last_found": "2026-12-24",
+  "last_found": "2026-12-25",
   "first_seen": "2026-12-23",
   "overseas_cache": {
    "date": "2026-12-24",
@@ -83,6 +83,218 @@
      ]
     },
     "lead_days": -3,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "mini_ramen_pot": {
+  "name": "초미니 라면포트",
+  "search_keyword": "초미니 라면포트",
+  "en_keyword": "mini ramen cooker",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "자취생 키워드 영상 4개 / 채널 4개 등장",
+  "category": "50000003",
+  "last_found": "2026-12-25",
+  "first_seen": "2026-12-24",
+  "overseas_cache": {
+   "date": "2026-12-24",
+   "kw": "초미니 라면포트|mini ramen cooker",
+   "value": {
+    "ko": {
+     "query": "초미니 라면포트",
+     "region": "KR",
+     "count": 25,
+     "views": 1276553,
+     "earliest": "2026-07-23",
+     "titles": [
+      "휴대용 전기포트 I 여행용 전기 라면포트 접이식 멀티포트 커피포트",
+      "냄비 없이 라면 끓이는 전기컵이에요 #자취템 #라면포트 #미니쿠커 #주방꿀템 #살림템",
+      "1인 가구 필수템 🍜 | 멀티 라면포트 미니 전기냄비! 자취생 추천 ✨️"
+     ]
+    },
+    "en": {
+     "query": "mini ramen cooker",
+     "region": "US",
+     "count": 25,
+     "views": 73848209,
+     "earliest": "2026-06-27",
+     "titles": [
+      "Aaj mai Korean Ramen banaungi🌶️🥵🍜| Sneha Choudhary | #shortvideo #explorenow #comedy #trending",
+      "ToyCooking | Ramen Lunchbox Making",
+      "Small Seafood Recipe 🐙 Cooking Spicy Gochujang Octopus Buldak Noodles | Mimi Cooking"
+     ]
+    },
+    "lead_days": 26,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "sujeotong": {
+  "name": "올라오는 수저통",
+  "search_keyword": "올라오는 수저통",
+  "en_keyword": "",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템/살림꿀템 채널 16개 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-25",
+  "first_seen": "2026-12-14",
+  "overseas_cache": {
+   "date": "2026-12-23",
+   "kw": "자동 수저통|pop up chopstick holder",
+   "value": {
+    "ko": {
+     "query": "자동 수저통",
+     "region": "KR",
+     "count": 25,
+     "views": 61574,
+     "earliest": "2026-07-03",
+     "titles": [
+      "다이소가면 꼭 사야하는 주방살림꿀템 3가지",
+      "올라오는 수저통, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#수저통 #올라오는수저통 저보관함 #밀폐수저통 #자동수저통 #주방용품 #주방꿀템",
+      "설거지 후 꽂아두기만 하면 위생 끝판왕, 자동 물빠짐 수저통"
+     ]
+    },
+    "en": {
+     "query": "pop up chopstick holder",
+     "region": "US",
+     "count": 0,
+     "views": 0,
+     "earliest": null,
+     "titles": []
+    },
+    "lead_days": null,
+    "verdict": "korea_only"
+   }
+  }
+ },
+ "crepe_maker": {
+  "name": "전기 크레페 메이커",
+  "search_keyword": "전기 크레페 메이커",
+  "en_keyword": "electric crepe maker",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템/살림꿀템 채널 16개 반복 등장",
+  "category": "50000003",
+  "last_found": "2026-12-25",
+  "first_seen": "2026-12-16",
+  "overseas_cache": {
+   "date": "2026-12-23",
+   "kw": "전기 크레페 메이커|electric crepe maker",
+   "value": {
+    "ko": {
+     "query": "전기 크레페 메이커",
+     "region": "KR",
+     "count": 25,
+     "views": 42275,
+     "earliest": "2026-07-30",
+     "titles": [
+      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
+      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
+      "뒤집지도 않았는데 크레페가 완벽하게?"
+     ]
+    },
+    "en": {
+     "query": "electric crepe maker",
+     "region": "US",
+     "count": 25,
+     "views": 42506671,
+     "earliest": "2026-07-23",
+     "titles": [
+      "$10 Crepe Machine",
+      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
+      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
+     ]
+    },
+    "lead_days": 7,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "egg_dispenser": {
+  "name": "계란 자판기",
+  "search_keyword": "계란 자판기 정리함",
+  "en_keyword": "egg dispenser",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "계란 키워드 영상 4개 / 채널 4개 등장",
+  "category": "50000008",
+  "last_found": "2026-12-25",
+  "first_seen": "2026-12-23",
+  "overseas_cache": {
+   "date": "2026-12-25",
+   "kw": "계란 자판기 정리함|egg dispenser",
+   "value": {
+    "ko": {
+     "query": "계란 자판기 정리함",
+     "region": "KR",
+     "count": 0,
+     "views": 0,
+     "earliest": null,
+     "titles": []
+    },
+    "en": {
+     "query": "egg dispenser",
+     "region": "US",
+     "count": 25,
+     "views": 12558631,
+     "earliest": "2026-07-01",
+     "titles": [
+      "Make It Easy Egg holder Egg Holder (Plastic) #shorts #viral",
+      "Simple DIY egg incubator from a recycled dispenser water bottle 🐣 #shorts",
+      "Egg dispenser #kitchen #reelitfeelit #reelkrofeelkro #reelkrofeel #viral #explore #home"
+     ]
+    },
+    "lead_days": null,
+    "verdict": "unknown"
+   }
+  }
+ },
+ "garlic_press": {
+  "name": "마늘 다지기",
+  "search_keyword": "마늘 다지기 쿠팡",
+  "en_keyword": "garlic press",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "마늘 키워드 영상 4개 / 채널 4개 등장",
+  "category": "50000008",
+  "last_found": "2026-12-25",
+  "first_seen": "2026-12-22",
+  "overseas_cache": {
+   "date": "2026-12-25",
+   "kw": "마늘 다지기 쿠팡|garlic press",
+   "value": {
+    "ko": {
+     "query": "마늘 다지기 쿠팡",
+     "region": "KR",
+     "count": 25,
+     "views": 54012,
+     "earliest": "2026-07-13",
+     "titles": [
+      "마늘 다지기, 손잡이 몇 번 돌렸더니 이렇게 잘게 갈린다고?",
+      "요리 시간 반으로 줄여주는 만능 다지기 🥕✨#마늘다지기",
+      "나만 몰랐건 쿠팡 꿀템 5개"
+     ]
+    },
+    "en": {
+     "query": "garlic press",
+     "region": "US",
+     "count": 25,
+     "views": 23319283,
+     "earliest": "2026-07-14",
+     "titles": [
+      "Lots of choco Balls Crushing & Garlic Press Satisfying & relaxing Shorts #shorts #chocolate",
+      "Satisfying clay star & Garlic Press Satisfying ASMR video#shorts",
+      "Satisfying Water Beads Crushing With Garlic Press - So Relaxing & Satisfying 🌈💦😍 #shorts"
+     ]
+    },
+    "lead_days": -1,
     "verdict": "simultaneous"
    }
   }
@@ -131,50 +343,6 @@
    }
   }
  },
- "mini_ramen_pot": {
-  "name": "초미니 라면포트",
-  "search_keyword": "초미니 라면포트",
-  "en_keyword": "mini ramen cooker",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "자취생 및 주방꿀템 키워드와 함께 다수 채널에서 언급",
-  "category": "50000003",
-  "last_found": "2026-12-24",
-  "first_seen": "2026-12-24",
-  "overseas_cache": {
-   "date": "2026-12-24",
-   "kw": "초미니 라면포트|mini ramen cooker",
-   "value": {
-    "ko": {
-     "query": "초미니 라면포트",
-     "region": "KR",
-     "count": 25,
-     "views": 1276553,
-     "earliest": "2026-07-23",
-     "titles": [
-      "휴대용 전기포트 I 여행용 전기 라면포트 접이식 멀티포트 커피포트",
-      "냄비 없이 라면 끓이는 전기컵이에요 #자취템 #라면포트 #미니쿠커 #주방꿀템 #살림템",
-      "1인 가구 필수템 🍜 | 멀티 라면포트 미니 전기냄비! 자취생 추천 ✨️"
-     ]
-    },
-    "en": {
-     "query": "mini ramen cooker",
-     "region": "US",
-     "count": 25,
-     "views": 73848209,
-     "earliest": "2026-06-27",
-     "titles": [
-      "Aaj mai Korean Ramen banaungi🌶️🥵🍜| Sneha Choudhary | #shortvideo #explorenow #comedy #trending",
-      "ToyCooking | Ramen Lunchbox Making",
-      "Small Seafood Recipe 🐙 Cooking Spicy Gochujang Octopus Buldak Noodles | Mimi Cooking"
-     ]
-    },
-    "lead_days": 26,
-    "verdict": "overseas_first"
-   }
-  }
- },
  "kitchen_spoon_holder": {
   "name": "벽걸이 수저통",
   "search_keyword": "벽걸이 수저통",
@@ -215,90 +383,6 @@
      ]
     },
     "lead_days": 10,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "sujeotong": {
-  "name": "올라오는 수저통",
-  "search_keyword": "자동 수저통",
-  "en_keyword": "pop up chopstick holder",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템, 살림꿀템, 신박한아이템 키워드 다수 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-12-23",
-  "first_seen": "2026-12-14",
-  "overseas_cache": {
-   "date": "2026-12-23",
-   "kw": "자동 수저통|pop up chopstick holder",
-   "value": {
-    "ko": {
-     "query": "자동 수저통",
-     "region": "KR",
-     "count": 25,
-     "views": 61574,
-     "earliest": "2026-07-03",
-     "titles": [
-      "다이소가면 꼭 사야하는 주방살림꿀템 3가지",
-      "올라오는 수저통, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#수저통 #올라오는수저통 저보관함 #밀폐수저통 #자동수저통 #주방용품 #주방꿀템",
-      "설거지 후 꽂아두기만 하면 위생 끝판왕, 자동 물빠짐 수저통"
-     ]
-    },
-    "en": {
-     "query": "pop up chopstick holder",
-     "region": "US",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "lead_days": null,
-    "verdict": "korea_only"
-   }
-  }
- },
- "crepe_maker": {
-  "name": "전기 크레페 메이커",
-  "search_keyword": "전기 크레페 메이커",
-  "en_keyword": "electric crepe maker",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템, 살림꿀템, 신박한아이템 키워드 다수 반복 등장",
-  "category": "50000003",
-  "last_found": "2026-12-23",
-  "first_seen": "2026-12-16",
-  "overseas_cache": {
-   "date": "2026-12-23",
-   "kw": "전기 크레페 메이커|electric crepe maker",
-   "value": {
-    "ko": {
-     "query": "전기 크레페 메이커",
-     "region": "KR",
-     "count": 25,
-     "views": 42275,
-     "earliest": "2026-07-30",
-     "titles": [
-      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
-      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
-      "뒤집지도 않았는데 크레페가 완벽하게?"
-     ]
-    },
-    "en": {
-     "query": "electric crepe maker",
-     "region": "US",
-     "count": 25,
-     "views": 42506671,
-     "earliest": "2026-07-23",
-     "titles": [
-      "$10 Crepe Machine",
-      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
-      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
-     ]
-    },
-    "lead_days": 7,
     "verdict": "simultaneous"
    }
   }
@@ -344,49 +428,6 @@
     },
     "lead_days": -19,
     "verdict": "simultaneous"
-   }
-  }
- },
- "egg_dispenser": {
-  "name": "계란 자판기 보관함",
-  "search_keyword": "계란 자판기 냉장고 정리함",
-  "en_keyword": "egg dispenser for fridge",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "계란 키워드 영상 6개, 채널 6개 및 쇼핑쇼츠 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-12-23",
-  "first_seen": "2026-12-23",
-  "overseas_cache": {
-   "date": "2026-12-23",
-   "kw": "계란 자판기 냉장고 정리함|egg dispenser for fridge",
-   "value": {
-    "ko": {
-     "query": "계란 자판기 냉장고 정리함",
-     "region": "KR",
-     "count": 2,
-     "views": 3531,
-     "earliest": "2026-11-06",
-     "titles": [
-      "계란 한 판 사면 늘 둘 데가 없었는데 | 계란 자판기 보관함",
-      "요즘은 계란도 자판기처럼 꺼낸다고?! #쇼핑쇼츠 #꿀템 #신박한아이템"
-     ]
-    },
-    "en": {
-     "query": "egg dispenser for fridge",
-     "region": "US",
-     "count": 25,
-     "views": 8533948,
-     "earliest": "2026-07-03",
-     "titles": [
-      "Make It Easy Egg holder Egg Holder (Plastic) #shorts #viral",
-      "Egg dispenser #kitchen #reelitfeelit #reelkrofeelkro #reelkrofeel #viral #explore #home",
-      "Kitchen Must-Have #shorts #shortsviral  #kitchen #egg #rolling #tray #saasbahu #relatable"
-     ]
-    },
-    "lead_days": 126,
-    "verdict": "overseas_first"
    }
   }
  },
@@ -603,50 +644,6 @@
     },
     "lead_days": null,
     "verdict": "unknown"
-   }
-  }
- },
- "garlic_press": {
-  "name": "마늘 다지기",
-  "search_keyword": "수동 마늘 다지기 프레스",
-  "en_keyword": "garlic press mincer",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "제품번호 130 및 마늘 키워드 5개 채널 등장",
-  "category": "50000008",
-  "last_found": "2026-12-22",
-  "first_seen": "2026-12-22",
-  "overseas_cache": {
-   "date": "2026-12-22",
-   "kw": "수동 마늘 다지기 프레스|garlic press mincer",
-   "value": {
-    "ko": {
-     "query": "수동 마늘 다지기 프레스",
-     "region": "KR",
-     "count": 18,
-     "views": 13109,
-     "earliest": "2026-06-30",
-     "titles": [
-      "마늘 다질 때 손 냄새 안 배는 법, 수동 마늘 다지기",
-      "소량 다질 때 딱 좋은 미니 마늘 다지기🧄 #마늘다지기 #미니마늘다지기 #수동마늘다지기 #마늘다지기도구 #마늘다지기프레스 #살림하는숙이",
-      "통마늘 올려 꾹 누르면 다져지는 수동 마늘 다지기 #주방꿀템 #마늘다지기 #요리꿀템"
-     ]
-    },
-    "en": {
-     "query": "garlic press mincer",
-     "region": "US",
-     "count": 25,
-     "views": 1914246,
-     "earliest": "2026-06-27",
-     "titles": [
-      "Onion Garlic Press Chopper, Manual Hand Press @Meesho #ytshorts #useful #Chooer #newyoutuber",
-      "😱 కేవలం 2–3 ప్రెస్‌లతో కూరగాయలు కట్! ఈ మినీ చాపర్ చూశారా?",
-      "▶️ Stainless Steel Manual Garlic Press Tool – crush it in one press ( # 167 )"
-     ]
-    },
-    "lead_days": 3,
-    "verdict": "simultaneous"
    }
   }
  },

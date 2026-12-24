@@ -1,5 +1,5 @@
 {
- "next": 247,
+ "next": 248,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2273,6 +2273,16 @@
    "url": "https://www.coupang.com/np/search?q=%EB%B2%BD%EA%B1%B8%EC%9D%B4+%EC%88%98%EC%A0%80%ED%86%B5",
    "hold": true,
    "note": "221번과 같은 물건으로 보임 — 221번으로 캡처"
+  },
+  "247": {
+   "name": "계란 자판기",
+   "slug": "",
+   "key": "계란자판기",
+   "done": false,
+   "search": "계란 자판기",
+   "url": "https://www.coupang.com/np/search?q=%EA%B3%84%EB%9E%80+%EC%9E%90%ED%8C%90%EA%B8%B0",
+   "hold": true,
+   "note": "21번과 같은 물건으로 보임 — 21번으로 캡처"
   }
  }
 }
