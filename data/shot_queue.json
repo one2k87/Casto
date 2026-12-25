@@ -1,5 +1,5 @@
 {
- "next": 248,
+ "next": 250,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2283,6 +2283,24 @@
    "url": "https://www.coupang.com/np/search?q=%EA%B3%84%EB%9E%80+%EC%9E%90%ED%8C%90%EA%B8%B0",
    "hold": true,
    "note": "21번과 같은 물건으로 보임 — 21번으로 캡처"
+  },
+  "248": {
+   "name": "음식 보온매트",
+   "slug": "",
+   "key": "음식보온매트",
+   "done": false,
+   "search": "음식 보온매트",
+   "url": "https://www.coupang.com/np/search?q=%EC%9D%8C%EC%8B%9D+%EB%B3%B4%EC%98%A8%EB%A7%A4%ED%8A%B8",
+   "hold": true,
+   "note": "171번과 같은 물건으로 보임 — 171번으로 캡처"
+  },
+  "249": {
+   "name": "홍진경 김치도마",
+   "slug": "",
+   "key": "홍진경김치도마",
+   "done": false,
+   "search": "홍진경 김치도마",
+   "url": "https://www.coupang.com/np/search?q=%ED%99%8D%EC%A7%84%EA%B2%BD+%EA%B9%80%EC%B9%98%EB%8F%84%EB%A7%88"
   }
  }
 }

@@ -1,4 +1,188 @@
 {
+ "electric_crepe_maker": {
+  "name": "전기 크레페 메이커",
+  "search_keyword": "전기 크레페 메이커",
+  "en_keyword": "electric crepe maker",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀템, 주방꿀템 등 여러 제목 키워드에 반복 등장",
+  "category": "50000003",
+  "last_found": "2026-12-26",
+  "first_seen": "2026-12-15",
+  "overseas_cache": {
+   "date": "2026-12-22",
+   "kw": "전기 크레페 메이커|electric crepe maker",
+   "value": {
+    "ko": {
+     "query": "전기 크레페 메이커",
+     "region": "KR",
+     "count": 24,
+     "views": 41905,
+     "earliest": "2026-07-30",
+     "titles": [
+      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
+      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
+      "뒤집지도 않았는데 크레페가 완벽하게?"
+     ]
+    },
+    "en": {
+     "query": "electric crepe maker",
+     "region": "US",
+     "count": 25,
+     "views": 41783307,
+     "earliest": "2026-07-23",
+     "titles": [
+      "$10 Crepe Machine",
+      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
+      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
+     ]
+    },
+    "lead_days": 7,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "bibigo_king_mandu": {
+  "name": "비비고 왕교자",
+  "search_keyword": "비비고 왕교자 1.4kg",
+  "en_keyword": "bibigo dumplings",
+  "price_band": "저가",
+  "brand": "비비고",
+  "product_id": "coupang:short:jr95Qb4rdY",
+  "evidence": "채널 2개·영상 2개, 합산 조회 1,901회 기록",
+  "category": "50000006",
+  "last_found": "2026-12-26",
+  "first_seen": "2026-12-26",
+  "overseas_cache": {
+   "date": "2026-12-26",
+   "kw": "비비고 왕교자 1.4kg|bibigo dumplings",
+   "value": {
+    "ko": {
+     "query": "비비고 왕교자 1.4kg",
+     "region": "KR",
+     "count": 25,
+     "views": 11631,
+     "earliest": "2026-07-30",
+     "titles": [
+      "29만 후기 왕교자 vs 국산 부추 만두, 100g에 딱 98원 차이 #냉동만두 #원산지 #비비고왕교자",
+      "밤 11시엔 이거 하나면 돼요 🥟 #비비고왕교자 #살림템 #꿀템추천 #생활꿀팁",
+      "미국 마트에 '덤플링' 대신 '만두'라고 쓴 회사의 결말 #비비고 #만두"
+     ]
+    },
+    "en": {
+     "query": "bibigo dumplings",
+     "region": "US",
+     "count": 25,
+     "views": 7332004,
+     "earliest": "2026-07-16",
+     "titles": [
+      "중국산 재료 들어간 비비고 왕교자",
+      "비비고 때문에 빡쳐버린 오뚜기",
+      "이게 맞아!? 만두로 모듬전 만들기 #전 #만두 #비비고만두 #비비고만두특가"
+     ]
+    },
+    "lead_days": 14,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "rising_chopsticks_holder": {
+  "name": "올라오는 수저통",
+  "search_keyword": "올라오는 수저통",
+  "en_keyword": "pop up chopstick holder",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "수저통 키워드 채널 3개, 살림꿀템 관련 다수 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-26",
+  "first_seen": "2026-12-26",
+  "overseas_cache": {
+   "date": "2026-12-26",
+   "kw": "올라오는 수저통|pop up chopstick holder",
+   "value": {
+    "ko": {
+     "query": "올라오는 수저통",
+     "region": "KR",
+     "count": 22,
+     "views": 182162,
+     "earliest": "2026-09-05",
+     "titles": [
+      "올라오는 수저통 무타공,제품정보는 영상 하단 좌측에서 확인 가능합니다#주방용품 #주방꿀템 #수저통 #수저정리 #주방정리 #주방수납 #살림템 #살림꿀템 #주방인테리어 #신혼살림",
+      "올라오는 수저통, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#수저통 #수저보관함 #주방용품 #주방정리 #살림템 #주방꿀템 #살림꿀템 #신박한아이템",
+      "올라오는 수저통, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#수저통 #올라오는수저통 저보관함 #밀폐수저통 #자동수저통 #주방용품 #주방꿀템"
+     ]
+    },
+    "en": {
+     "query": "pop up chopstick holder",
+     "region": "US",
+     "count": 0,
+     "views": 0,
+     "earliest": null,
+     "titles": []
+    },
+    "lead_days": null,
+    "verdict": "korea_only"
+   }
+  }
+ },
+ "food_warming_mat": {
+  "name": "음식 보온매트",
+  "search_keyword": "음식 전기 보온매트",
+  "en_keyword": "food warming mat",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방템 키워드 영상 및 채널 4개 확인",
+  "category": "50000003",
+  "last_found": "2026-12-26",
+  "first_seen": "2026-12-26",
+  "overseas_cache": {
+   "date": "2026-12-26",
+   "kw": "음식 전기 보온매트|food warming mat",
+   "value": {
+    "ko": {
+     "query": "음식 전기 보온매트",
+     "region": "KR",
+     "count": 25,
+     "views": 981676,
+     "earliest": "2026-09-07",
+     "titles": [
+      "요즘 유행하는 음식용 전기장판의 치명적 단점 #제품리뷰 #공동구매",
+      "방금 차린 줄 알았는데… 어제 음식이라고?#푸드워머 #음식보온매트 #주방용품 #주방꿀템 #겨울필수템 #살림템 #살림꿀템 #신박한아이템 #살림픽365 #쇼핑쇼츠 #shorts",
+      "밥 천천히 먹는 사람은 필수 #보온매트 #푸드워머"
+     ]
+    },
+    "en": {
+     "query": "food warming mat",
+     "region": "US",
+     "count": 25,
+     "views": 19599743,
+     "earliest": "2026-09-03",
+     "titles": [
+      "Everyone Waited for the Microwave. She Plugged In This Walmart Lunch Box",
+      "ଶୀତଦିନେ ଖାଇବା ଆଉ ଥଣ୍ଡା ହେବନି!  | Smart Food Warming Mat #shortsfeed #shorts  #ytshorts #yt",
+      "Amazon Lunch Box That Cooks🍚 #youtubeshorts #founditonamazon #mealprepmadeeasy #lunchbox #cooker"
+     ]
+    },
+    "lead_days": 4,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "kimchi_cutting_board": {
+  "name": "홍진경 김치도마",
+  "search_keyword": "홍진경 김치도마",
+  "en_keyword": "",
+  "price_band": "중가",
+  "brand": "홍진경",
+  "product_id": "",
+  "evidence": "살림꿀팁 키워드 관련 영상 및 채널 3개 확인",
+  "category": "50000008",
+  "last_found": "2026-12-26",
+  "first_seen": "2026-12-26"
+ },
  "polygon_measuring_spoon": {
   "name": "폴리곤 계량 스푼",
   "search_keyword": "폴리곤 계량스푼",
@@ -295,50 +479,6 @@
      ]
     },
     "lead_days": -1,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "electric_crepe_maker": {
-  "name": "전기 크레페 메이커",
-  "search_keyword": "전기 크레페 메이커",
-  "en_keyword": "electric crepe maker",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 관련 여러 채널에서 반복 언급된 제품",
-  "category": "50000003",
-  "last_found": "2026-12-24",
-  "first_seen": "2026-12-15",
-  "overseas_cache": {
-   "date": "2026-12-22",
-   "kw": "전기 크레페 메이커|electric crepe maker",
-   "value": {
-    "ko": {
-     "query": "전기 크레페 메이커",
-     "region": "KR",
-     "count": 24,
-     "views": 41905,
-     "earliest": "2026-07-30",
-     "titles": [
-      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
-      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
-      "뒤집지도 않았는데 크레페가 완벽하게?"
-     ]
-    },
-    "en": {
-     "query": "electric crepe maker",
-     "region": "US",
-     "count": 25,
-     "views": 41783307,
-     "earliest": "2026-07-23",
-     "titles": [
-      "$10 Crepe Machine",
-      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
-      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
-     ]
-    },
-    "lead_days": 7,
     "verdict": "simultaneous"
    }
   }
@@ -687,144 +827,6 @@
      ]
     },
     "lead_days": -3,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "rice_washing_spatula": {
-  "name": "다용도 밥주걱",
-  "search_keyword": "쌀 씻기 겸용 다용도 밥주걱",
-  "en_keyword": "rice washing spatula",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "하나면 및 쇼핑쇼츠 키워드 4개 채널 등장",
-  "category": "50000008",
-  "last_found": "2026-12-22",
-  "first_seen": "2026-12-22",
-  "overseas_cache": {
-   "date": "2026-12-22",
-   "kw": "쌀 씻기 겸용 다용도 밥주걱|rice washing spatula",
-   "value": {
-    "ko": {
-     "query": "쌀 씻기 겸용 다용도 밥주걱",
-     "region": "KR",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "en": {
-     "query": "rice washing spatula",
-     "region": "US",
-     "count": 6,
-     "views": 12629,
-     "earliest": "2026-06-25",
-     "titles": [
-      "다이소 가면 꼭 봐야 할 주방 꿀템 3가지",
-      "손에 물 한 방울 안 묻히고 밥하는 법 (feat. 다이소템)",
-      "진작 살 걸 후회한 주방템 TOP1"
-     ]
-    },
-    "lead_days": null,
-    "verdict": "unknown"
-   }
-  }
- },
- "multi_rice_scoop": {
-  "name": "다용도 밥주걱",
-  "search_keyword": "쌀세척 다용도 밥주걱",
-  "en_keyword": "",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "130",
-  "evidence": "생활꿀템 및 주방용품 관련 다수 채널 언급",
-  "category": "50000008",
-  "last_found": "2026-12-21",
-  "first_seen": "2026-12-19",
-  "overseas_cache": {
-   "date": "2026-12-19",
-   "kw": "다용도 밥주걱 쌀세척|multi purpose rice paddle",
-   "value": {
-    "ko": {
-     "query": "다용도 밥주걱 쌀세척",
-     "region": "KR",
-     "count": 1,
-     "views": 1196,
-     "earliest": "2026-12-09",
-     "titles": [
-      "#밥주걱 #다용도밥주걱 #쌀세척 #쌀씻기 #주방용품 #주방꿀템 #살림꿀템 #생활꿀템 #살림노하우 #아이디어상품 #신박한제품 #주방필수템 #살림추천 #쿠팡추천 #쇼핑쇼츠 #살림용품"
-     ]
-    },
-    "en": {
-     "query": "multi purpose rice paddle",
-     "region": "US",
-     "count": 21,
-     "views": 4995482,
-     "earliest": "2026-06-24",
-     "titles": [
-      "KENAPA SENDOK NASI.. #shorts",
-      "Product Link in Bio ( # 3469 ) ✅ Scoop & Stir Multipurpose Rice Paddle",
-      "Product Link in Bio ( # 3444 ) 🔔Easy Handle Self-Standing Non-Stick Rice Paddle"
-     ]
-    },
-    "lead_days": 168,
-    "verdict": "overseas_first"
-   }
-  }
- },
- "sujeo_tong": {
-  "name": "올라오는 수저통",
-  "search_keyword": "올라오는 수저통",
-  "en_keyword": "",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템 및 살림꿀템 키워드 영상 다수 등장",
-  "category": "50000008",
-  "last_found": "2026-12-21",
-  "first_seen": "2026-12-21"
- },
- "sink_dish_washer": {
-  "name": "싱크대 식기세척기",
-  "search_keyword": "싱크대 빌트인 식기세척기",
-  "en_keyword": "sink dishwasher",
-  "price_band": "고가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "싱크대 및 식기세척기 키워드 영상 4개 채널 동시 등장",
-  "category": "50000003",
-  "last_found": "2026-12-21",
-  "first_seen": "2026-12-21",
-  "overseas_cache": {
-   "date": "2026-12-21",
-   "kw": "싱크대 빌트인 식기세척기|sink dishwasher",
-   "value": {
-    "ko": {
-     "query": "싱크대 빌트인 식기세척기",
-     "region": "KR",
-     "count": 25,
-     "views": 5029606,
-     "earliest": "2026-06-27",
-     "titles": [
-      "식세기 뚜껑이 위로 열리는건 첨 봤어요. 🫢 #식기세척기 #식세기",
-      "✨요즘 식기세척기는 이란거 쓴대요 #매립형식기세척기 #식기세척기추천 #위로여는식세기 #주방꿀템",
-      "싱크대 혁신 식기세척기"
-     ]
-    },
-    "en": {
-     "query": "sink dishwasher",
-     "region": "US",
-     "count": 25,
-     "views": 86487246,
-     "earliest": "2026-06-24",
-     "titles": [
-      "He poured ashes down the sink... #shorts #shortsfeed #youtubeshorts #cringe #lifehack #comedy #funny",
-      "Over Sink Dish Rack…#kitchen #reelkarofeelkaro #reelkrofeel #viral #explore #reelitfeelit #home",
-      "Stainless steel Dish Drying rack #kitchen #reelitfeelit #viral #explorepage #useful #amazing"
-     ]
-    },
-    "lead_days": 3,
     "verdict": "simultaneous"
    }
   }
