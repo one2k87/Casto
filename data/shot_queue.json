@@ -1,5 +1,5 @@
 {
- "next": 250,
+ "next": 253,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2301,6 +2301,36 @@
    "done": false,
    "search": "홍진경 김치도마",
    "url": "https://www.coupang.com/np/search?q=%ED%99%8D%EC%A7%84%EA%B2%BD+%EA%B9%80%EC%B9%98%EB%8F%84%EB%A7%88"
+  },
+  "250": {
+   "name": "자판기 계란 디스펜서",
+   "slug": "",
+   "key": "자판기계란디스펜서",
+   "done": false,
+   "search": "자판기 계란 디스펜서",
+   "url": "https://www.coupang.com/np/search?q=%EC%9E%90%ED%8C%90%EA%B8%B0+%EA%B3%84%EB%9E%80+%EB%94%94%EC%8A%A4%ED%8E%9C%EC%84%9C",
+   "hold": true,
+   "note": "74번과 같은 물건으로 보임 — 74번으로 캡처"
+  },
+  "251": {
+   "name": "자석 접이식 계량스푼",
+   "slug": "",
+   "key": "자석접이식계량스푼",
+   "done": false,
+   "search": "자석 접이식 계량스푼",
+   "url": "https://www.coupang.com/np/search?q=%EC%9E%90%EC%84%9D+%EC%A0%91%EC%9D%B4%EC%8B%9D+%EA%B3%84%EB%9F%89%EC%8A%A4%ED%91%BC",
+   "hold": true,
+   "note": "11번과 같은 물건으로 보임 — 11번으로 캡처"
+  },
+  "252": {
+   "name": "마늘 햄 당근 다지기",
+   "slug": "",
+   "key": "마늘햄당근다지기",
+   "done": false,
+   "search": "마늘 햄 당근 다지기",
+   "url": "https://www.coupang.com/np/search?q=%EB%A7%88%EB%8A%98+%ED%96%84+%EB%8B%B9%EA%B7%BC+%EB%8B%A4%EC%A7%80%EA%B8%B0",
+   "hold": true,
+   "note": "72번과 같은 물건으로 보임 — 72번으로 캡처"
   }
  }
 }

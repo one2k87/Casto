@@ -6,9 +6,9 @@
   "price_band": "중가",
   "brand": "",
   "product_id": "",
-  "evidence": "살림꿀템, 주방꿀템 등 여러 제목 키워드에 반복 등장",
+  "evidence": "주방꿀템/살림꿀템/신박한아이템 반복 등장 및 여러 채널에서 제휴 링크로 언급",
   "category": "50000003",
-  "last_found": "2026-12-26",
+  "last_found": "2026-12-27",
   "first_seen": "2026-12-15",
   "overseas_cache": {
    "date": "2026-12-22",
@@ -40,6 +40,223 @@
     },
     "lead_days": 7,
     "verdict": "simultaneous"
+   }
+  }
+ },
+ "kitty_mood_lamp": {
+  "name": "키티 무드등",
+  "search_keyword": "키티 무드등",
+  "en_keyword": "kitty mood light",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "생활꿀템 및 아이디어상품 카테고리로 쇼츠에 다수 등장",
+  "category": "50000004",
+  "last_found": "2026-12-27",
+  "first_seen": "2026-12-23",
+  "overseas_cache": {
+   "date": "2026-12-24",
+   "kw": "키티 무드등|kitty mood light",
+   "value": {
+    "ko": {
+     "query": "키티 무드등",
+     "region": "KR",
+     "count": 25,
+     "views": 4101196,
+     "earliest": "2026-07-04",
+     "titles": [
+      "세븐일레븐 헬로키티 그립톡",
+      "DIY Hello Kitty Night Light 🎀✨",
+      "✨와룡룡이랑 카시트✨#와룡룡 #카시트 #두두 #무드등 #신상 #루루 #피규어 #키티 #산리오 #베이비쓰리 #랜덤깡 #인형뽑기 #양도 #도라 #노미 #인형 #베쓰 #장난감 #지이모"
+     ]
+    },
+    "en": {
+     "query": "kitty mood light",
+     "region": "US",
+     "count": 25,
+     "views": 257920,
+     "earliest": "2026-07-07",
+     "titles": [
+      "I Turned a Hello Kitty Drink Case into a C Mood Light! 💗✨ #HelloKitty #Sanrio #DIY #Daiso",
+      "He Added Mood Lights to the Cat House — Now It Looks Haunted! 😂🐱",
+      "11-Minute Toy Unboxing |Hello Kitty Pool Party Mood Light | Sanrio Cinnamoroll |Building Block Robot"
+     ]
+    },
+    "lead_days": -3,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "sujeotong": {
+  "name": "벽걸이 수저통",
+  "search_keyword": "벽걸이 수저통 가성비",
+  "en_keyword": "wall mounted cutlery holder",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템/살림꿀템 관련 쇼츠 다수 등장 및 좁은 주방 공간 활용 아이템으로 언급",
+  "category": "50000008",
+  "last_found": "2026-12-27",
+  "first_seen": "2026-12-14",
+  "overseas_cache": {
+   "date": "2026-12-27",
+   "kw": "벽걸이 수저통 가성비|wall mounted cutlery holder",
+   "value": {
+    "ko": {
+     "query": "벽걸이 수저통 가성비",
+     "region": "KR",
+     "count": 1,
+     "views": 187,
+     "earliest": "2026-12-13",
+     "titles": [
+      "좁은 주방 공간을 살려주는 가성비 벽걸이 수저통! #주방꿀템 #살림꿀템 #쿠팡추천템"
+     ]
+    },
+    "en": {
+     "query": "wall mounted cutlery holder",
+     "region": "US",
+     "count": 25,
+     "views": 12549647,
+     "earliest": "2026-07-16",
+     "titles": [
+      "Wall-Mounted Cutlery Holder…#kitchen #reelitfeelit #reelkarofeelkaro #reelkrofeel #viral #explore",
+      "This No-drill, Lidded Wall-mounted Chopstick Holder is So Useful It Doesn't Take up Much Space",
+      "수저통 벽걸이수저통 무타공 | 싱크대 위가 확 넓어져요"
+     ]
+    },
+    "lead_days": 150,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "egg_dispenser": {
+  "name": "자판기 계란 디스펜서",
+  "search_keyword": "계란 자판기 보관함",
+  "en_keyword": "egg dispenser",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "계란, 신박한아이템 키워드와 함께 여러 쇼츠 영상에서 반복 등장",
+  "category": "50000008",
+  "last_found": "2026-12-27",
+  "first_seen": "2026-12-23",
+  "overseas_cache": {
+   "date": "2026-12-27",
+   "kw": "계란 자판기 보관함|egg dispenser",
+   "value": {
+    "ko": {
+     "query": "계란 자판기 보관함",
+     "region": "KR",
+     "count": 5,
+     "views": 3575,
+     "earliest": "2026-08-01",
+     "titles": [
+      "계란 한 판 사면 늘 둘 데가 없었는데 | 계란 자판기 보관함",
+      "요즘은 계란도 자판기처럼 꺼낸다고?! #쇼핑쇼츠 #꿀템 #신박한아이템",
+      "Akei 모터 퀵코트  광택 코팅제, 화이트샷 얼룩제거제, 계란보관함, 브러쉬"
+     ]
+    },
+    "en": {
+     "query": "egg dispenser",
+     "region": "US",
+     "count": 25,
+     "views": 12852890,
+     "earliest": "2026-07-01",
+     "titles": [
+      "Make It Easy Egg holder Egg Holder (Plastic) #shorts #viral",
+      "Simple DIY egg incubator from a recycled dispenser water bottle 🐣 #shorts",
+      "Egg dispenser #kitchen #reelitfeelit #reelkrofeelkro #reelkrofeel #viral #explore #home"
+     ]
+    },
+    "lead_days": 31,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "magnetic_measuring_spoon": {
+  "name": "자석 접이식 계량스푼",
+  "search_keyword": "자석 계량스푼",
+  "en_keyword": "magnetic measuring spoons",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방용품 및 신박한 주방템 카테고리에서 반복 노출",
+  "category": "50000008",
+  "last_found": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "overseas_cache": {
+   "date": "2026-12-27",
+   "kw": "자석 계량스푼|magnetic measuring spoons",
+   "value": {
+    "ko": {
+     "query": "자석 계량스푼",
+     "region": "KR",
+     "count": 25,
+     "views": 50664,
+     "earliest": "2026-07-27",
+     "titles": [
+      "뚜껑 안쪽에 스푼이 찰싹! 습기·굳음 걱정 없는 자석 밀폐 양념통",
+      "납작한 판인데 스푼이라고? 해외에서 난리 난 주방템 #계량스푼 #주방꿀템 #살림꿀팁 #살림템추천 #주방용품",
+      "“계량스푼 하나로 양 조절이 된다고?” #32"
+     ]
+    },
+    "en": {
+     "query": "magnetic measuring spoons",
+     "region": "US",
+     "count": 25,
+     "views": 65537555,
+     "earliest": "2026-07-16",
+     "titles": [
+      "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
+      "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US",
+      "They Told Him Not to Reinvent the Spoon 😂"
+     ]
+    },
+    "lead_days": 11,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "multi_chopper": {
+  "name": "마늘 햄 당근 다지기",
+  "search_keyword": "야채 다지기 마늘 햄",
+  "en_keyword": "manual vegetable chopper",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "생활용품 및 요리 준비 편의 아이템으로 여러 채널에서 언급",
+  "category": "50000008",
+  "last_found": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "overseas_cache": {
+   "date": "2026-12-27",
+   "kw": "야채 다지기 마늘 햄|manual vegetable chopper",
+   "value": {
+    "ko": {
+     "query": "야채 다지기 마늘 햄",
+     "region": "KR",
+     "count": 2,
+     "views": 2258,
+     "earliest": "2026-09-14",
+     "titles": [
+      "마늘뿐만 아니라 채소와 햄까지?!",
+      "마늘 까기 지옥 탈출하는 꿀템 #마늘다지기 #야채다지기 #만능다지기"
+     ]
+    },
+    "en": {
+     "query": "manual vegetable chopper",
+     "region": "US",
+     "count": 25,
+     "views": 149071328,
+     "earliest": "2026-07-08",
+     "titles": [
+      "Viral Vegetable Slicer Test 🥕",
+      "Professional Wooden Handle Stainless Steel Peeler | 2-in-1 Shredder & Slicer! 🥕🔪 #shorts",
+      "One Press, Perfect Slices! 😱 How This Onion Cutter Works"
+     ]
+    },
+    "lead_days": 68,
+    "verdict": "overseas_first"
    }
   }
  },
@@ -227,50 +444,6 @@
    }
   }
  },
- "kitty_mood_lamp": {
-  "name": "키티 무드등",
-  "search_keyword": "키티 무드등",
-  "en_keyword": "kitty mood light",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "아이디어상품/생활꿀템 채널 3개 이상 등장",
-  "category": "50000004",
-  "last_found": "2026-12-25",
-  "first_seen": "2026-12-23",
-  "overseas_cache": {
-   "date": "2026-12-24",
-   "kw": "키티 무드등|kitty mood light",
-   "value": {
-    "ko": {
-     "query": "키티 무드등",
-     "region": "KR",
-     "count": 25,
-     "views": 4101196,
-     "earliest": "2026-07-04",
-     "titles": [
-      "세븐일레븐 헬로키티 그립톡",
-      "DIY Hello Kitty Night Light 🎀✨",
-      "✨와룡룡이랑 카시트✨#와룡룡 #카시트 #두두 #무드등 #신상 #루루 #피규어 #키티 #산리오 #베이비쓰리 #랜덤깡 #인형뽑기 #양도 #도라 #노미 #인형 #베쓰 #장난감 #지이모"
-     ]
-    },
-    "en": {
-     "query": "kitty mood light",
-     "region": "US",
-     "count": 25,
-     "views": 257920,
-     "earliest": "2026-07-07",
-     "titles": [
-      "I Turned a Hello Kitty Drink Case into a C Mood Light! 💗✨ #HelloKitty #Sanrio #DIY #Daiso",
-      "He Added Mood Lights to the Cat House — Now It Looks Haunted! 😂🐱",
-      "11-Minute Toy Unboxing |Hello Kitty Pool Party Mood Light | Sanrio Cinnamoroll |Building Block Robot"
-     ]
-    },
-    "lead_days": -3,
-    "verdict": "simultaneous"
-   }
-  }
- },
  "mini_ramen_pot": {
   "name": "초미니 라면포트",
   "search_keyword": "초미니 라면포트",
@@ -315,46 +488,6 @@
    }
   }
  },
- "sujeotong": {
-  "name": "올라오는 수저통",
-  "search_keyword": "올라오는 수저통",
-  "en_keyword": "",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템/살림꿀템 채널 16개 반복 등장",
-  "category": "50000008",
-  "last_found": "2026-12-25",
-  "first_seen": "2026-12-14",
-  "overseas_cache": {
-   "date": "2026-12-23",
-   "kw": "자동 수저통|pop up chopstick holder",
-   "value": {
-    "ko": {
-     "query": "자동 수저통",
-     "region": "KR",
-     "count": 25,
-     "views": 61574,
-     "earliest": "2026-07-03",
-     "titles": [
-      "다이소가면 꼭 사야하는 주방살림꿀템 3가지",
-      "올라오는 수저통, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#수저통 #올라오는수저통 저보관함 #밀폐수저통 #자동수저통 #주방용품 #주방꿀템",
-      "설거지 후 꽂아두기만 하면 위생 끝판왕, 자동 물빠짐 수저통"
-     ]
-    },
-    "en": {
-     "query": "pop up chopstick holder",
-     "region": "US",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "lead_days": null,
-    "verdict": "korea_only"
-   }
-  }
- },
  "crepe_maker": {
   "name": "전기 크레페 메이커",
   "search_keyword": "전기 크레페 메이커",
@@ -396,46 +529,6 @@
     },
     "lead_days": 7,
     "verdict": "simultaneous"
-   }
-  }
- },
- "egg_dispenser": {
-  "name": "계란 자판기",
-  "search_keyword": "계란 자판기 정리함",
-  "en_keyword": "egg dispenser",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "계란 키워드 영상 4개 / 채널 4개 등장",
-  "category": "50000008",
-  "last_found": "2026-12-25",
-  "first_seen": "2026-12-23",
-  "overseas_cache": {
-   "date": "2026-12-25",
-   "kw": "계란 자판기 정리함|egg dispenser",
-   "value": {
-    "ko": {
-     "query": "계란 자판기 정리함",
-     "region": "KR",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "en": {
-     "query": "egg dispenser",
-     "region": "US",
-     "count": 25,
-     "views": 12558631,
-     "earliest": "2026-07-01",
-     "titles": [
-      "Make It Easy Egg holder Egg Holder (Plastic) #shorts #viral",
-      "Simple DIY egg incubator from a recycled dispenser water bottle 🐣 #shorts",
-      "Egg dispenser #kitchen #reelitfeelit #reelkrofeelkro #reelkrofeel #viral #explore #home"
-     ]
-    },
-    "lead_days": null,
-    "verdict": "unknown"
    }
   }
  },
@@ -743,90 +836,6 @@
      ]
     },
     "lead_days": 0,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "egg_separator_cup": {
-  "name": "계란 거품기 컵",
-  "search_keyword": "계란 흰자 분리 거품기 컵",
-  "en_keyword": "egg separator cup",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "제품번호 145 및 계란 키워드 관련 6개 채널 등장",
-  "category": "50000008",
-  "last_found": "2026-12-22",
-  "first_seen": "2026-12-22",
-  "overseas_cache": {
-   "date": "2026-12-22",
-   "kw": "계란 흰자 분리 거품기 컵|egg separator cup",
-   "value": {
-    "ko": {
-     "query": "계란 흰자 분리 거품기 컵",
-     "region": "KR",
-     "count": 0,
-     "views": 0,
-     "earliest": null,
-     "titles": []
-    },
-    "en": {
-     "query": "egg separator cup",
-     "region": "US",
-     "count": 19,
-     "views": 32468,
-     "earliest": "2026-08-09",
-     "titles": [
-      "I 3D Printed an Egg Separator 🥚 (ASMR)",
-      "The Cutest Egg Separator Ever! 🐣 Link in Description #shorts",
-      "Stop Boiling and Frying Eggs! Nobody Knows This Easy Rolled Egg Recipe | Kitchen Tips #shorts"
-     ]
-    },
-    "lead_days": null,
-    "verdict": "unknown"
-   }
-  }
- },
- "kitty_mood_light": {
-  "name": "키티 무드등",
-  "search_keyword": "산리오 키티 무드등",
-  "en_keyword": "kitty mood light",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "아이디어상품 및 생활꿀템 키워드 채널들에서 등장",
-  "category": "50000004",
-  "last_found": "2026-12-22",
-  "first_seen": "2026-12-22",
-  "overseas_cache": {
-   "date": "2026-12-22",
-   "kw": "산리오 키티 무드등|kitty mood light",
-   "value": {
-    "ko": {
-     "query": "산리오 키티 무드등",
-     "region": "KR",
-     "count": 25,
-     "views": 767699,
-     "earliest": "2026-07-04",
-     "titles": [
-      "✨🎄사무엘 크리스마스⛄️✨#목탁 #오요  #키링 #무드등 #신상 #피규어 #키티 #산리오 #베이비쓰리 #랜덤깡 #인형뽑기 #양도 #도라 #노미 #인형 #베쓰",
-      "✨와룡룡이랑 카시트✨#와룡룡 #카시트 #두두 #무드등 #신상 #루루 #피규어 #키티 #산리오 #베이비쓰리 #랜덤깡 #인형뽑기 #양도 #도라 #노미 #인형 #베쓰 #장난감 #지이모",
-      "✨산리오 특집✨#쿠로미 #유나 #달림 #무드등 #신상 #루루 #피규어 #키티 #산리오 #베이비쓰리 #랜덤깡 #인형뽑기 #양도 #도라 #노미 #인형 #베쓰 #장난감 #지이모 #미주안"
-     ]
-    },
-    "en": {
-     "query": "kitty mood light",
-     "region": "US",
-     "count": 25,
-     "views": 254275,
-     "earliest": "2026-07-07",
-     "titles": [
-      "I Turned a Hello Kitty Drink Case into a C Mood Light! 💗✨ #HelloKitty #Sanrio #DIY #Daiso",
-      "He Added Mood Lights to the Cat House — Now It Looks Haunted! 😂🐱",
-      "11-Minute Toy Unboxing |Hello Kitty Pool Party Mood Light | Sanrio Cinnamoroll |Building Block Robot"
-     ]
-    },
-    "lead_days": -3,
     "verdict": "simultaneous"
    }
   }
