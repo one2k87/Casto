@@ -1,0 +1,16 @@
+{
+ "kind": "office_voice",
+ "series": "voice_restorer",
+ "model": "eleven_v4",
+ "design_model": "eleven_ttv_v3",
+ "voice_prefix": "VR - ",
+ "note": "오하나 목소리 미리듣기 3개(저장 안 함). 대표가 고르면 ep01_1의 pick 번호를 바꾼다",
+ "preview_only": true,
+ "roles": {
+  "hana": {
+   "design": "A Korean woman in her mid 20s with a bright, light, clear and quick voice, friendly and curious, a young engineer speaking naturally to a senior colleague, close-microphone studio quality. Native Korean speaker.",
+   "sample": "선배, 이거 보세요. 음정은 구십구 퍼센트 일치인데요. 이상하네, 왜 아니라고 하지? 파형도 맞고 속도도 맞아요. 제가 한 번만 더 돌려 볼게요. 아, 잠깐만요. 방금 여기, 소리가 조금 달랐어요. 들으셨어요?"
+  }
+ },
+ "lines": []
+}

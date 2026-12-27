@@ -1,0 +1,56 @@
+{
+ "sfx": [
+  {
+   "id": "speaker_hum",
+   "text": "studio monitor speaker faint electrical hum, very close, quiet room",
+   "sec": 3
+  },
+  {
+   "id": "kids_room_night",
+   "text": "quiet bedroom at night, wall clock ticking softly, distant street, no voices",
+   "sec": 5
+  },
+  {
+   "id": "cloth_crouch",
+   "text": "person in knit sweater crouching down, soft cloth rustle and knee on wooden floor, close",
+   "sec": 2
+  },
+  {
+   "id": "plush_squeeze",
+   "text": "small hands squeezing an old plush toy, soft fabric sound, close",
+   "sec": 1.5
+  },
+  {
+   "id": "quilt_pat",
+   "text": "gentle slow rhythmic patting on a thick cotton quilt, warm room",
+   "sec": 4
+  },
+  {
+   "id": "typing",
+   "text": "slow typing of a short line on a mechanical keyboard, then a pause",
+   "sec": 3
+  },
+  {
+   "id": "enter_key",
+   "text": "single firm press of the enter key, close",
+   "sec": 1
+  },
+  {
+   "id": "door_booth",
+   "text": "heavy soundproof studio door opening softly, room tone changes",
+   "sec": 2.5
+  },
+  {
+   "id": "analysis_beep",
+   "text": "soft digital confirmation beep of audio analysis software",
+   "sec": 1
+  }
+ ],
+ "music": [
+  {
+   "id": "ep1_score",
+   "prompt": "Instrumental Korean drama underscore, 75 seconds. Sparse intimate felt piano playing a simple lullaby-like motif in the mid register, quiet at first; soft strings enter at 25 seconds; a warm nostalgic lift from 40 to 55 seconds; then thin to a single held string note and stop suddenly at 70 seconds. Audible on phone speakers, no deep sub bass, no drums, no vocals.",
+   "sec": 75
+  }
+ ]
+}

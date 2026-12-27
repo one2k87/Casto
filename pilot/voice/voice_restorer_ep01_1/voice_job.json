@@ -1,0 +1,45 @@
+{
+ "kind": "office_voice",
+ "series": "voice_restorer",
+ "model": "eleven_v4",
+ "design_model": "eleven_ttv_v3",
+ "voice_prefix": "VR - ",
+ "note": "1-1편. E04·E10·E13은 영상 소리를 voice/rec/에 넣으면 목소리 바꾸기로 덮어쓴다. 실행하면 hana를 저장(자리 1개)하므로 미리듣기로 고른 뒤에만 실행",
+ "roles": {
+  "seohae": {
+   "design": "A Korean woman in her late 40s with a low, calm, quiet and precise voice, slightly husky, speaks in short sentences with restrained emotion, intimate close-microphone studio quality. Native Korean speaker.",
+   "sample": "저는 세상을 떠난 사람의 목소리를 되살립니다. 녹음 파일이 몇 초만 남아 있어도 괜찮아요. 다만 한 가지는 지킵니다. 그 사람이 하지 않았을 말은, 만들지 않아요. 그게 제 일의 원칙입니다."
+  },
+  "halmoni": {
+   "design": "A Korean grandmother in her late 70s with a soft, warm, slightly thin and shaky voice, affectionate and slow, like talking to a grandchild. Native Korean speaker.",
+   "sample": "우리 강아지, 밥은 먹었어? 추운데 옷 따뜻하게 입고 다녀야지. 할머니는 괜찮아. 너만 잘 지내면 돼. 오늘도 고생 많았어, 우리 아가. 얼른 자라, 자장 자장."
+  },
+  "hana": {
+   "design": "A Korean woman in her mid 20s with a bright, light, clear and quick voice, friendly and curious, a young engineer speaking naturally to a senior colleague, close-microphone studio quality. Native Korean speaker.",
+   "sample": "선배, 이거 보세요. 음정은 구십구 퍼센트 일치인데요. 이상하네, 왜 아니라고 하지? 파형도 맞고 속도도 맞아요. 제가 한 번만 더 돌려 볼게요. 아, 잠깐만요. 방금 여기, 소리가 조금 달랐어요. 들으셨어요?",
+   "pick": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "E04",
+   "who": "hana",
+   "text": "[whispering quickly] 음정은 구십구 퍼센트 일치인데요."
+  },
+  {
+   "id": "E10",
+   "who": "seohae",
+   "text": "[softly] 할머니는... 어떻게 불렀어?"
+  },
+  {
+   "id": "E13",
+   "who": "seohae",
+   "text": "[quiet, warm] 가사를... 틀리게 부르셨구나."
+  },
+  {
+   "id": "E16",
+   "who": "halmoni",
+   "text": "[humming softly, affectionate] 자장자장... 우리 강아지... 꼬리도 자라..."
+  }
+ ]
+}
