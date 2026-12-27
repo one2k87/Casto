@@ -1,0 +1,36 @@
+{
+ "_usage": [
+  {
+   "tag": "시작",
+   "count": 4006,
+   "limit": 75267,
+   "slots": 9
+  },
+  {
+   "tag": "끝",
+   "count": 4006,
+   "limit": 75267,
+   "slots": 9
+  }
+ ],
+ "tape_start": "86804dbd0450",
+ "booth": "176657cd9d7a",
+ "headphone_off": "1bcea106b54a",
+ "fader": "fb5a2c364288",
+ "night_room": "57433678ef03",
+ "safe_open": "4b86fd1dda0d",
+ "wedding": "48fcb7af372b",
+ "parrot": "c68908e103ff",
+ "counsel": "81e45be8f23f",
+ "paper": "895d57e655ff",
+ "kettle": "7783a763fd32",
+ "phone_fire": "47a36751c9b4",
+ "glass": "1b863c7563c3",
+ "heartbeat": "601d89f37871",
+ "riser": "d2c44caa1094",
+ "hit": "e451d33075b4",
+ "whoosh": "dd0f90e75404",
+ "knock": "982d9ad29a79",
+ "score_a": "6462d48ebcd8",
+ "_fails": []
+}
