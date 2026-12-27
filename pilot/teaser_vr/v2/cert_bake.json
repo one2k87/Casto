@@ -1,0 +1,70 @@
+{
+ "image": "../Casto/pilot/teaser_vr/v2/img/S5_0.png",
+ "out": "../Casto/pilot/teaser_vr/v2/img/cert_bake.png",
+ "items": [
+  {
+   "text": "표 창 장",
+   "font": "assets/fonts/NanumGothic-Bold.ttf",
+   "quad": [
+    [
+     251.7,
+     427.8
+    ],
+    [
+     545.5,
+     445.4
+    ],
+    [
+     544.6,
+     565.7
+    ],
+    [
+     251.6,
+     555.7
+    ]
+   ],
+   "color": [
+    46,
+    40,
+    34
+   ],
+   "pad": 0.03,
+   "ink": 0.88,
+   "blur": 0.6,
+   "grain": 5,
+   "jitter": 0
+  },
+  {
+   "text": "2006",
+   "font": "assets/fonts/NanumGothic-Bold.ttf",
+   "quad": [
+    [
+     335.8,
+     810.0
+    ],
+    [
+     458.6,
+     807.8
+    ],
+    [
+     458.2,
+     869.0
+    ],
+    [
+     335.6,
+     872.8
+    ]
+   ],
+   "color": [
+    60,
+    52,
+    44
+   ],
+   "pad": 0.03,
+   "ink": 0.88,
+   "blur": 0.6,
+   "grain": 5,
+   "jitter": 0
+  }
+ ]
+}

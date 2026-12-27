@@ -1,0 +1,38 @@
+{
+ "image": "../Casto/pilot/teaser_vr/v2/img/S1_0.png",
+ "out": "../Casto/pilot/teaser_vr/v2/img/memo_bake.png",
+ "items": [
+  {
+   "text": "서해야, 미안해.",
+   "font": "assets/fonts/NanumPenScript-Regular.ttf",
+   "quad": [
+    [
+     169.4,
+     665.4
+    ],
+    [
+     582.7,
+     663.1
+    ],
+    [
+     585.6,
+     822.3
+    ],
+    [
+     170.2,
+     824.1
+    ]
+   ],
+   "color": [
+    38,
+    42,
+    78
+   ],
+   "pad": 0.03,
+   "ink": 0.88,
+   "blur": 0.6,
+   "grain": 5,
+   "jitter": 0.03
+  }
+ ]
+}

@@ -195,8 +195,8 @@
    "len": 0.8,
    "waves": [
     {
-     "src": "$L/L07.wav",
-     "delay": -1.6,
+     "src": "audio/L07b.wav",
+     "delay": -1.0,
      "y": 540,
      "color": [
       159,
@@ -311,7 +311,13 @@
   {
    "file": "$L/L07.wav",
    "at": "pass+0.35",
-   "lufs": -18
+   "dur": 0.95,
+   "lufs": -22
+  },
+  {
+   "file": "audio/L07b.wav",
+   "at": "whisper+0.25",
+   "lufs": -16
   },
   {
    "file": "$L/L08.wav",
@@ -589,8 +595,8 @@
    "text": "남편이요"
   },
   {
-   "at": "whisper+0.05",
-   "len": 2.0,
+   "at": "whisper+0.3",
+   "len": 1.95,
    "text": "아내를… 막아 주세요"
   },
   {

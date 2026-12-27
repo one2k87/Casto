@@ -1,0 +1,38 @@
+{
+ "image": "../Casto/pilot/teaser_vr/v2/img/S2_1.png",
+ "out": "../Casto/pilot/teaser_vr/v2/img/note_bake.png",
+ "items": [
+  {
+   "text": "아내를\n막아 주세요.",
+   "font": "assets/fonts/Gaegu-Regular.ttf",
+   "quad": [
+    [
+     292.0,
+     517.1
+    ],
+    [
+     538.6,
+     545.3
+    ],
+    [
+     509.2,
+     737.5
+    ],
+    [
+     266.9,
+     703.4
+    ]
+   ],
+   "color": [
+    34,
+    34,
+    40
+   ],
+   "pad": 0.03,
+   "ink": 0.95,
+   "blur": 0.6,
+   "grain": 5,
+   "jitter": 0.05
+  }
+ ]
+}
