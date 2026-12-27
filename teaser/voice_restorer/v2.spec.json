@@ -1,0 +1,687 @@
+{
+ "out": "목소리복원사_티저_v2.mp4",
+ "paths": {
+  "C": "/mnt/user-data/uploads/SolvUp_Workspace/Casto/pilot/teaser_vr/clips",
+  "L": "/mnt/user-data/uploads/SolvUp_Workspace/Casto/pilot/voice/voice_restorer_teaser/voice/lines"
+ },
+ "shots": [
+  {
+   "id": "wave",
+   "type": "wave",
+   "len": 2.6,
+   "waves": [
+    {
+     "src": "$L/L01.wav",
+     "delay": 0.3,
+     "y": 600,
+     "color": [
+      190,
+      214,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eye",
+   "type": "clip",
+   "len": 1.7,
+   "src": "clips/F1.mp4",
+   "ss": 0.8
+  },
+  {
+   "id": "booth",
+   "type": "clip",
+   "len": 2.4,
+   "src": "clips/F2.mp4",
+   "ss": 0.6
+  },
+  {
+   "id": "safe",
+   "type": "clip",
+   "len": 2.1,
+   "src": "$C/s05.mp4",
+   "ss": 1.6
+  },
+  {
+   "id": "child",
+   "type": "clip",
+   "len": 1.9,
+   "src": "$C/s04.mp4",
+   "ss": 2.0
+  },
+  {
+   "id": "bride",
+   "type": "clip",
+   "len": 2.7,
+   "src": "$C/s06.mp4",
+   "ss": 3.0
+  },
+  {
+   "id": "parrot",
+   "type": "clip",
+   "len": 1.4,
+   "src": "$C/s07.mp4",
+   "ss": 5.6
+  },
+  {
+   "id": "card1",
+   "type": "card",
+   "len": 1.7,
+   "src": "img/S4_0.png",
+   "lines": [
+    "죽은 사람의 목소리만",
+    "되살린다"
+   ]
+  },
+  {
+   "id": "ask",
+   "type": "clip",
+   "len": 2.3,
+   "src": "clips/F3.mp4",
+   "ss": 0.45
+  },
+  {
+   "id": "hus",
+   "type": "clip",
+   "len": 1.4,
+   "src": "clips/F3.mp4",
+   "ss": 5.25
+  },
+  {
+   "id": "memo",
+   "type": "still",
+   "len": 1.5,
+   "src": "img/memo_bake.png",
+   "zoom": [
+    1,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "id": "badge",
+   "type": "still",
+   "len": 1.1,
+   "src": "test/badge_bake.png",
+   "zoom": [
+    1,
+    1.05
+   ],
+   "focus": [
+    0.55,
+    0.53
+   ]
+  },
+  {
+   "id": "scar",
+   "type": "clip",
+   "len": 2.0,
+   "src": "clips/F4b.mp4",
+   "ss": 1.7
+  },
+  {
+   "id": "card2",
+   "type": "card",
+   "len": 1.7,
+   "src": "img/S4_1.png",
+   "lines": [
+    "살아 있는 남자의",
+    "목소리를 주문했다"
+   ]
+  },
+  {
+   "id": "pass",
+   "type": "clip",
+   "len": 1.4,
+   "src": "clips/F5.mp4",
+   "ss": 0.3
+  },
+  {
+   "id": "whisper",
+   "type": "clip",
+   "len": 2.4,
+   "src": "clips/F5.mp4",
+   "ss": 5.2
+  },
+  {
+   "id": "note",
+   "type": "still",
+   "len": 1.3,
+   "src": "img/note_bake.png",
+   "zoom": [
+    1,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.48
+   ]
+  },
+  {
+   "id": "cert",
+   "type": "still",
+   "len": 0.9,
+   "src": "img/cert_bake.png",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "id": "sign",
+   "type": "still",
+   "len": 1.3,
+   "src": "img/sign_bake.png",
+   "zoom": [
+    1,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "two",
+   "type": "wave",
+   "len": 0.8,
+   "waves": [
+    {
+     "src": "$L/L07.wav",
+     "delay": -1.6,
+     "y": 540,
+     "color": [
+      159,
+      195,
+      255
+     ]
+    },
+    {
+     "src": "$L/L01.wav",
+     "delay": -0.2,
+     "y": 740,
+     "color": [
+      255,
+      143,
+      107
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "type": "clip",
+   "len": 1.8,
+   "src": "clips/F7.mp4",
+   "ss": 0.7
+  },
+  {
+   "id": "black",
+   "type": "black",
+   "len": 0.7
+  },
+  {
+   "id": "why",
+   "type": "clip",
+   "len": 4.2,
+   "src": "clips/F6b.mp4",
+   "ss": 1.0
+  },
+  {
+   "id": "title",
+   "type": "title",
+   "len": 3.0,
+   "src": "img/S4_1.png",
+   "title": "목소리 복원사",
+   "tag": [
+    "고인이 하지 않은 말은,",
+    "만들지 않습니다."
+   ],
+   "credit": "숏드라마 · 플롯가든 Plot Garden",
+   "ai": "AI로 만든 영상과 목소리가 들어 있습니다"
+  },
+  {
+   "id": "door",
+   "type": "still",
+   "len": 3.6,
+   "src": "img/S6_0.png",
+   "zoom": [
+    1,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "fade_in": 0.25,
+   "gain": 1.15
+  },
+  {
+   "id": "end",
+   "type": "black",
+   "len": 0.4
+  }
+ ],
+ "lines": [
+  {
+   "file": "$L/L01.wav",
+   "at": "wave+0.3"
+  },
+  {
+   "file": "$L/L02.wav",
+   "at": "booth+0.1"
+  },
+  {
+   "file": "$L/L03.wav",
+   "at": "child+-0.05",
+   "dur": 2.1,
+   "fo": 0.5,
+   "lufs": -20,
+   "af": "aecho=0.6:0.5:60:0.25"
+  },
+  {
+   "file": "$L/L04.wav",
+   "at": "bride+0.05",
+   "af": "aecho=0.7:0.6:40:0.2"
+  },
+  {
+   "file": "$L/L05.wav",
+   "at": "parrot+0.05"
+  },
+  {
+   "file": "audio/L06.wav",
+   "at": "ask",
+   "ss": 0.45,
+   "dur": 2.3
+  },
+  {
+   "file": "audio/L06.wav",
+   "at": "hus",
+   "ss": 5.25,
+   "dur": 1.4
+  },
+  {
+   "file": "$L/L07.wav",
+   "at": "pass+0.35",
+   "lufs": -18
+  },
+  {
+   "file": "$L/L08.wav",
+   "at": "cert+0.3",
+   "hp": 350,
+   "lp": 3300,
+   "lufs": -17
+  },
+  {
+   "file": "audio/L09.wav",
+   "at": "why",
+   "ss": 1.0,
+   "dur": 4.2
+  },
+  {
+   "file": "audio/L10.wav",
+   "at": "door+0.75",
+   "lufs": -17
+  }
+ ],
+ "sfx": [
+  {
+   "file": "audio/sfx/tape_start.mp3",
+   "at": "wave",
+   "peak": -14,
+   "dur": 2.6
+  },
+  {
+   "file": "audio/sfx/booth.mp3",
+   "at": "wave+1",
+   "peak": -26
+  },
+  {
+   "file": "audio/sfx/hit.mp3",
+   "at": "eye+0.7",
+   "peak": -9,
+   "dur": 1.6,
+   "fo": 0.8
+  },
+  {
+   "file": "audio/sfx/heartbeat.mp3",
+   "at": "eye+0.6",
+   "peak": -12,
+   "dur": 1.3
+  },
+  {
+   "file": "audio/sfx/fader.mp3",
+   "at": "booth",
+   "peak": -16
+  },
+  {
+   "file": "audio/sfx/booth.mp3",
+   "at": "booth",
+   "peak": -28
+  },
+  {
+   "file": "audio/sfx/safe_open.mp3",
+   "at": "safe",
+   "peak": -10
+  },
+  {
+   "file": "audio/sfx/night_room.mp3",
+   "at": "child",
+   "peak": -22
+  },
+  {
+   "file": "audio/sfx/wedding.mp3",
+   "at": "bride",
+   "peak": -16,
+   "dur": 2.8,
+   "fo": 0.5
+  },
+  {
+   "file": "audio/sfx/parrot.mp3",
+   "at": "parrot+0.15",
+   "peak": -15,
+   "dur": 1.4
+  },
+  {
+   "file": "audio/sfx/whoosh.mp3",
+   "at": "card1+-0.3",
+   "peak": -12
+  },
+  {
+   "file": "audio/sfx/hit.mp3",
+   "at": "card1+0.02",
+   "peak": -6
+  },
+  {
+   "file": "audio/sfx/counsel.mp3",
+   "at": "ask",
+   "peak": -24
+  },
+  {
+   "file": "audio/sfx/paper.mp3",
+   "at": "memo",
+   "peak": -10
+  },
+  {
+   "file": "audio/sfx/whoosh.mp3",
+   "at": "badge+-0.15",
+   "peak": -18,
+   "dur": 0.8
+  },
+  {
+   "file": "audio/sfx/heartbeat.mp3",
+   "at": "badge+0.2",
+   "peak": -8,
+   "dur": 2.9
+  },
+  {
+   "file": "audio/sfx/riser.mp3",
+   "at": "scar+-1.4",
+   "peak": -13,
+   "dur": 3.4,
+   "fo": 0.05
+  },
+  {
+   "file": "audio/sfx/hit.mp3",
+   "at": "card2",
+   "peak": -6
+  },
+  {
+   "file": "audio/sfx/kettle.mp3",
+   "at": "pass",
+   "peak": -20,
+   "dur": 5,
+   "fo": 0.05
+  },
+  {
+   "file": "audio/sfx/paper.mp3",
+   "at": "pass+0.3",
+   "peak": -15
+  },
+  {
+   "file": "audio/sfx/paper.mp3",
+   "at": "note",
+   "peak": -10
+  },
+  {
+   "file": "audio/sfx/hit.mp3",
+   "at": "cert",
+   "peak": -10,
+   "dur": 0.9
+  },
+  {
+   "file": "audio/sfx/phone_fire.mp3",
+   "at": "cert",
+   "peak": -14,
+   "dur": 5,
+   "fo": 0.05
+  },
+  {
+   "file": "audio/sfx/whoosh.mp3",
+   "at": "sign+-0.1",
+   "peak": -14
+  },
+  {
+   "file": "audio/sfx/whoosh.mp3",
+   "at": "two+-0.1",
+   "peak": -14
+  },
+  {
+   "file": "audio/sfx/glass.mp3",
+   "at": "fire+0.55",
+   "peak": -4,
+   "dur": 1.25,
+   "fo": 0.02
+  },
+  {
+   "file": "clips/F7.mp4",
+   "ss": 0.7,
+   "dur": 1.8,
+   "at": "fire",
+   "peak": -7,
+   "fo": 0.02
+  },
+  {
+   "file": "audio/sfx/booth.mp3",
+   "at": "why",
+   "peak": -22,
+   "dur": 4.2
+  },
+  {
+   "file": "audio/sfx/hit.mp3",
+   "at": "title",
+   "peak": -3,
+   "dur": 3.4,
+   "fo": 1
+  },
+  {
+   "file": "audio/sfx/riser.mp3",
+   "at": "why+3.0",
+   "peak": -14,
+   "ss": 2.8,
+   "dur": 1.2,
+   "fo": 0.02
+  },
+  {
+   "file": "audio/music/score_a.mp3",
+   "ss": 0.0,
+   "dur": 4.2,
+   "at": "title+0.25",
+   "peak": -8,
+   "fi": 0.05,
+   "fo": 1.4
+  },
+  {
+   "file": "audio/sfx/night_room.mp3",
+   "at": "door",
+   "peak": -26
+  },
+  {
+   "file": "audio/sfx/knock.mp3",
+   "at": "door+0.1",
+   "peak": -9,
+   "dur": 2.2
+  },
+  {
+   "file": "audio/sfx/hit.mp3",
+   "at": "door+3.3",
+   "peak": -9,
+   "dur": 0.6
+  }
+ ],
+ "caps": [
+  {
+   "at": "wave+0.5",
+   "len": 0.95,
+   "text": "서해야…",
+   "y": 820,
+   "size": 52
+  },
+  {
+   "at": "wave+1.8",
+   "len": 0.8,
+   "text": "서해야… 미안해.",
+   "y": 820,
+   "size": 52
+  },
+  {
+   "at": "booth+0.1",
+   "len": 1.0,
+   "text": "저는"
+  },
+  {
+   "at": "booth+1.1",
+   "len": 3.3,
+   "text": "세상을 떠난 사람의 목소리를\n되살립니다"
+  },
+  {
+   "at": "child+0.1",
+   "len": 1.75,
+   "text": "자장, 자장…",
+   "y": 960
+  },
+  {
+   "at": "bride+0.05",
+   "len": 2.6,
+   "text": "너는… 내 자랑이었다"
+  },
+  {
+   "at": "parrot+0.35",
+   "len": 1.0,
+   "text": "밥 먹었어?"
+  },
+  {
+   "at": "ask+0.25",
+   "len": 2.0,
+   "text": "살아 있는 사람 목소리도 되나요?"
+  },
+  {
+   "at": "hus+0.2",
+   "len": 1.15,
+   "text": "남편이요"
+  },
+  {
+   "at": "whisper+0.05",
+   "len": 2.0,
+   "text": "아내를… 막아 주세요"
+  },
+  {
+   "at": "cert+0.55",
+   "len": 1.6,
+   "text": "불이 났어요…"
+  },
+  {
+   "at": "two",
+   "len": 1.0,
+   "text": "여기요, 빨리요!"
+  },
+  {
+   "at": "why+0.3",
+   "len": 0.95,
+   "text": "왜"
+  },
+  {
+   "at": "why+1.35",
+   "len": 2.2,
+   "text": "살아 있는 사람의 목소리가\n필요하죠?"
+  },
+  {
+   "at": "door+0.9",
+   "len": 0.9,
+   "text": "나야",
+   "y": 960
+  },
+  {
+   "at": "door+2.3",
+   "len": 1.1,
+   "text": "문 열어 줘",
+   "y": 960
+  }
+ ],
+ "music": {
+  "file": "audio/music/score_a.mp3",
+  "at": 1.6,
+  "peak": -7,
+  "duck": 7,
+  "auto": [
+   [
+    "wave",
+    0
+   ],
+   [
+    "card1",
+    0
+   ],
+   [
+    "card1+0.1",
+    2
+   ],
+   [
+    "fire+1.75",
+    3
+   ],
+   [
+    "black",
+    -99
+   ],
+   [
+    "why",
+    -99
+   ],
+   [
+    "why+0.3",
+    -4
+   ],
+   [
+    "title",
+    -2
+   ],
+   [
+    "title+0.1",
+    3
+   ],
+   [
+    "title+2.6",
+    0
+   ],
+   [
+    "door+0.2",
+    -99
+   ]
+  ]
+ },
+ "mute": [
+  [
+   "black",
+   "why"
+  ]
+ ]
+}

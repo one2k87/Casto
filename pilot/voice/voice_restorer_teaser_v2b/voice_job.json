@@ -1,0 +1,31 @@
+{
+ "kind": "office_voice",
+ "series": "voice_restorer",
+ "note": "재훈 L07 다시 — 「아내를」이 「하늘을」로 들려서 발음 또렷한 3가지",
+ "model": "eleven_v4",
+ "design_model": "eleven_ttv_v3",
+ "voice_prefix": "VR - ",
+ "roles": {
+  "jaehoon": {
+   "design": "A Korean man around 60 with a warm, low baritone voice, gentle and sincere, slightly tired, speaks slowly. Native Korean speaker.",
+   "sample": "괜찮아요, 천천히 하세요. 나는 그 사람이 내 목소리 뒤에 숨지 않았으면 좋겠어요. 미안하다는 말은 자기 목소리로 해야 하는 거니까요. 그 말을 꼭 전해 주세요."
+  }
+ },
+ "lines": [
+  {
+   "id": "L07a",
+   "who": "jaehoon",
+   "text": "[quiet, urgent] 제 아내를, 막아 주세요."
+  },
+  {
+   "id": "L07b",
+   "who": "jaehoon",
+   "text": "[low hoarse voice, clearly articulated] 아내를... 막아 주세요."
+  },
+  {
+   "id": "L07c",
+   "who": "jaehoon",
+   "text": "[pleading softly] 아내를 막아 주세요."
+  }
+ ]
+}
