@@ -1,1 +1,1 @@
-pilot/voice/voice_restorer_teaser_v2b pilot/voice/voice_restorer_teaser_v2b/preview.mp4 목소리 복원사 티저 v2 — 재훈 대사 3가지
+pilot/voice/voice_restorer_hana pilot/voice/voice_restorer_hana/preview.mp4 오하나 목소리 후보 3개(미리듣기만, 저장 안 함)
