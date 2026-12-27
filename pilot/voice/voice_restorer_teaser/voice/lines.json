@@ -79,9 +79,10 @@
    "who": "seohae",
    "say": "[low, questioning] 왜... 살아 있는 사람의 목소리가 필요하죠?",
    "file": "lines/L09.wav",
-   "dur": 3.57,
+   "dur": 7.988,
    "start": 27.04,
-   "end": 30.48
+   "end": 30.48,
+   "source": "연기+목소리 바꾸기"
   }
  ]
 }
