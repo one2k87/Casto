@@ -1,1 +1,1 @@
-pilot/voice/momto_sample01 pilot/voice/momto_sample01/preview.mp4 Momto(깨알) 목소리 미리듣기만 — 해설·깨알(작은 생명체)·품 여성·품 남성 x 3
+pilot/voice/voice_restorer_teaser pilot/voice/voice_restorer_teaser/preview.mp4 목소리 복원사 티저 목소리 9줄(서해·정란·재훈·할머니 디자인 + 아빠·엄마 기존)
