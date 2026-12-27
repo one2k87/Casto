@@ -1,0 +1,35 @@
+{
+ "sig": "6cf9e549b569",
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "id": "L06",
+   "who": "jeongran",
+   "say": "살아 있는 사람 목소리도 되나요? 남편이요.",
+   "file": "lines/L06.wav",
+   "dur": 7.988,
+   "start": 0.0,
+   "end": 3.68,
+   "source": "연기+목소리 바꾸기"
+  },
+  {
+   "id": "L09",
+   "who": "seohae",
+   "say": "왜, 살아 있는 사람의 목소리가 필요하죠?",
+   "file": "lines/L09.wav",
+   "dur": 7.988,
+   "start": 3.68,
+   "end": 6.88,
+   "source": "연기+목소리 바꾸기"
+  },
+  {
+   "id": "L10",
+   "who": "jaehoon",
+   "say": "[calm, close to the microphone, warm but unsettling] 나야... [pause] 문 열어 줘.",
+   "file": "lines/L10.wav",
+   "dur": 2.75,
+   "start": 6.88,
+   "end": 9.6
+  }
+ ]
+}
