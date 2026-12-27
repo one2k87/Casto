@@ -1,0 +1,33 @@
+{
+ "sig": "d87a25baee58",
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "id": "L07a",
+   "who": "jaehoon",
+   "say": "[quiet, urgent] 제 아내를, 막아 주세요.",
+   "file": "lines/L07a.wav",
+   "dur": 2.53,
+   "start": 0.0,
+   "end": 2.56
+  },
+  {
+   "id": "L07b",
+   "who": "jaehoon",
+   "say": "[low hoarse voice, clearly articulated] 아내를... 막아 주세요.",
+   "file": "lines/L07b.wav",
+   "dur": 1.8,
+   "start": 2.56,
+   "end": 4.36
+  },
+  {
+   "id": "L07c",
+   "who": "jaehoon",
+   "say": "[pleading softly] 아내를 막아 주세요.",
+   "file": "lines/L07c.wav",
+   "dur": 2.63,
+   "start": 4.36,
+   "end": 6.96
+  }
+ ]
+}
