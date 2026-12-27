@@ -1,0 +1,101 @@
+{
+ "sfx": [
+  {
+   "id": "tape_start",
+   "text": "old cassette recorder play button pressed with a click, then soft tape hiss and faint crackle",
+   "sec": 4
+  },
+  {
+   "id": "booth",
+   "text": "quiet sound-proof recording studio room tone, faint equipment hum and computer fan, close",
+   "sec": 6
+  },
+  {
+   "id": "headphone_off",
+   "text": "studio headphones pulled off the head quickly, plastic creak and soft cloth rustle, close",
+   "sec": 1.5
+  },
+  {
+   "id": "fader",
+   "text": "hand sliding a mixing console fader and pressing two small buttons, close",
+   "sec": 1.5
+  },
+  {
+   "id": "night_room",
+   "text": "child sleeping softly breathing in a quiet bedroom at night, faint wall clock ticking",
+   "sec": 3.5
+  },
+  {
+   "id": "safe_open",
+   "text": "electronic voice lock beep, heavy steel safe bolts unlocking with a clunk, door creaking open",
+   "sec": 2.5
+  },
+  {
+   "id": "wedding",
+   "text": "large quiet wedding hall reverb, guests holding their breath, one soft sniffle",
+   "sec": 3.5
+  },
+  {
+   "id": "parrot",
+   "text": "parrot shaking its feathers and claws gripping a metal bird cage, small cage rattle",
+   "sec": 2
+  },
+  {
+   "id": "counsel",
+   "text": "quiet small office room, distant city traffic through a closed window, a wall clock",
+   "sec": 6
+  },
+  {
+   "id": "paper",
+   "text": "sheet of paper slid slowly across a wooden table, close",
+   "sec": 1.5
+  },
+  {
+   "id": "kettle",
+   "text": "kettle beginning to whistle in another room of a small apartment, muffled, tension rising",
+   "sec": 5
+  },
+  {
+   "id": "phone_fire",
+   "text": "old emergency telephone call line static and crackle with a distant house fire roaring behind",
+   "sec": 5
+  },
+  {
+   "id": "glass",
+   "text": "large third floor window glass bursting from heat and shattering onto pavement, dramatic, close",
+   "sec": 3
+  },
+  {
+   "id": "heartbeat",
+   "text": "slow tense human heartbeat, close, clearly audible thump with a soft click, on phone speakers",
+   "sec": 4
+  },
+  {
+   "id": "riser",
+   "text": "cinematic suspense riser, bowed metal and rising strings growing louder, cut off abruptly at the end",
+   "sec": 4
+  },
+  {
+   "id": "hit",
+   "text": "cinematic trailer impact, deep boom with sharp metallic attack and long dark reverb tail",
+   "sec": 3.5
+  },
+  {
+   "id": "whoosh",
+   "text": "short dark cinematic whoosh transition",
+   "sec": 1
+  },
+  {
+   "id": "knock",
+   "text": "three slow knocks on a steel apartment door at night with hallway echo",
+   "sec": 3
+  }
+ ],
+ "music": [
+  {
+   "id": "score_a",
+   "sec": 46,
+   "prompt": "Suspenseful melancholic score for a Korean mystery drama teaser. Starts almost empty with a lonely felt piano motif of four notes and soft tape texture. At 14 seconds a ticking pulse and low cello enter. Strings slowly climb and tension builds until 34 seconds, then a sudden stop. Last seconds: the same four piano notes alone, unresolved. Warm mid-range instruments clearly audible on small phone speakers. Instrumental, no vocals."
+  }
+ ]
+}

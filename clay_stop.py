@@ -548,6 +548,11 @@ def render(shot_path: str, out: str) -> str:
 if __name__ == "__main__":
     if len(sys.argv) != 3:
         raise SystemExit("사용: python clay_stop.py <shot.json> <out.mp4>")
+    if os.path.isdir(sys.argv[1]) and os.path.exists(os.path.join(sys.argv[1], "audio_job.json")):
+        # 티저 효과음·음악(teaser_audio.py, 2026-12-27) — 결과는 <dir>/voice/ 로 커밋된다.
+        import teaser_audio
+        teaser_audio.main(sys.argv[1], sys.argv[2])
+        raise SystemExit(0)
     if os.path.isdir(sys.argv[1]) and os.path.exists(os.path.join(sys.argv[1], "voice_job.json")):
         # 꼬리 마을 사무소 목소리 작업(캐스팅+대사 녹음) — 결과는 <ep>/voice/ 로 이 워크플로가 커밋한다(2026-12-01).
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tailored", "office"))

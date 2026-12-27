@@ -1,1 +1,1 @@
-pilot/voice/voice_restorer_teaser pilot/voice/voice_restorer_teaser/preview.mp4 목소리 복원사 입모양 시험 — Veo 한국어 대사(L09)를 서해 목소리로 바꾸기
+pilot/voice/voice_restorer_audio pilot/voice/voice_restorer_audio/preview.mp4 목소리 복원사 티저 v2 효과음 18종 + 음악 1곡
