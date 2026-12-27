@@ -1,0 +1,39 @@
+{
+ "kind": "office_voice",
+ "series": "voice_restorer",
+ "note": "「목소리 복원사」 티저 v2 — 화면에 입이 보이는 2줄(정란 L06·서해 L09)은 Veo 한국어 대사를 목소리 바꾸기로, 끝 장면 1줄(재훈 L10)은 새 녹음",
+ "model": "eleven_v4",
+ "design_model": "eleven_ttv_v3",
+ "voice_prefix": "VR - ",
+ "roles": {
+  "seohae": {
+   "design": "A Korean woman in her late 40s with a low, calm, quiet and precise voice, slightly husky, speaks in short sentences with restrained emotion, intimate close-microphone studio quality. Native Korean speaker.",
+   "sample": "저는 세상을 떠난 사람의 목소리를 되살립니다. 녹음 파일이 몇 초만 남아 있어도 괜찮아요. 다만 한 가지는 지킵니다. 그 사람이 하지 않았을 말은, 만들지 않아요. 그게 제 일의 원칙입니다."
+  },
+  "jeongran": {
+   "design": "A Korean woman in her mid 50s, polite formal speech, a soft but tightly controlled voice with a slight tremor of hidden guilt, short sentences, calm and composed. Native Korean speaker.",
+   "sample": "상담 예약하고 왔습니다. 문정란이에요. 오래 걸리지 않을 거예요. 이 메모에 적힌 문장, 이 목소리로 한 번만 들어 볼 수 있을까요. 비용은 상관없습니다. 부탁드립니다."
+  },
+  "jaehoon": {
+   "design": "A Korean man around 60 with a warm, low baritone voice, gentle and sincere, slightly tired, speaks slowly. Native Korean speaker.",
+   "sample": "괜찮아요, 천천히 하세요. 나는 그 사람이 내 목소리 뒤에 숨지 않았으면 좋겠어요. 미안하다는 말은 자기 목소리로 해야 하는 거니까요. 그 말을 꼭 전해 주세요."
+  }
+ },
+ "lines": [
+  {
+   "id": "L06",
+   "who": "jeongran",
+   "text": "살아 있는 사람 목소리도 되나요? 남편이요."
+  },
+  {
+   "id": "L09",
+   "who": "seohae",
+   "text": "왜, 살아 있는 사람의 목소리가 필요하죠?"
+  },
+  {
+   "id": "L10",
+   "who": "jaehoon",
+   "text": "[calm, close to the microphone, warm but unsettling] 나야... [pause] 문 열어 줘."
+  }
+ ]
+}
