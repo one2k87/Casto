@@ -1,0 +1,87 @@
+{
+ "sig": "579b343605d1",
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "id": "L01",
+   "who": "jaehoon",
+   "say": "[softly] 서해야... 미안해.",
+   "file": "lines/L01.wav",
+   "dur": 2.45,
+   "start": 0.0,
+   "end": 2.48
+  },
+  {
+   "id": "L02",
+   "who": "seohae",
+   "say": "[quietly] 저는, 세상을 떠난 사람의 목소리를 되살립니다.",
+   "file": "lines/L02.wav",
+   "dur": 4.44,
+   "start": 2.48,
+   "end": 6.92
+  },
+  {
+   "id": "L03",
+   "who": "halmoni",
+   "say": "[humming softly] 자장 자장, 우리 아가... 잘도 잔다, 우리 강아지...",
+   "file": "lines/L03.wav",
+   "dur": 5.888,
+   "start": 6.92,
+   "end": 12.808
+  },
+  {
+   "id": "L04",
+   "who": "appa",
+   "say": "[warmly, slowly] 너는... 내 자랑이었다.",
+   "file": "lines/L04.wav",
+   "dur": 2.655,
+   "start": 12.808,
+   "end": 15.463
+  },
+  {
+   "id": "L05",
+   "who": "halmoni",
+   "say": "[cheerfully] 밥 먹었어?",
+   "file": "lines/L05.wav",
+   "dur": 1.177,
+   "start": 15.463,
+   "end": 16.64
+  },
+  {
+   "id": "L06",
+   "who": "jeongran",
+   "say": "[politely, hesitant] 살아 있는 사람 목소리도... 되나요? [pause] 남편이요.",
+   "file": "lines/L06.wav",
+   "dur": 4.587,
+   "start": 16.64,
+   "end": 21.227
+  },
+  {
+   "id": "L07",
+   "who": "jaehoon",
+   "say": "[hoarse whisper] [coughs] 아내를... 막아 주세요.",
+   "file": "lines/L07.wav",
+   "dur": 3.268,
+   "start": 21.227,
+   "end": 24.495
+  },
+  {
+   "id": "L08",
+   "who": "eomma",
+   "say": "[panicked, breathless] 불이 났어요... 여기요, 빨리요!",
+   "file": "lines/L08.wav",
+   "dur": 2.545,
+   "start": 24.495,
+   "end": 27.04
+  },
+  {
+   "id": "L09",
+   "who": "seohae",
+   "say": "[low, questioning] 왜... 살아 있는 사람의 목소리가 필요하죠?",
+   "file": "lines/L09.wav",
+   "dur": 3.57,
+   "start": 27.04,
+   "end": 30.48
+  }
+ ]
+}
