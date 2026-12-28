@@ -1,5 +1,5 @@
 {
- "next": 254,
+ "next": 256,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2341,6 +2341,26 @@
    "url": "https://www.coupang.com/np/search?q=%EC%9E%90%EC%84%9D+%EA%B3%84%EB%9F%89%EC%8A%A4%ED%91%BC",
    "hold": true,
    "note": "123번과 같은 물건으로 보임 — 123번으로 캡처"
+  },
+  "254": {
+   "name": "자석 지퍼백",
+   "slug": "",
+   "key": "자석지퍼백",
+   "done": false,
+   "search": "자석 지퍼백",
+   "url": "https://www.coupang.com/np/search?q=%EC%9E%90%EC%84%9D+%EC%A7%80%ED%8D%BC%EB%B0%B1",
+   "hold": true,
+   "note": "144번과 같은 물건으로 보임 — 144번으로 캡처"
+  },
+  "255": {
+   "name": "돼지 코 아이템",
+   "slug": "",
+   "key": "돼지코아이템",
+   "done": false,
+   "search": "돼지 코 아이템",
+   "url": "https://www.coupang.com/np/search?q=%EB%8F%BC%EC%A7%80+%EC%BD%94+%EC%95%84%EC%9D%B4%ED%85%9C",
+   "hold": true,
+   "note": "49번과 같은 물건으로 보임 — 49번으로 캡처"
   }
  }
 }

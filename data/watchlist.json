@@ -1,4 +1,187 @@
 {
+ "egg_dispenser": {
+  "name": "계란 자판기",
+  "search_keyword": "계란 자판기 계란 디스펜서",
+  "en_keyword": "egg dispenser",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "계란 키워드 영상 5개, 채널 5개에서 언급",
+  "category": "50000008",
+  "last_found": "2026-12-29",
+  "first_seen": "2026-12-23",
+  "overseas_cache": {
+   "date": "2026-12-29",
+   "kw": "계란 자판기 계란 디스펜서|egg dispenser",
+   "value": {
+    "ko": {
+     "query": "계란 자판기 계란 디스펜서",
+     "region": "KR",
+     "count": 0,
+     "views": 0,
+     "earliest": null,
+     "titles": []
+    },
+    "en": {
+     "query": "egg dispenser",
+     "region": "US",
+     "count": 25,
+     "views": 16448173,
+     "earliest": "2026-07-08",
+     "titles": [
+      "Make It Easy Egg holder Egg Holder (Plastic) #shorts #viral",
+      "Simple DIY egg incubator from a recycled dispenser water bottle 🐣 #shorts",
+      "Egg Yolk Mixture 🥚 😱"
+     ]
+    },
+    "lead_days": null,
+    "verdict": "unknown"
+   }
+  }
+ },
+ "polygon_measuring_spoon": {
+  "name": "폴리곤 계량 스푼",
+  "search_keyword": "폴리곤 계량스푼 접이식",
+  "en_keyword": "folding measuring spoon",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀템 키워드 영상 24개, 채널 13개에서 언급",
+  "category": "50000008",
+  "last_found": "2026-12-29",
+  "first_seen": "2026-12-18",
+  "overseas_cache": {
+   "date": "2026-12-29",
+   "kw": "폴리곤 계량스푼 접이식|folding measuring spoon",
+   "value": {
+    "ko": {
+     "query": "폴리곤 계량스푼 접이식",
+     "region": "KR",
+     "count": 14,
+     "views": 442811,
+     "earliest": "2026-07-07",
+     "titles": [
+      "디자인 연구소 천재 개발자가 만든 제품",
+      "투자자들도 놀란 접이식 계량스푼",
+      "샤크탱크에 나온 접는 스푼, 진짜 편한 건 펼칠 때 #폴리곤스푼 #계량스푼 #샤크탱크 #주방꿀템"
+     ]
+    },
+    "en": {
+     "query": "folding measuring spoon",
+     "region": "US",
+     "count": 25,
+     "views": 94708600,
+     "earliest": "2026-07-21",
+     "titles": [
+      "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
+      "Rate this invention from 1 to 10!",
+      "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US"
+     ]
+    },
+    "lead_days": -14,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "folding_zipper_bag": {
+  "name": "자석 지퍼백",
+  "search_keyword": "자석 지퍼백 신박한 주방템",
+  "en_keyword": "magnetic zipper bag",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "이런 키워드 영상 6개, 채널 6개에서 언급",
+  "category": "50000008",
+  "last_found": "2026-12-29",
+  "first_seen": "2026-12-29",
+  "overseas_cache": {
+   "date": "2026-12-29",
+   "kw": "자석 지퍼백 신박한 주방템|magnetic zipper bag",
+   "value": {
+    "ko": {
+     "query": "자석 지퍼백 신박한 주방템",
+     "region": "KR",
+     "count": 3,
+     "views": 3311,
+     "earliest": "2026-12-21",
+     "titles": [
+      "간편하게 여닫는 지퍼백, 정말 편리하네요.#자석지퍼백 #지퍼백추천 #주방용품 #주방꿀템 #살림꿀템 #생활용품 #아이디어상품 #쿠팡추천템 #주방필수템 #생활꿀팁 #신박한살림템",
+      "갖다 대면 착! 자석으로 닫히는 신박한 실리콘 지퍼백",
+      "냉장고 정리 이것 하나로 끝!  #자석실리콘보관백 #실리콘지퍼백 #자석지퍼백 #주방정리 #냉장고정리"
+     ]
+    },
+    "en": {
+     "query": "magnetic zipper bag",
+     "region": "US",
+     "count": 25,
+     "views": 165657,
+     "earliest": "2026-07-01",
+     "titles": [
+      "♻️ Tuto Recyclage Facile #DIY ♻️ Coudre Le MINI Sac à Main #ByMélou 🥰",
+      "The Ultimate Concealed Carry Sling Bag? Watchman Blackout and Watchman Small Overview",
+      "Magnets over Zippers (if you know, you know)"
+     ]
+    },
+    "lead_days": 173,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "pig_nose_item": {
+  "name": "돼지 코 아이템",
+  "search_keyword": "주방 돼지 코 실리콘 아이템",
+  "en_keyword": "",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "신박한아이템 키워드 영상 11개, 채널 8개에서 언급",
+  "category": "50000008",
+  "last_found": "2026-12-29",
+  "first_seen": "2026-12-29"
+ },
+ "kitty_mood_light": {
+  "name": "키티 무드등",
+  "search_keyword": "키티 무드등 아이디어상품",
+  "en_keyword": "hello kitty mood light",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "생활꿀템 키워드 영상 10개, 채널 7개에서 언급",
+  "category": "50000004",
+  "last_found": "2026-12-29",
+  "first_seen": "2026-12-29",
+  "overseas_cache": {
+   "date": "2026-12-29",
+   "kw": "키티 무드등 아이디어상품|hello kitty mood light",
+   "value": {
+    "ko": {
+     "query": "키티 무드등 아이디어상품",
+     "region": "KR",
+     "count": 2,
+     "views": 2829,
+     "earliest": "2026-07-23",
+     "titles": [
+      "핸드폰까지 들어주는 신박한 가지 무드등 #무드등 #수면등 #인테리어소품 #생활꿀템 #아이디어상품",
+      "키티 무드등  #아이디어상품 #주방꿀템 #생활꿀템 #신박한아이템 #키티 #무드등 #무드등추천"
+     ]
+    },
+    "en": {
+     "query": "hello kitty mood light",
+     "region": "US",
+     "count": 25,
+     "views": 11190907,
+     "earliest": "2026-07-06",
+     "titles": [
+      "HelloKitty mood test💖 #fyp #cute #kawaii #sanrio #hellokitty #drawing #painting",
+      "I Turned a Hello Kitty Drink Case into a C Mood Light! 💗✨ #HelloKitty #Sanrio #DIY #Daiso",
+      "11-Minute Toy Unboxing |Hello Kitty Pool Party Mood Light | Sanrio Cinnamoroll |Building Block Robot"
+     ]
+    },
+    "lead_days": 17,
+    "verdict": "simultaneous"
+   }
+  }
+ },
  "electric_crepe_maker": {
   "name": "전기 크레페 메이커",
   "search_keyword": "전기 크레페 메이커",
@@ -11,14 +194,14 @@
   "last_found": "2026-12-28",
   "first_seen": "2026-12-15",
   "overseas_cache": {
-   "date": "2026-12-22",
+   "date": "2026-12-29",
    "kw": "전기 크레페 메이커|electric crepe maker",
    "value": {
     "ko": {
      "query": "전기 크레페 메이커",
      "region": "KR",
      "count": 24,
-     "views": 41905,
+     "views": 42402,
      "earliest": "2026-07-30",
      "titles": [
       "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
@@ -30,7 +213,7 @@
      "query": "electric crepe maker",
      "region": "US",
      "count": 25,
-     "views": 41783307,
+     "views": 43035159,
      "earliest": "2026-07-23",
      "titles": [
       "$10 Crepe Machine",
@@ -40,50 +223,6 @@
     },
     "lead_days": 7,
     "verdict": "simultaneous"
-   }
-  }
- },
- "egg_dispenser": {
-  "name": "계란 자판기",
-  "search_keyword": "계란 자판기 보관함",
-  "en_keyword": "egg dispenser",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "제목 반복 표현 B에 '계란' 및 '신박한아이템'으로 채널 4개 이상에서 언급",
-  "category": "50000008",
-  "last_found": "2026-12-28",
-  "first_seen": "2026-12-23",
-  "overseas_cache": {
-   "date": "2026-12-27",
-   "kw": "계란 자판기 보관함|egg dispenser",
-   "value": {
-    "ko": {
-     "query": "계란 자판기 보관함",
-     "region": "KR",
-     "count": 5,
-     "views": 3575,
-     "earliest": "2026-08-01",
-     "titles": [
-      "계란 한 판 사면 늘 둘 데가 없었는데 | 계란 자판기 보관함",
-      "요즘은 계란도 자판기처럼 꺼낸다고?! #쇼핑쇼츠 #꿀템 #신박한아이템",
-      "Akei 모터 퀵코트  광택 코팅제, 화이트샷 얼룩제거제, 계란보관함, 브러쉬"
-     ]
-    },
-    "en": {
-     "query": "egg dispenser",
-     "region": "US",
-     "count": 25,
-     "views": 12852890,
-     "earliest": "2026-07-01",
-     "titles": [
-      "Make It Easy Egg holder Egg Holder (Plastic) #shorts #viral",
-      "Simple DIY egg incubator from a recycled dispenser water bottle 🐣 #shorts",
-      "Egg dispenser #kitchen #reelitfeelit #reelkrofeelkro #reelkrofeel #viral #explore #home"
-     ]
-    },
-    "lead_days": 31,
-    "verdict": "overseas_first"
    }
   }
  },
@@ -488,50 +627,6 @@
   "last_found": "2026-12-26",
   "first_seen": "2026-12-26"
  },
- "polygon_measuring_spoon": {
-  "name": "폴리곤 계량 스푼",
-  "search_keyword": "폴리곤 계량스푼",
-  "en_keyword": "polygon measuring spoon",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "아이디어상품 키워드 영상 4개 / 채널 3개 등장",
-  "category": "50000008",
-  "last_found": "2026-12-25",
-  "first_seen": "2026-12-18",
-  "overseas_cache": {
-   "date": "2026-12-24",
-   "kw": "폴리곤 계량스푼|polygon measuring spoon",
-   "value": {
-    "ko": {
-     "query": "폴리곤 계량스푼",
-     "region": "KR",
-     "count": 13,
-     "views": 451217,
-     "earliest": "2026-07-07",
-     "titles": [
-      "디자인 연구소 천재 개발자가 만든 제품",
-      "투자자들도 놀란 접이식 계량스푼",
-      "샤크탱크에 나온 접는 스푼, 진짜 편한 건 펼칠 때 #폴리곤스푼 #계량스푼 #샤크탱크 #주방꿀템"
-     ]
-    },
-    "en": {
-     "query": "polygon measuring spoon",
-     "region": "US",
-     "count": 25,
-     "views": 103503049,
-     "earliest": "2026-10-15",
-     "titles": [
-      "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
-      "Rate this invention from 1 to 10!",
-      "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US"
-     ]
-    },
-    "lead_days": -100,
-    "verdict": "korea_first"
-   }
-  }
- },
  "mini_ramen_pot": {
   "name": "초미니 라면포트",
   "search_keyword": "초미니 라면포트",
@@ -705,138 +800,6 @@
     },
     "lead_days": 10,
     "verdict": "simultaneous"
-   }
-  }
- },
- "minced_garlic_press": {
-  "name": "마늘 다지기",
-  "search_keyword": "마늘 다지기 수동 프레스",
-  "en_keyword": "garlic press",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "130",
-  "evidence": "마늘 키워드 영상 5개, 채널 5개 등장 및 [제품번호 130] 표기 확인",
-  "category": "50000008",
-  "last_found": "2026-12-23",
-  "first_seen": "2026-12-23",
-  "overseas_cache": {
-   "date": "2026-12-23",
-   "kw": "마늘 다지기 수동 프레스|garlic press",
-   "value": {
-    "ko": {
-     "query": "마늘 다지기 수동 프레스",
-     "region": "KR",
-     "count": 14,
-     "views": 16521,
-     "earliest": "2026-06-30",
-     "titles": [
-      "마늘 다지기 이렇게 편하다고? #또샀템 #마늘다지기 #수동마늘다지기 #주방꿀템 #생활꿀템 #주방용품",
-      "마늘 다질 때 손 냄새 안 배는 법, 수동 마늘 다지기",
-      "소량 다질 때 딱 좋은 미니 마늘 다지기🧄 #마늘다지기 #미니마늘다지기 #수동마늘다지기 #마늘다지기도구 #마늘다지기프레스 #살림하는숙이"
-     ]
-    },
-    "en": {
-     "query": "garlic press",
-     "region": "US",
-     "count": 25,
-     "views": 20837071,
-     "earliest": "2026-07-19",
-     "titles": [
-      "Lots of choco Balls Crushing & Garlic Press Satisfying & relaxing Shorts #shorts #chocolate",
-      "Satisfying Water Beads Crushing With Garlic Press - So Relaxing & Satisfying 🌈💦😍 #shorts",
-      "Kaunsa better hai ? best amazon finds #usefulgadgets #amazonfinds #kitchenfinds #honestreview"
-     ]
-    },
-    "lead_days": -19,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "spoon_electronic_scale": {
-  "name": "스푼 전자저울",
-  "search_keyword": "디지털 스푼 저울",
-  "en_keyword": "digital spoon scale",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "스푼과 전자저울을 하나로 합친 주방 꿀템으로 등장",
-  "category": "50000003",
-  "last_found": "2026-12-23",
-  "first_seen": "2026-12-23",
-  "overseas_cache": {
-   "date": "2026-12-23",
-   "kw": "디지털 스푼 저울|digital spoon scale",
-   "value": {
-    "ko": {
-     "query": "디지털 스푼 저울",
-     "region": "KR",
-     "count": 25,
-     "views": 1228390,
-     "earliest": "2026-07-02",
-     "titles": [
-      "Digital Spoon Scale for Accurate Cooking & Baking #kitchengadgets #kitchenessentials #kitchentools",
-      "Digital Spoon Scale in Pakistan | Electronic Measuring Spoon for Baking & Cooking | Rs.1,199",
-      "Product Link in Bio ( # 1710 )  @MaviGadgets  ✅ Digital Measuring Food Scale Spoon"
-     ]
-    },
-    "en": {
-     "query": "digital spoon scale",
-     "region": "US",
-     "count": 25,
-     "views": 3498966,
-     "earliest": "2026-07-02",
-     "titles": [
-      "Flipkart Big Billion Days 🔥 2 Kitchen Products Under ₹199 | 9 October Sale #shorts",
-      "Digital Spoon Scale for Accurate Cooking & Baking #kitchengadgets #kitchenessentials #kitchentools",
-      "Digital Spoon Scale in Pakistan | Electronic Measuring Spoon for Baking & Cooking | Rs.1,199"
-     ]
-    },
-    "lead_days": 0,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "egg_boiler": {
-  "name": "펭귄 계란 삶기",
-  "search_keyword": "펭귄 계란 찜기",
-  "en_keyword": "penguin egg boiler",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "계란 키워드 영상 6개 채널에서 등장",
-  "category": "50000008",
-  "last_found": "2026-12-22",
-  "first_seen": "2026-12-21",
-  "overseas_cache": {
-   "date": "2026-12-22",
-   "kw": "펭귄 계란 찜기|penguin egg boiler",
-   "value": {
-    "ko": {
-     "query": "펭귄 계란 찜기",
-     "region": "KR",
-     "count": 25,
-     "views": 64276,
-     "earliest": "2026-06-25",
-     "titles": [
-      "장난감인 줄 알았더니 계란 6알 뚝딱 | 펭귄 계란틀 #shorts",
-      "삶은 계란 고민 해결! 펭귄 모양 홀더가 너무 편리해🐧🥚",
-      "🐧 달걀 품은 펭귄 여섯 마리!"
-     ]
-    },
-    "en": {
-     "query": "penguin egg boiler",
-     "region": "US",
-     "count": 25,
-     "views": 839754,
-     "earliest": "2026-07-17",
-     "titles": [
-      "This Penguin Egg Mold Is Absolutely Genius 🐧🥚 Satisfying Kitchen Gadget",
-      "Cute penguin egg holder for boiling ✨✨ #meeshofinds #eggboiler",
-      "Premium Penguin Egg Poacher | Cute Silicone Egg Boiling Holder 🐧🥚 #shorts"
-     ]
-    },
-    "lead_days": -22,
-    "verdict": "korea_first"
    }
   }
  }
