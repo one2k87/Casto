@@ -5,7 +5,7 @@
 import os, subprocess, json
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-U = "/mnt/user-data/uploads/SolvUp_Workspace/Casto/pilot"
+U = os.environ.get("CASTO_PILOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # Casto/pilot
 CL = f"{U}/teaser_vr/clips"; IM = f"{U}/teaser_vr/img"; LN = f"{U}/voice/voice_restorer_teaser/voice/lines"
 PEN = f"{U}/teaser_vr/fonts/NanumPenScript-Regular.ttf"
 SANS = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
@@ -23,7 +23,10 @@ def run(cmd):
 def font(path, size, ttc_kr=True):
     if path.endswith(".ttc"):
         for i in range(10):          # KR 판 찾기
-            f = ImageFont.truetype(path, size, index=i)
+            try:
+                f = ImageFont.truetype(path, size, index=i)
+            except OSError:
+                break
             if "KR" in f.getname()[0]:
                 return f
     return ImageFont.truetype(path, size)
@@ -31,7 +34,7 @@ def font(path, size, ttc_kr=True):
 
 def dur(p):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
-                                capture_output=True, text=True).stdout.strip())
+                                capture_output=True, text=True, check=True).stdout.strip())
 
 
 # ---------- 영상 구간 ----------

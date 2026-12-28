@@ -1,8 +1,8 @@
 {
  "out": "목소리복원사_티저_v2.mp4",
  "paths": {
-  "C": "/mnt/user-data/uploads/SolvUp_Workspace/Casto/pilot/teaser_vr/clips",
-  "L": "/mnt/user-data/uploads/SolvUp_Workspace/Casto/pilot/voice/voice_restorer_teaser/voice/lines"
+  "C": "$ROOT/pilot/teaser_vr/clips",
+  "L": "$ROOT/pilot/voice/voice_restorer_teaser/voice/lines"
  },
  "shots": [
   {

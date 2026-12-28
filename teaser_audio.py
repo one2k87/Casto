@@ -33,6 +33,12 @@ def main(d, preview):
         except Exception as e:                              # 조회 실패는 작업을 막지 않는다
             print("[audio] 구독 조회 실패", e)
 
+    def save():                                            # 하나 만들 때마다 저장한다(중간에 멈춰도 다시 만들어 과금되지 않게)
+        os.makedirs(out, exist_ok=True)
+        with open(mp + ".tmp", "w", encoding="utf-8") as f:
+            json.dump(man, f, ensure_ascii=False, indent=1)
+        os.replace(mp + ".tmp", mp)
+
     used("시작")
     files, fails = [], []
     for kind in ("sfx", "music"):
@@ -41,24 +47,32 @@ def main(d, preview):
             text = it.get("text") or it["prompt"]
             sig = hashlib.sha1(f"{text}|{it['sec']}".encode()).hexdigest()[:12]
             p = os.path.join(out, kind, f"{it['id']}.mp3")
+            mk = f"{kind}/{it['id']}"                       # 종류별 열쇠(예전 기록은 id만 있어 함께 본다)
             files.append(p)
-            if man.get(it["id"]) == sig and os.path.exists(p):
+            if sig in (man.get(mk), man.get(it["id"])) and os.path.exists(p):
                 continue
-            if kind == "sfx":
-                r = requests.post(f"{API}/v1/sound-generation", params={"output_format": "mp3_44100_128"}, headers=head, timeout=180,
-                                  json={"text": text, "duration_seconds": it["sec"], "prompt_influence": it.get("influence", 0.5)})
-            else:
-                r = requests.post(f"{API}/v1/music", params={"output_format": "mp3_44100_128"}, headers=head, timeout=600,
-                                  json={"prompt": text, "music_length_ms": int(it["sec"] * 1000)})
+            try:
+                if kind == "sfx":
+                    r = requests.post(f"{API}/v1/sound-generation", params={"output_format": "mp3_44100_128"}, headers=head, timeout=180,
+                                      json={"text": text, "duration_seconds": it["sec"], "prompt_influence": it.get("influence", 0.5)})
+                else:
+                    r = requests.post(f"{API}/v1/music", params={"output_format": "mp3_44100_128"}, headers=head, timeout=600,
+                                      json={"prompt": text, "music_length_ms": int(it["sec"] * 1000)})
+            except requests.RequestException as e:
+                fails.append(mk); files.pop()
+                print(f"[audio] ⚠️ {mk} 통신 실패 {type(e).__name__}", flush=True)
+                continue
             if r.status_code != 200:
-                fails.append(it["id"]); files.pop()
+                fails.append(mk); files.pop()
                 print(f"[audio] ⚠️ {it['id']} 실패 {r.status_code}: {r.text[:200]}", flush=True)
                 continue
-            open(p, "wb").write(r.content); man[it["id"]] = sig
+            with open(p, "wb") as f:
+                f.write(r.content)
+            man[mk] = sig; save()
             print(f"[audio] ✅ {kind} {it['id']}", flush=True)
     used("끝")
     man["_fails"] = fails
-    json.dump(man, open(mp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    save()
     if not files:
         raise SystemExit("[audio] 만든 소리가 없다")
     lst = os.path.join(out, "_list.txt")

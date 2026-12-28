@@ -10,7 +10,8 @@ from PIL import Image, ImageDraw, ImageFont
 SP = json.load(open(sys.argv[1], encoding="utf-8"))
 W, H, FPS, SR = 720, 1280, 30, 48000
 SANS = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"; SERIF = "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc"
-P = lambda p: p.replace("$C", SP["paths"]["C"]).replace("$L", SP["paths"]["L"])
+ROOT = os.environ.get("CASTO_DIR") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # Casto 폴더. 엔진을 다른 곳에 복사해 돌리면 CASTO_DIR로 알려 준다
+P = lambda p: p.replace("$C", SP["paths"]["C"]).replace("$L", SP["paths"]["L"]).replace("$ROOT", ROOT)
 
 
 def font(path, size):
@@ -75,6 +76,7 @@ def frames(s):
     if k == "clip":
         raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(s.get("ss", 0)), "-i", P(s["src"]), "-frames:v", str(n), "-vf", f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
         A = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
+        if not len(A): raise SystemExit(f"[티저] 컷 {s['id']}: {s['src']} 에서 그림을 한 장도 못 읽었다(시작 {s.get('ss', 0)}초가 영상 길이를 넘었는지 확인)")
     if k in ("still", "card", "title"): bg = cover(np.array(Image.open(P(s["src"])).convert("RGB"))) if s.get("src") else np.zeros((H, W, 3), np.uint8)
     if k == "card": L = [text_layer([l], s.get("size", 66), SERIF, s.get("y", 540) + i * s.get("size", 66) * 1.5, (238, 234, 226, 255), track=2) for i, l in enumerate(s["lines"])]
     if k == "title":
@@ -117,7 +119,8 @@ for s in SP["shots"]:
         for a, b, l in CAPS:
             if a <= g / FPS < b: fr = put(fr, l, min(1, (g / FPS - a) / .1 + .2))
         enc.stdin.write(np.clip(fr, 0, 255).astype(np.uint8).tobytes()); g += 1
-enc.stdin.close(); enc.wait()
+enc.stdin.close()
+if enc.wait() != 0: raise SystemExit("[티저] 영상 인코딩 실패(ffmpeg)")
 
 # ---- 소리 ----
 N = int(TOTAL * SR); mk = lambda: np.zeros((N, 2), np.float32); VO, FX, MU = mk(), mk(), mk(); db = lambda x: 10 ** (x / 20)
@@ -127,23 +130,30 @@ def fades(x, i, o):
     if b: x[n - b:] *= np.linspace(1, 0, b)[:, None]
     return x
 def place(bus, x, t0):
-    i = int(t0 * SR); x = x[:max(0, N - i)]; bus[i:i + len(x)] += x
+    i = int(t0 * SR)
+    if i < 0: x = x[-i:]; i = 0                    # 시작보다 앞선 소리는 앞을 자른다
+    x = x[:max(0, N - i)]; bus[i:i + len(x)] += x
 def loud(x):                                      # 말이 나는 구간만의 크기
-    m = np.sqrt((x ** 2).mean(1)); w = m[m > m.max() * .1]; return 20 * np.log10(np.sqrt((w ** 2).mean()) + 1e-9)
+    m = np.sqrt((x ** 2).mean(1)); w = m[m > m.max() * .1] if m.size else m
+    if not w.size: return 0.0                      # 무음이면 키우지 않는다
+    return 20 * np.log10(np.sqrt((w ** 2).mean()) + 1e-9)
 for l in SP["lines"]:
     x = audio(l["file"], l.get("ss", 0), l.get("dur"), l.get("hp"), l.get("lp"), l.get("af")); x *= db(l.get("lufs", -17) - loud(x)); x = np.tanh(x * 1.1) / 1.1
     place(VO, fades(x, .01, l.get("fo", .04)), at(l["at"]))
 for e in SP["sfx"]:
     x = audio(e["file"], e.get("ss", 0), e.get("dur"), e.get("hp"), e.get("lp")); x *= db(e.get("peak", -12)) / (np.abs(x).max() + 1e-9); place(FX, fades(x, e.get("fi", .005), e.get("fo", .15)), at(e["at"]))
-m = SP["music"]; x = audio(m["file"], m.get("ss", 0)); x *= db(m.get("peak", -8)) / np.abs(x).max(); place(MU, fades(x, .3, .5), at(m["at"]))
+m = SP["music"]; x = audio(m["file"], m.get("ss", 0)); x *= db(m.get("peak", -8)) / (np.abs(x).max() + 1e-9); place(MU, fades(x, .3, .5), at(m["at"]))
 env = np.sqrt(np.maximum(0, cv2.blur((VO ** 2).sum(1).reshape(-1, 1), (1, int(.12 * SR) | 1)))).ravel(); duck = cv2.blur((env > .02).astype(np.float32).reshape(-1, 1), (1, int(.3 * SR) | 1)).ravel(); MU *= (1 - duck * (1 - db(-m.get("duck", 7))))[:, None]
 ts = np.arange(N) / SR; mg = np.interp(ts, [at(a) for a, _ in m["auto"]], [db(b) if b > -60 else 0 for _, b in m["auto"]]); MU *= mg[:, None]
-for a, b in SP.get("mute", []): i, j = int(at(a) * SR), int(at(b) * SR); FX[i:j] *= np.linspace(1, 0, min(2000, j - i))[-1]; MU[i:j] = 0
+for a, b in SP.get("mute", []):                   # 40ms 동안 줄인 뒤 완전히 끈다
+    i, j = max(0, int(at(a) * SR)), min(N, int(at(b) * SR))
+    if j <= i: continue
+    k = min(2000, j - i); FX[i:i + k] *= np.linspace(1, 0, k)[:, None]; FX[i + k:j] = 0; MU[i:j] = 0
 mix = VO + FX + MU
 import wave
 def wr(p, x):
     with wave.open(p, "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
-wr("tmp/mix.wav", mix * min(1, .98 / np.abs(mix).max())); wr("tmp/mu.wav", MU); wr("tmp/vo.wav", VO); wr("tmp/fx.wav", FX)
+wr("tmp/mix.wav", mix * min(1, .98 / (np.abs(mix).max() + 1e-9))); wr("tmp/mu.wav", MU); wr("tmp/vo.wav", VO); wr("tmp/fx.wav", FX)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "tmp/v.mp4", "-i", "tmp/mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
 
 # ---- 자동 검사(T7) ----

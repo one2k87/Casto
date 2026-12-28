@@ -52,4 +52,4 @@ caps=[cp("wave+0.5",.95,"서해야…",y=820,size=52),cp("wave+1.8",.8,"서해�
  cp("whisper+0.3",1.95,"아내를… 막아 주세요"),cp("cert+0.55",1.6,"불이 났어요…"),cp("two",1.0,"여기요, 빨리요!"),
  cp("why+0.3",.95,"왜"),cp("why+1.35",2.2,"살아 있는 사람의 목소리가\n필요하죠?"),cp("door+0.9",.9,"나야",y=960),cp("door+2.3",1.1,"문 열어 줘",y=960)]
 music=dict(file="audio/music/score_a.mp3",at=1.6,peak=-7,duck=7,auto=[["wave",0],["card1",0],["card1+0.1",2],["fire+1.75",3],["black",-99],["why",-99],["why+0.3",-4],["title",-2],["title+0.1",3],["title+2.6",0],["door+0.2",-99]])
-json.dump(dict(out="목소리복원사_티저_v2.mp4",paths=dict(C="/mnt/user-data/uploads/SolvUp_Workspace/Casto/pilot/teaser_vr/clips",L="/mnt/user-data/uploads/SolvUp_Workspace/Casto/pilot/voice/voice_restorer_teaser/voice/lines"),shots=shots,lines=lines,sfx=sfx,caps=caps,music=music,mute=[["black","why"]]),open("spec.json","w"),ensure_ascii=False,indent=1)
+json.dump(dict(out="목소리복원사_티저_v2.mp4",paths=dict(C="$ROOT/pilot/teaser_vr/clips",L="$ROOT/pilot/voice/voice_restorer_teaser/voice/lines"),shots=shots,lines=lines,sfx=sfx,caps=caps,music=music,mute=[["black","why"]]),open("spec.json","w"),ensure_ascii=False,indent=1)
