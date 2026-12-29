@@ -1,5 +1,5 @@
 {
- "next": 256,
+ "next": 260,
  "items": {
   "1": {
    "name": "늘어나는 밀폐용기",
@@ -2361,6 +2361,42 @@
    "url": "https://www.coupang.com/np/search?q=%EB%8F%BC%EC%A7%80+%EC%BD%94+%EC%95%84%EC%9D%B4%ED%85%9C",
    "hold": true,
    "note": "49번과 같은 물건으로 보임 — 49번으로 캡처"
+  },
+  "256": {
+   "name": "롤행주",
+   "slug": "",
+   "key": "롤행주",
+   "done": false,
+   "search": "롤행주",
+   "url": "https://www.coupang.com/np/search?q=%EB%A1%A4%ED%96%89%EC%A3%BC"
+  },
+  "257": {
+   "name": "걸이 수저통",
+   "slug": "",
+   "key": "걸이수저통",
+   "done": false,
+   "search": "걸이 수저통",
+   "url": "https://www.coupang.com/np/search?q=%EA%B1%B8%EC%9D%B4+%EC%88%98%EC%A0%80%ED%86%B5",
+   "hold": true,
+   "note": "221번과 같은 물건으로 보임 — 221번으로 캡처"
+  },
+  "258": {
+   "name": "모나미",
+   "slug": "",
+   "key": "모나미",
+   "done": false,
+   "search": "모나미",
+   "url": "https://www.coupang.com/np/search?q=%EB%AA%A8%EB%82%98%EB%AF%B8"
+  },
+  "259": {
+   "name": "15cm 신발장",
+   "slug": "",
+   "key": "15cm신발장",
+   "done": false,
+   "search": "15cm 신발장",
+   "url": "https://www.coupang.com/np/search?q=15cm+%EC%8B%A0%EB%B0%9C%EC%9E%A5",
+   "hold": true,
+   "note": "12번과 같은 물건으로 보임 — 12번으로 캡처"
   }
  }
 }
