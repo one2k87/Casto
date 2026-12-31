@@ -1,4 +1,356 @@
 {
+ "magnetic_measuring_spoon": {
+  "name": "자석 계량스푼",
+  "search_keyword": "자석 접이식 계량스푼",
+  "en_keyword": "magnetic folding measuring spoon",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방 신박템 쇼츠 영상 6개 채널 6개 반복 등장",
+  "category": "50000008",
+  "last_found": "2027-01-01",
+  "first_seen": "2026-12-27",
+  "overseas_cache": {
+   "date": "2027-01-01",
+   "kw": "자석 접이식 계량스푼|magnetic folding measuring spoon",
+   "value": {
+    "ko": {
+     "query": "자석 접이식 계량스푼",
+     "region": "KR",
+     "count": 15,
+     "views": 143630,
+     "earliest": "2026-08-27",
+     "titles": [
+      "투자자들도 놀란 접이식 계량스푼",
+      "납작한 판인데 스푼이라고? 해외에서 난리 난 주방템 #계량스푼 #주방꿀템 #살림꿀팁 #살림템추천 #주방용품",
+      "“계량스푼 하나로 양 조절이 된다고?” #32"
+     ]
+    },
+    "en": {
+     "query": "magnetic folding measuring spoon",
+     "region": "US",
+     "count": 25,
+     "views": 24596306,
+     "earliest": "2026-10-09",
+     "titles": [
+      "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US",
+      "They Told Him Not to Reinvent the Spoon 😂",
+      "Mindy Kaling Calls Polygons Ingenious | Shark Tank US | Shark Tank Global"
+     ]
+    },
+    "lead_days": -43,
+    "verdict": "korea_first"
+   }
+  }
+ },
+ "ice_food_block": {
+  "name": "아이스 푸드 블럭",
+  "search_keyword": "아이스 푸드 블럭",
+  "en_keyword": "ice food block",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림 유행템 3가지 쇼츠 영상 21개 채널 18개 반복 등장",
+  "category": "50000008",
+  "last_found": "2027-01-01",
+  "first_seen": "2026-12-31",
+  "overseas_cache": {
+   "date": "2026-12-31",
+   "kw": "아이스 푸드 블럭|ice food block",
+   "value": {
+    "ko": {
+     "query": "아이스 푸드 블럭",
+     "region": "KR",
+     "count": 25,
+     "views": 3508521,
+     "earliest": "2026-07-20",
+     "titles": [
+      "초간단 된장 찌개. 매번 만들기 말고 한번 만들어서 얼리세요. 푸드블럭. 공구중. 레시피는 상세 설명 참고해주세요",
+      "냉동해도 괜찮은 것들 모음zip",
+      "식비절약 냉동 필수템!! #식비절약템 #아이스푸드블럭 #집밥필수템"
+     ]
+    },
+    "en": {
+     "query": "ice food block",
+     "region": "US",
+     "count": 25,
+     "views": 115613095,
+     "earliest": "2026-07-16",
+     "titles": [
+      "Fire vs Ice",
+      "I can't believe I ACTUALLY ate butter with frosting! 🧈🍦",
+      "Pouring Molten Metal Onto a Block of Ice 😳🔥"
+     ]
+    },
+    "lead_days": 4,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "rice_washing_spoon": {
+  "name": "쌀세척스푼",
+  "search_keyword": "쌀 세척 스푼",
+  "en_keyword": "rice washing spoon",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "주방꿀템 쇼츠 영상 15개 채널 14개 반복 등장",
+  "category": "50000008",
+  "last_found": "2027-01-01",
+  "first_seen": "2026-12-31",
+  "overseas_cache": {
+   "date": "2026-12-31",
+   "kw": "쌀 세척 스푼|rice washing spoon",
+   "value": {
+    "ko": {
+     "query": "쌀 세척 스푼",
+     "region": "KR",
+     "count": 6,
+     "views": 3993,
+     "earliest": "2026-08-03",
+     "titles": [
+      "찬물에 손 넣고 쌀 씻는 분? #shorts",
+      "#쌀세척스푼 #일본살림템 #주방꿀템 #살림템",
+      "가루는 자꾸 쏟고 쌀은 찬물에 씻고? 주방 불편 줄이는 아이디어 2가지"
+     ]
+    },
+    "en": {
+     "query": "rice washing spoon",
+     "region": "US",
+     "count": 22,
+     "views": 99678,
+     "earliest": "2026-09-07",
+     "titles": [
+      "Plastic rice spoon in an aesthetic color. #shorts #short #trending #viral #fypシ #spoon",
+      "쌀믈리에들이 만든 쌀 씻는 도구",
+      "다이소 가면 이 3개는 무조건 담아 오세요, 마지막 건 뚜껑에 숟가락이 달려 있어요"
+     ]
+    },
+    "lead_days": -35,
+    "verdict": "korea_first"
+   }
+  }
+ },
+ "roll_dishcloth": {
+  "name": "롤행주",
+  "search_keyword": "일회용 롤행주",
+  "en_keyword": "disposable dishcloth roll",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림 꿀템 3가지 쇼츠 영상 23개 채널 14개 반복 등장",
+  "category": "50000008",
+  "last_found": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "overseas_cache": {
+   "date": "2027-01-01",
+   "kw": "일회용 롤행주|disposable dishcloth roll",
+   "value": {
+    "ko": {
+     "query": "일회용 롤행주",
+     "region": "KR",
+     "count": 25,
+     "views": 172441,
+     "earliest": "2026-07-07",
+     "titles": [
+      "뜯어 쓰는 만능 행주의 정체..#만능행주 #뜯어쓰는행주 #롤타입행주 #주방청소템 #찌든때제거 #세차용품 #물기제거 #주방꿀템 #살림꿀템 #가성비생활용품",
+      "행주 하나 바꿨다고 삶의 질 수직 상승함#빨아쓰는행주 #주방롤타올 #극세사행주 #일회용행주 #빨아쓰는타올 #뜯어 쓰는 수건 행주",
+      "삶지 마세요! 10번 빨아 쓰는 롤 행주 #살림꿀템 #주방용품"
+     ]
+    },
+    "en": {
+     "query": "disposable dishcloth roll",
+     "region": "US",
+     "count": 11,
+     "views": 76959,
+     "earliest": "2026-09-14",
+     "titles": [
+      "[광고] 주방 행주 롤형 뜯어쓰는 일회용 행주 위생 항균 키친타월 흡수력 좋은 극세사 청소용",
+      "모르면 손해보는 주방 꿀템",
+      "일회용 키친타월 대신 이거 쓰세요! #살림꿀팁 #주방꿀템 #추천템"
+     ]
+    },
+    "lead_days": -69,
+    "verdict": "korea_first"
+   }
+  }
+ },
+ "hanging_cutlery_basket": {
+  "name": "걸이 수저통",
+  "search_keyword": "싱크대 걸이 수저통",
+  "en_keyword": "hanging cutlery holder",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림 꿀템 3가지 쇼츠 영상 23개 채널 14개 반복 등장",
+  "category": "50000008",
+  "last_found": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "overseas_cache": {
+   "date": "2027-01-01",
+   "kw": "싱크대 걸이 수저통|hanging cutlery holder",
+   "value": {
+    "ko": {
+     "query": "싱크대 걸이 수저통",
+     "region": "KR",
+     "count": 7,
+     "views": 8229,
+     "earliest": "2026-08-19",
+     "titles": [
+      "설거지할 때 편한 스텐 싱크대걸이",
+      "싱크대 위 수저통 치우고 공간 2배! 무타공 벽걸이 수저통 추천",
+      "주방 수저통 6,310 vs 13,800! 걸이형 vs 자동 물빠짐 #shorts"
+     ]
+    },
+    "en": {
+     "query": "hanging cutlery holder",
+     "region": "US",
+     "count": 25,
+     "views": 6785118,
+     "earliest": "2026-07-11",
+     "titles": [
+      "Wall-Mounted Cutlery Holder…#kitchen #reelitfeelit #reelkarofeelkaro #reelkrofeel #viral #explore",
+      "Cutlery holders Useful kitchen items ✨🔥😍 #meeranaveen #minivlog #shorts #shortvideo #viral",
+      "🦎 Keep Lizards Away From Your Spoons! | Covered Cutlery Stand #shorts"
+     ]
+    },
+    "lead_days": 39,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "auto_rotating_pan": {
+  "name": "자동 회전팬",
+  "search_keyword": "자동 회전 프라이팬 바이탈 플랜트",
+  "en_keyword": "automatic rotating pan",
+  "price_band": "중가",
+  "brand": "바이탈 플랜트",
+  "product_id": "",
+  "evidence": "쿠팡추천템 쇼츠 영상 22개 채널 16개 반복 등장",
+  "category": "50000008",
+  "last_found": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "overseas_cache": {
+   "date": "2027-01-01",
+   "kw": "자동 회전 프라이팬 바이탈 플랜트|automatic rotating pan",
+   "value": {
+    "ko": {
+     "query": "자동 회전 프라이팬 바이탈 플랜트",
+     "region": "KR",
+     "count": 25,
+     "views": 485949,
+     "earliest": "2026-07-10",
+     "titles": [
+      "삼겹살 기름 안 튀는 자동 냄비, 롤팬 솔직 후기",
+      "집에서 삼겹살 기름 안 튀게 굽는 방법",
+      "1년동안 살까말까 고민했다..롤팬 1년째 고민 현실 후기"
+     ]
+    },
+    "en": {
+     "query": "automatic rotating pan",
+     "region": "US",
+     "count": 25,
+     "views": 195448,
+     "earliest": "2026-07-07",
+     "titles": [
+      "Automatic rotating cooking machine #cookingmachine #rotatingwok #multicook",
+      "저탄고지 하면서 지킨 매우 단순한 방법 2가지ㅣ자동회전롤팬 추천",
+      "Automatic Gold Separation Trick: How Water Spiral Pan Concentrates Gold "
+     ]
+    },
+    "lead_days": 3,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "dumpling_skin_maker": {
+  "name": "만두피 제조기",
+  "search_keyword": "만두피틀 만두피제조기",
+  "en_keyword": "dumpling skin press maker",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀템 쇼츠 영상 23개 채널 14개 반복 등장",
+  "category": "50000008",
+  "last_found": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "overseas_cache": {
+   "date": "2027-01-01",
+   "kw": "만두피틀 만두피제조기|dumpling skin press maker",
+   "value": {
+    "ko": {
+     "query": "만두피틀 만두피제조기",
+     "region": "KR",
+     "count": 10,
+     "views": 135666,
+     "earliest": "2026-07-20",
+     "titles": [
+      "만두피 패티 제조기, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#만두피만들기 #수제버거 #햄버거패티 #만두피메이커 #주방용품 #주방꿀템 #살림꿀템",
+      "만두피틀 만두피제조기, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#만두틀 #만두피 #만두만들기 #주방용품 #주방꿀템 #살림꿀템 #신박한아이템",
+      "만두피 패티 제조기,제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방꿀템 #주방용품추천 #만두피만들기 #만두피제조기 #패티만들기 #요리꿀팁 #살림꿀템"
+     ]
+    },
+    "en": {
+     "query": "dumpling skin press maker",
+     "region": "US",
+     "count": 25,
+     "views": 18421988,
+     "earliest": "2026-07-18",
+     "titles": [
+      "2 In 1 Manual Momos Maker and Dumpling Wrapper Machine Unboxing",
+      "found the best tool to make perfect momo at home🥟🙈",
+      "Dumpling Press Maker 💥 #dumplings #press #maker #shorts"
+     ]
+    },
+    "lead_days": 2,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "folding_dining_table": {
+  "name": "접이식 식탁",
+  "search_keyword": "좁은집 접이식 식탁",
+  "en_keyword": "folding dining table",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "신박한 아이템 쇼츠 영상 10개 채널 9개 반복 등장",
+  "category": "50000004",
+  "last_found": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "overseas_cache": {
+   "date": "2027-01-01",
+   "kw": "좁은집 접이식 식탁|folding dining table",
+   "value": {
+    "ko": {
+     "query": "좁은집 접이식 식탁",
+     "region": "KR",
+     "count": 25,
+     "views": 7750618,
+     "earliest": "2026-07-17",
+     "titles": [
+      "최근에 가장 잘 산 테이블",
+      "식탁이 숨어버렸다? 좁은 주방 살리는 확장형 아일랜드 식탁",
+      "2인용이 6인용으로 변하는 식탁😳 #확장형식탁 #수납식탁 #공간활용 #좁은집인테리어 #살림템"
+     ]
+    },
+    "en": {
+     "query": "folding dining table",
+     "region": "US",
+     "count": 25,
+     "views": 258471885,
+     "earliest": "2026-07-05",
+     "titles": [
+      "This Wooden Bench with Tufted Cushions Transforms Into a Full Dining Table!",
+      "Lazy sunsan circular extendable dining table for 6 8 10 12 persons",
+      "Everything Was Fine Until They Arrived 😭 |  Foldable Dining Table"
+     ]
+    },
+    "lead_days": 12,
+    "verdict": "simultaneous"
+   }
+  }
+ },
  "rolling_dishcloth": {
   "name": "롤행주",
   "search_keyword": "일회용 롤행주",
@@ -87,50 +439,6 @@
    }
   }
  },
- "magnetic_measuring_spoon": {
-  "name": "자석 계량스푼",
-  "search_keyword": "자석 접이식 계량스푼",
-  "en_keyword": "magnetic measuring spoon",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "A 항목에 준하는 쇼츠 통계에서 주방 신박템으로 채널 6개, 영상 6개에 등장",
-  "category": "50000008",
-  "last_found": "2026-12-31",
-  "first_seen": "2026-12-27",
-  "overseas_cache": {
-   "date": "2026-12-31",
-   "kw": "자석 접이식 계량스푼|magnetic measuring spoon",
-   "value": {
-    "ko": {
-     "query": "자석 접이식 계량스푼",
-     "region": "KR",
-     "count": 15,
-     "views": 143595,
-     "earliest": "2026-08-27",
-     "titles": [
-      "투자자들도 놀란 접이식 계량스푼",
-      "납작한 판인데 스푼이라고? 해외에서 난리 난 주방템 #계량스푼 #주방꿀템 #살림꿀팁 #살림템추천 #주방용품",
-      "“계량스푼 하나로 양 조절이 된다고?” #32"
-     ]
-    },
-    "en": {
-     "query": "magnetic measuring spoon",
-     "region": "US",
-     "count": 25,
-     "views": 65642311,
-     "earliest": "2026-07-16",
-     "titles": [
-      "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
-      "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US",
-      "They Told Him Not to Reinvent the Spoon 😂"
-     ]
-    },
-    "lead_days": 42,
-    "verdict": "overseas_first"
-   }
-  }
- },
  "kitty_mood_lamp": {
   "name": "키티 무드등",
   "search_keyword": "키티 무드등",
@@ -187,50 +495,6 @@
   "last_found": "2026-12-31",
   "first_seen": "2026-12-31"
  },
- "ice_food_block": {
-  "name": "아이스 푸드 블럭",
-  "search_keyword": "아이스 푸드 블럭",
-  "en_keyword": "ice food block",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "A 항목에 준하는 쇼츠 통계에서 채널 19개, 영상 21개의 '3가지' 유행템으로 언급됨",
-  "category": "50000006",
-  "last_found": "2026-12-31",
-  "first_seen": "2026-12-31",
-  "overseas_cache": {
-   "date": "2026-12-31",
-   "kw": "아이스 푸드 블럭|ice food block",
-   "value": {
-    "ko": {
-     "query": "아이스 푸드 블럭",
-     "region": "KR",
-     "count": 25,
-     "views": 3508521,
-     "earliest": "2026-07-20",
-     "titles": [
-      "초간단 된장 찌개. 매번 만들기 말고 한번 만들어서 얼리세요. 푸드블럭. 공구중. 레시피는 상세 설명 참고해주세요",
-      "냉동해도 괜찮은 것들 모음zip",
-      "식비절약 냉동 필수템!! #식비절약템 #아이스푸드블럭 #집밥필수템"
-     ]
-    },
-    "en": {
-     "query": "ice food block",
-     "region": "US",
-     "count": 25,
-     "views": 115613095,
-     "earliest": "2026-07-16",
-     "titles": [
-      "Fire vs Ice",
-      "I can't believe I ACTUALLY ate butter with frosting! 🧈🍦",
-      "Pouring Molten Metal Onto a Block of Ice 😳🔥"
-     ]
-    },
-    "lead_days": 4,
-    "verdict": "simultaneous"
-   }
-  }
- },
  "vital_plant_auto_pan": {
   "name": "자동 회전팬",
   "search_keyword": "자동 회전팬 바이탈 플랜트",
@@ -272,50 +536,6 @@
     },
     "lead_days": 11,
     "verdict": "simultaneous"
-   }
-  }
- },
- "rice_washing_spoon": {
-  "name": "쌀세척스푼",
-  "search_keyword": "쌀 세척 스푼",
-  "en_keyword": "rice washing spoon",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "A 항목에 준하는 쇼츠 통계에서 주방꿀템 및 일본살림템 해시태그와 함께 채널 14개, 영상 19개에 등장",
-  "category": "50000008",
-  "last_found": "2026-12-31",
-  "first_seen": "2026-12-31",
-  "overseas_cache": {
-   "date": "2026-12-31",
-   "kw": "쌀 세척 스푼|rice washing spoon",
-   "value": {
-    "ko": {
-     "query": "쌀 세척 스푼",
-     "region": "KR",
-     "count": 6,
-     "views": 3993,
-     "earliest": "2026-08-03",
-     "titles": [
-      "찬물에 손 넣고 쌀 씻는 분? #shorts",
-      "#쌀세척스푼 #일본살림템 #주방꿀템 #살림템",
-      "가루는 자꾸 쏟고 쌀은 찬물에 씻고? 주방 불편 줄이는 아이디어 2가지"
-     ]
-    },
-    "en": {
-     "query": "rice washing spoon",
-     "region": "US",
-     "count": 22,
-     "views": 99678,
-     "earliest": "2026-09-07",
-     "titles": [
-      "Plastic rice spoon in an aesthetic color. #shorts #short #trending #viral #fypシ #spoon",
-      "쌀믈리에들이 만든 쌀 씻는 도구",
-      "다이소 가면 이 3개는 무조건 담아 오세요, 마지막 건 뚜껑에 숟가락이 달려 있어요"
-     ]
-    },
-    "lead_days": -35,
-    "verdict": "korea_first"
    }
   }
  },
@@ -587,192 +807,6 @@
      ]
     },
     "lead_days": 173,
-    "verdict": "overseas_first"
-   }
-  }
- },
- "pig_nose_item": {
-  "name": "돼지 코 아이템",
-  "search_keyword": "주방 돼지 코 실리콘 아이템",
-  "en_keyword": "",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "신박한아이템 키워드 영상 11개, 채널 8개에서 언급",
-  "category": "50000008",
-  "last_found": "2026-12-29",
-  "first_seen": "2026-12-29"
- },
- "electric_crepe_maker": {
-  "name": "전기 크레페 메이커",
-  "search_keyword": "전기 크레페 메이커",
-  "en_keyword": "electric crepe maker",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "제목 반복 표현 B에 다수 등장 (살림꿀템, 주방꿀템, 신박한아이템 등 여러 키워드와 함께 채널 17개 이상에서 언급)",
-  "category": "50000008",
-  "last_found": "2026-12-28",
-  "first_seen": "2026-12-15",
-  "overseas_cache": {
-   "date": "2026-12-29",
-   "kw": "전기 크레페 메이커|electric crepe maker",
-   "value": {
-    "ko": {
-     "query": "전기 크레페 메이커",
-     "region": "KR",
-     "count": 24,
-     "views": 42402,
-     "earliest": "2026-07-30",
-     "titles": [
-      "전기 크레페 메이커, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방용품 #주방꿀템 #살림템 #살림꿀템 #신박한아이템 #크레페메이커 #계란지단",
-      "디저트부터 식사까지 만능 활용 크레페 기계는 무조건 담으세요",
-      "뒤집지도 않았는데 크레페가 완벽하게?"
-     ]
-    },
-    "en": {
-     "query": "electric crepe maker",
-     "region": "US",
-     "count": 25,
-     "views": 43035159,
-     "earliest": "2026-07-23",
-     "titles": [
-      "$10 Crepe Machine",
-      "Testing electric pancake machine 🥞#pancake #food #recipe #testing #product",
-      "This Crepe Maker Is a Kitchen Must-Have 😍 #viralproducts #flipkartfinds #productreview"
-     ]
-    },
-    "lead_days": 7,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "penguin_egg_boiler": {
-  "name": "펭귄 계란 삶기",
-  "search_keyword": "펭귄 에그보일러",
-  "en_keyword": "penguin egg boiler",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "제목 반복 표현 B에 '계란' 키워드와 함께 채널 4개 이상에서 언급",
-  "category": "50000008",
-  "last_found": "2026-12-28",
-  "first_seen": "2026-12-23",
-  "overseas_cache": {
-   "date": "2026-12-30",
-   "kw": "펭귄 에그보일러|penguin egg boiler",
-   "value": {
-    "ko": {
-     "query": "펭귄 에그보일러",
-     "region": "KR",
-     "count": 25,
-     "views": 727895,
-     "earliest": "2026-07-19",
-     "titles": [
-      "This Penguin Egg Mold Is Absolutely Genius 🐧🥚 Satisfying Kitchen Gadget",
-      "Cute penguin egg holder for boiling ✨✨ #meeshofinds #eggboiler",
-      "Premium Penguin Egg Poacher | Cute Silicone Egg Boiling Holder 🐧🥚 #shorts"
-     ]
-    },
-    "en": {
-     "query": "penguin egg boiler",
-     "region": "US",
-     "count": 25,
-     "views": 1008907,
-     "earliest": "2026-07-17",
-     "titles": [
-      "This Penguin Egg Mold Is Absolutely Genius 🐧🥚 Satisfying Kitchen Gadget",
-      "Cute penguin egg holder for boiling ✨✨ #meeshofinds #eggboiler",
-      "Premium Penguin Egg Poacher | Cute Silicone Egg Boiling Holder 🐧🥚 #shorts"
-     ]
-    },
-    "lead_days": 2,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "wall_mounted_cutlery_holder": {
-  "name": "벽걸이 수저통",
-  "search_keyword": "주방 벽걸이 수저통",
-  "en_keyword": "wall mounted cutlery holder",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "제목 반복 표현 B에 '살림꿀템 쿠팡추천템' 관련 영상에서 채널 4개 이상 언급",
-  "category": "50000008",
-  "last_found": "2026-12-28",
-  "first_seen": "2026-12-28",
-  "overseas_cache": {
-   "date": "2026-12-28",
-   "kw": "주방 벽걸이 수저통|wall mounted cutlery holder",
-   "value": {
-    "ko": {
-     "query": "주방 벽걸이 수저통",
-     "region": "KR",
-     "count": 25,
-     "views": 2385879,
-     "earliest": "2026-09-03",
-     "titles": [
-      "수저통 벽걸이수저통 무타공 | 싱크대 위가 확 넓어져요",
-      "깔끔하게 보관하고 하나씩 꺼내 쓰는 주방 정리 꿀템",
-      "다이소에서 이거 사면 주방 싱크대 넓어져요"
-     ]
-    },
-    "en": {
-     "query": "wall mounted cutlery holder",
-     "region": "US",
-     "count": 25,
-     "views": 12608396,
-     "earliest": "2026-07-16",
-     "titles": [
-      "Wall-Mounted Cutlery Holder…#kitchen #reelitfeelit #reelkarofeelkaro #reelkrofeel #viral #explore",
-      "This No-drill, Lidded Wall-mounted Chopstick Holder is So Useful It Doesn't Take up Much Space",
-      "수저통 벽걸이수저통 무타공 | 싱크대 위가 확 넓어져요"
-     ]
-    },
-    "lead_days": 49,
-    "verdict": "overseas_first"
-   }
-  }
- },
- "sujeotong": {
-  "name": "벽걸이 수저통",
-  "search_keyword": "벽걸이 수저통 가성비",
-  "en_keyword": "wall mounted cutlery holder",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "주방꿀템/살림꿀템 관련 쇼츠 다수 등장 및 좁은 주방 공간 활용 아이템으로 언급",
-  "category": "50000008",
-  "last_found": "2026-12-27",
-  "first_seen": "2026-12-14",
-  "overseas_cache": {
-   "date": "2026-12-27",
-   "kw": "벽걸이 수저통 가성비|wall mounted cutlery holder",
-   "value": {
-    "ko": {
-     "query": "벽걸이 수저통 가성비",
-     "region": "KR",
-     "count": 1,
-     "views": 187,
-     "earliest": "2026-12-13",
-     "titles": [
-      "좁은 주방 공간을 살려주는 가성비 벽걸이 수저통! #주방꿀템 #살림꿀템 #쿠팡추천템"
-     ]
-    },
-    "en": {
-     "query": "wall mounted cutlery holder",
-     "region": "US",
-     "count": 25,
-     "views": 12549647,
-     "earliest": "2026-07-16",
-     "titles": [
-      "Wall-Mounted Cutlery Holder…#kitchen #reelitfeelit #reelkarofeelkaro #reelkrofeel #viral #explore",
-      "This No-drill, Lidded Wall-mounted Chopstick Holder is So Useful It Doesn't Take up Much Space",
-      "수저통 벽걸이수저통 무타공 | 싱크대 위가 확 넓어져요"
-     ]
-    },
-    "lead_days": 150,
     "verdict": "overseas_first"
    }
   }
