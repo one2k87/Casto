@@ -2,23 +2,23 @@
  "magnetic_measuring_spoon": {
   "name": "자석 계량스푼",
   "search_keyword": "자석 접이식 계량스푼",
-  "en_keyword": "magnetic folding measuring spoon",
+  "en_keyword": "magnetic measuring spoon",
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "주방 신박템 쇼츠 영상 6개 채널 6개 반복 등장",
+  "evidence": "이런 표현에 채널 5개 등장",
   "category": "50000008",
-  "last_found": "2027-01-01",
+  "last_found": "2027-01-02",
   "first_seen": "2026-12-27",
   "overseas_cache": {
-   "date": "2027-01-01",
-   "kw": "자석 접이식 계량스푼|magnetic folding measuring spoon",
+   "date": "2027-01-02",
+   "kw": "자석 접이식 계량스푼|magnetic measuring spoon",
    "value": {
     "ko": {
      "query": "자석 접이식 계량스푼",
      "region": "KR",
      "count": 15,
-     "views": 143630,
+     "views": 143664,
      "earliest": "2026-08-27",
      "titles": [
       "투자자들도 놀란 접이식 계량스푼",
@@ -27,19 +27,19 @@
      ]
     },
     "en": {
-     "query": "magnetic folding measuring spoon",
+     "query": "magnetic measuring spoon",
      "region": "US",
      "count": 25,
-     "views": 24596306,
-     "earliest": "2026-10-09",
+     "views": 65804858,
+     "earliest": "2026-07-16",
      "titles": [
+      "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
       "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US",
-      "They Told Him Not to Reinvent the Spoon 😂",
-      "Mindy Kaling Calls Polygons Ingenious | Shark Tank US | Shark Tank Global"
+      "They Told Him Not to Reinvent the Spoon 😂"
      ]
     },
-    "lead_days": -43,
-    "verdict": "korea_first"
+    "lead_days": 42,
+    "verdict": "overseas_first"
    }
   }
  },
@@ -50,9 +50,9 @@
   "price_band": "저가",
   "brand": "",
   "product_id": "",
-  "evidence": "살림 유행템 3가지 쇼츠 영상 21개 채널 18개 반복 등장",
+  "evidence": "살림 유행템 3가지 표현에 채널 19개 등장",
   "category": "50000008",
-  "last_found": "2027-01-01",
+  "last_found": "2027-01-02",
   "first_seen": "2026-12-31",
   "overseas_cache": {
    "date": "2026-12-31",
@@ -83,6 +83,270 @@
      ]
     },
     "lead_days": 4,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "dumpling_skin_maker": {
+  "name": "만두피 제조기",
+  "search_keyword": "만두피 제조기 만두피틀",
+  "en_keyword": "dumpling skin maker",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림꿀템 표현에 채널 11개 등장",
+  "category": "50000008",
+  "last_found": "2027-01-02",
+  "first_seen": "2027-01-01",
+  "overseas_cache": {
+   "date": "2027-01-02",
+   "kw": "만두피 제조기 만두피틀|dumpling skin maker",
+   "value": {
+    "ko": {
+     "query": "만두피 제조기 만두피틀",
+     "region": "KR",
+     "count": 9,
+     "views": 196014,
+     "earliest": "2026-07-20",
+     "titles": [
+      "만두피틀 만두피제조기, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#만두틀 #만두피 #만두만들기 #주방용품 #주방꿀템 #살림꿀템 #신박한아이템",
+      "만두피 패티 제조기, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#만두피만들기 #수제버거 #햄버거패티 #만두피메이커 #주방용품 #주방꿀템 #살림꿀템",
+      "만두피 패티 제조기,제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방꿀템 #주방용품추천 #만두피만들기 #만두피제조기 #패티만들기 #요리꿀팁 #살림꿀템"
+     ]
+    },
+    "en": {
+     "query": "dumpling skin maker",
+     "region": "US",
+     "count": 25,
+     "views": 88446419,
+     "earliest": "2026-07-06",
+     "titles": [
+      "How to Make DIY Dumplings Squishies Step By Step Tutorial in Different Sizes! Crafts for Kids",
+      "I Made VIRAL SLUSHY SQUISHIES! 😱😳🧸 *diy satisfying squishy* #AhaWorld #StepIntoMyAha",
+      "2 In 1 Manual Momos Maker and Dumpling Wrapper Machine Unboxing"
+     ]
+    },
+    "lead_days": 14,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "bag_cleaning_ball": {
+  "name": "가방 청소볼",
+  "search_keyword": "가방 청소볼",
+  "en_keyword": "bag cleaning ball",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림 유행템 3가지 표현에 채널 19개 등장",
+  "category": "50000008",
+  "last_found": "2027-01-02",
+  "first_seen": "2027-01-02",
+  "overseas_cache": {
+   "date": "2027-01-02",
+   "kw": "가방 청소볼|bag cleaning ball",
+   "value": {
+    "ko": {
+     "query": "가방 청소볼",
+     "region": "KR",
+     "count": 25,
+     "views": 1857110,
+     "earliest": "2026-07-11",
+     "titles": [
+      "과자, 빵 부스러기 제거하는 끈끈이 청소 볼",
+      "아일릿 가방에 무조건 들어있다는 핑크빛 말랑 젤리의 정체 #연예인추천템",
+      "입소문난 독일 청소볼 #리뷰 #가방청소볼"
+     ]
+    },
+    "en": {
+     "query": "bag cleaning ball",
+     "region": "US",
+     "count": 25,
+     "views": 68623094,
+     "earliest": "2026-07-08",
+     "titles": [
+      "Sticky Bag Cleaning Ball for Crumbs",
+      "വെള്ളത്തിലെ ചളി ഇനി പേടിക്കേണ്ട 💡💧",
+      "Real Coconut Oil Stress Ball 🥥 Stop Getting Fooled!"
+     ]
+    },
+    "lead_days": 3,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "rice_washing_machine": {
+  "name": "쌀 세척기",
+  "search_keyword": "쌀 세척기",
+  "en_keyword": "rice washer",
+  "price_band": "저가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "살림 유행템 3가지 표현에 채널 19개 등장",
+  "category": "50000008",
+  "last_found": "2027-01-02",
+  "first_seen": "2027-01-02",
+  "overseas_cache": {
+   "date": "2027-01-02",
+   "kw": "쌀 세척기|rice washer",
+   "value": {
+    "ko": {
+     "query": "쌀 세척기",
+     "region": "KR",
+     "count": 25,
+     "views": 560764,
+     "earliest": "2026-08-01",
+     "titles": [
+      "다이소가 탐내고있는 한국 천재의 발명품",
+      "쌀 씻기가 이렇게 편하다고? 놀라운 자동 쌀 세척기! 😍#shortvideo #shorts #youtubeshorts #gadget",
+      "쌀 씻는 통 쌀세척기 쌀 씻기 | 수도꼭지만 틀면 끝"
+     ]
+    },
+    "en": {
+     "query": "rice washer",
+     "region": "US",
+     "count": 25,
+     "views": 3568662,
+     "earliest": "2026-07-24",
+     "titles": [
+      "ఇది ప్రతి ఇంట్లో ఉండాలి!",
+      "She Said “I’ll Help”… Sister Instantly Regretted It! 😂 | Rice Washer Strainer",
+      "Automatic Rice Washing Machine at Sri Anandpur Sahib!🙏 #punjab #waheguru #sewa #wmk #food"
+     ]
+    },
+    "lead_days": 8,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "auto_rotation_pan": {
+  "name": "자동 회전팬 바이탈 플랜트",
+  "search_keyword": "자동 회전팬 바이탈 플랜트",
+  "en_keyword": "automatic rotating pan",
+  "price_band": "중가",
+  "brand": "바이탈 플랜트",
+  "product_id": "",
+  "evidence": "쿠팡추천템 표현에 채널 17개 등장",
+  "category": "50000008",
+  "last_found": "2027-01-02",
+  "first_seen": "2027-01-02",
+  "overseas_cache": {
+   "date": "2027-01-02",
+   "kw": "자동 회전팬 바이탈 플랜트|automatic rotating pan",
+   "value": {
+    "ko": {
+     "query": "자동 회전팬 바이탈 플랜트",
+     "region": "KR",
+     "count": 25,
+     "views": 436550,
+     "earliest": "2026-07-18",
+     "titles": [
+      "삼겹살 기름 안 튀는 자동 냄비, 롤팬 솔직 후기",
+      "집에서 삼겹살 기름 안 튀게 굽는 방법",
+      "1년동안 살까말까 고민했다..롤팬 1년째 고민 현실 후기"
+     ]
+    },
+    "en": {
+     "query": "automatic rotating pan",
+     "region": "US",
+     "count": 25,
+     "views": 195779,
+     "earliest": "2026-07-07",
+     "titles": [
+      "Automatic rotating cooking machine #cookingmachine #rotatingwok #multicook",
+      "저탄고지 하면서 지킨 매우 단순한 방법 2가지ㅣ자동회전롤팬 추천",
+      "Automatic Gold Separation Trick: How Water Spiral Pan Concentrates Gold "
+     ]
+    },
+    "lead_days": 11,
+    "verdict": "simultaneous"
+   }
+  }
+ },
+ "folding_table": {
+  "name": "접이식 식탁",
+  "search_keyword": "신박한 접이식 식탁",
+  "en_keyword": "folding table",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "신박한 표현에 채널 9개 등장",
+  "category": "50000004",
+  "last_found": "2027-01-02",
+  "first_seen": "2027-01-02",
+  "overseas_cache": {
+   "date": "2027-01-02",
+   "kw": "신박한 접이식 식탁|folding table",
+   "value": {
+    "ko": {
+     "query": "신박한 접이식 식탁",
+     "region": "KR",
+     "count": 12,
+     "views": 96471,
+     "earliest": "2026-08-03",
+     "titles": [
+      "좁은집 식탁은 이거 하나로 해결ㅋㅋ",
+      "좁은 집에도 식탁 놓을 수 있는 신박한 접이식 식탁",
+      "진짜 엄청 신기한 테이블 등장 .mp4 (크..이런게 혁신이지...갖고싶다...👍)"
+     ]
+    },
+    "en": {
+     "query": "folding table",
+     "region": "US",
+     "count": 25,
+     "views": 246335045,
+     "earliest": "2026-07-06",
+     "titles": [
+      "Custom Rebar Folding Table Crafting and Welding Hacks 🛠️",
+      "Folding wooden wall desk",
+      "Everything Was Fine Until They Arrived 😭 |  Foldable Dining Table"
+     ]
+    },
+    "lead_days": 28,
+    "verdict": "overseas_first"
+   }
+  }
+ },
+ "shoe_cabinet": {
+  "name": "15cm 신발장",
+  "search_keyword": "15cm 틈새 신발장",
+  "en_keyword": "slim shoe rack",
+  "price_band": "중가",
+  "brand": "",
+  "product_id": "",
+  "evidence": "원룸 표현에 채널 3개 등장",
+  "category": "50000004",
+  "last_found": "2027-01-02",
+  "first_seen": "2027-01-02",
+  "overseas_cache": {
+   "date": "2027-01-02",
+   "kw": "15cm 틈새 신발장|slim shoe rack",
+   "value": {
+    "ko": {
+     "query": "15cm 틈새 신발장",
+     "region": "KR",
+     "count": 12,
+     "views": 17587,
+     "earliest": "2026-07-14",
+     "titles": [
+      "👟 15cm 틈새에 신발장이 들어간다고? 초슬림 현관 수납템 #공간활용 #틈새수납 #살림템",
+      "현관 좁은 집 필수템! 15cm 초슬림 신발장",
+      "15cm 틈새에 신발 쏙! 현관 정리 끝"
+     ]
+    },
+    "en": {
+     "query": "slim shoe rack",
+     "region": "US",
+     "count": 25,
+     "views": 5212100,
+     "earliest": "2026-07-17",
+     "titles": [
+      "Slim Shoe Storage Cabinet",
+      "Naveena Shoe Rack 😅| Biscuitswithtea",
+      "This Slim Shoe Cabinet Is a Space-Saving Genius! 👟🔥 #amazonblackfridaydeals"
+     ]
+    },
+    "lead_days": -3,
     "verdict": "simultaneous"
    }
   }
@@ -259,50 +523,6 @@
      ]
     },
     "lead_days": 3,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "dumpling_skin_maker": {
-  "name": "만두피 제조기",
-  "search_keyword": "만두피틀 만두피제조기",
-  "en_keyword": "dumpling skin press maker",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "살림꿀템 쇼츠 영상 23개 채널 14개 반복 등장",
-  "category": "50000008",
-  "last_found": "2027-01-01",
-  "first_seen": "2027-01-01",
-  "overseas_cache": {
-   "date": "2027-01-01",
-   "kw": "만두피틀 만두피제조기|dumpling skin press maker",
-   "value": {
-    "ko": {
-     "query": "만두피틀 만두피제조기",
-     "region": "KR",
-     "count": 10,
-     "views": 135666,
-     "earliest": "2026-07-20",
-     "titles": [
-      "만두피 패티 제조기, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#만두피만들기 #수제버거 #햄버거패티 #만두피메이커 #주방용품 #주방꿀템 #살림꿀템",
-      "만두피틀 만두피제조기, 제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#만두틀 #만두피 #만두만들기 #주방용품 #주방꿀템 #살림꿀템 #신박한아이템",
-      "만두피 패티 제조기,제품 정보는 영상 좌측 하단의 사진 스티커를 클릭하면 확인할 수 있습니다.#주방꿀템 #주방용품추천 #만두피만들기 #만두피제조기 #패티만들기 #요리꿀팁 #살림꿀템"
-     ]
-    },
-    "en": {
-     "query": "dumpling skin press maker",
-     "region": "US",
-     "count": 25,
-     "views": 18421988,
-     "earliest": "2026-07-18",
-     "titles": [
-      "2 In 1 Manual Momos Maker and Dumpling Wrapper Machine Unboxing",
-      "found the best tool to make perfect momo at home🥟🙈",
-      "Dumpling Press Maker 💥 #dumplings #press #maker #shorts"
-     ]
-    },
-    "lead_days": 2,
     "verdict": "simultaneous"
    }
   }
@@ -620,194 +840,6 @@
     },
     "lead_days": null,
     "verdict": "unknown"
-   }
-  }
- },
- "polygon_measuring_spoon": {
-  "name": "폴리곤 계량 스푼",
-  "search_keyword": "폴리곤 계량스푼",
-  "en_keyword": "polygon measuring spoon",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "신박한아이템 표현 관련 영상 12개, 채널 9개 등장",
-  "category": "50000008",
-  "last_found": "2026-12-30",
-  "first_seen": "2026-12-18",
-  "overseas_cache": {
-   "date": "2026-12-30",
-   "kw": "폴리곤 계량스푼|polygon measuring spoon",
-   "value": {
-    "ko": {
-     "query": "폴리곤 계량스푼",
-     "region": "KR",
-     "count": 15,
-     "views": 454421,
-     "earliest": "2026-07-07",
-     "titles": [
-      "디자인 연구소 천재 개발자가 만든 제품",
-      "투자자들도 놀란 접이식 계량스푼",
-      "샤크탱크에 나온 접는 스푼, 진짜 편한 건 펼칠 때 #폴리곤스푼 #계량스푼 #샤크탱크 #주방꿀템"
-     ]
-    },
-    "en": {
-     "query": "polygon measuring spoon",
-     "region": "US",
-     "count": 25,
-     "views": 104684799,
-     "earliest": "2026-10-15",
-     "titles": [
-      "He Turned a Flat Sheet Into a Measuring Spoon! 🤯",
-      "Rate this invention from 1 to 10!",
-      "🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US"
-     ]
-    },
-    "lead_days": -100,
-    "verdict": "korea_first"
-   }
-  }
- },
- "kitty_mood_light": {
-  "name": "키티 무드등",
-  "search_keyword": "키티 무드등",
-  "en_keyword": "kitty mood light",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "생활꿀템 표현 관련 영상 11개, 채널 8개 등장",
-  "category": "50000004",
-  "last_found": "2026-12-30",
-  "first_seen": "2026-12-29",
-  "overseas_cache": {
-   "date": "2026-12-30",
-   "kw": "키티 무드등|kitty mood light",
-   "value": {
-    "ko": {
-     "query": "키티 무드등",
-     "region": "KR",
-     "count": 25,
-     "views": 4220500,
-     "earliest": "2026-07-04",
-     "titles": [
-      "세븐일레븐 헬로키티 그립톡",
-      "DIY Hello Kitty Night Light 🎀✨",
-      "✨와룡룡이랑 카시트✨#와룡룡 #카시트 #두두 #무드등 #신상 #루루 #피규어 #키티 #산리오 #베이비쓰리 #랜덤깡 #인형뽑기 #양도 #도라 #노미 #인형 #베쓰 #장난감 #지이모"
-     ]
-    },
-    "en": {
-     "query": "kitty mood light",
-     "region": "US",
-     "count": 25,
-     "views": 258669,
-     "earliest": "2026-07-07",
-     "titles": [
-      "I Turned a Hello Kitty Drink Case into a C Mood Light! 💗✨ #HelloKitty #Sanrio #DIY #Daiso",
-      "He Added Mood Lights to the Cat House — Now It Looks Haunted! 😂🐱",
-      "11-Minute Toy Unboxing |Hello Kitty Pool Party Mood Light | Sanrio Cinnamoroll |Building Block Robot"
-     ]
-    },
-    "lead_days": -3,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "monami_product": {
-  "name": "모나미",
-  "search_keyword": "모나미 주방 용품",
-  "en_keyword": "",
-  "price_band": "저가",
-  "brand": "모나미",
-  "product_id": "",
-  "evidence": "3가지 표현 관련 영상 18개, 채널 17개 등장",
-  "category": "50000008",
-  "last_found": "2026-12-30",
-  "first_seen": "2026-12-30"
- },
- "slim_shoe_rack": {
-  "name": "15cm 신발장",
-  "search_keyword": "15cm 틈새 신발장",
-  "en_keyword": "slim shoe rack",
-  "price_band": "중가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "원룸 표현 관련 영상 5개, 채널 3개 등장",
-  "category": "50000004",
-  "last_found": "2026-12-30",
-  "first_seen": "2026-12-30",
-  "overseas_cache": {
-   "date": "2026-12-30",
-   "kw": "15cm 틈새 신발장|slim shoe rack",
-   "value": {
-    "ko": {
-     "query": "15cm 틈새 신발장",
-     "region": "KR",
-     "count": 10,
-     "views": 15535,
-     "earliest": "2026-07-14",
-     "titles": [
-      "👟 15cm 틈새에 신발장이 들어간다고? 초슬림 현관 수납템 #공간활용 #틈새수납 #살림템",
-      "15cm 틈새에 신발 쏙! 현관 정리 끝",
-      "좁은 현관에 좋은 초슬림 신발장"
-     ]
-    },
-    "en": {
-     "query": "slim shoe rack",
-     "region": "US",
-     "count": 25,
-     "views": 5219476,
-     "earliest": "2026-07-17",
-     "titles": [
-      "Slim Shoe Storage Cabinet",
-      "Naveena Shoe Rack 😅| Biscuitswithtea",
-      "This Slim Shoe Cabinet Is a Space-Saving Genius! 👟🔥 #amazonblackfridaydeals"
-     ]
-    },
-    "lead_days": -3,
-    "verdict": "simultaneous"
-   }
-  }
- },
- "folding_zipper_bag": {
-  "name": "자석 지퍼백",
-  "search_keyword": "자석 지퍼백 신박한 주방템",
-  "en_keyword": "magnetic zipper bag",
-  "price_band": "저가",
-  "brand": "",
-  "product_id": "",
-  "evidence": "이런 키워드 영상 6개, 채널 6개에서 언급",
-  "category": "50000008",
-  "last_found": "2026-12-29",
-  "first_seen": "2026-12-29",
-  "overseas_cache": {
-   "date": "2026-12-29",
-   "kw": "자석 지퍼백 신박한 주방템|magnetic zipper bag",
-   "value": {
-    "ko": {
-     "query": "자석 지퍼백 신박한 주방템",
-     "region": "KR",
-     "count": 3,
-     "views": 3311,
-     "earliest": "2026-12-21",
-     "titles": [
-      "간편하게 여닫는 지퍼백, 정말 편리하네요.#자석지퍼백 #지퍼백추천 #주방용품 #주방꿀템 #살림꿀템 #생활용품 #아이디어상품 #쿠팡추천템 #주방필수템 #생활꿀팁 #신박한살림템",
-      "갖다 대면 착! 자석으로 닫히는 신박한 실리콘 지퍼백",
-      "냉장고 정리 이것 하나로 끝!  #자석실리콘보관백 #실리콘지퍼백 #자석지퍼백 #주방정리 #냉장고정리"
-     ]
-    },
-    "en": {
-     "query": "magnetic zipper bag",
-     "region": "US",
-     "count": 25,
-     "views": 165657,
-     "earliest": "2026-07-01",
-     "titles": [
-      "♻️ Tuto Recyclage Facile #DIY ♻️ Coudre Le MINI Sac à Main #ByMélou 🥰",
-      "The Ultimate Concealed Carry Sling Bag? Watchman Blackout and Watchman Small Overview",
-      "Magnets over Zippers (if you know, you know)"
-     ]
-    },
-    "lead_days": 173,
-    "verdict": "overseas_first"
    }
   }
  }
